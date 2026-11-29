@@ -198,6 +198,7 @@
 
 ## Assembly 
 
+- [gusmanb/ZXBasicStudio](https://github.com/gusmanb/ZXBasicStudio) - 
 - [gusmanb/ArkosTrackerToZXBasic](https://github.com/gusmanb/ArkosTrackerToZXBasic) - Commandline tool to convert Arkos Tracker 2 songs to ZX Basic source files
 - [zombu4/121GW-Open-Firmware](https://github.com/zombu4/121GW-Open-Firmware) - Open replacement firmware for the EEVblog 121GW multimeter in hand-written Thumb-2 assembly, with a full emulator
 - [drunkbatya/DrunkPC](https://github.com/drunkbatya/DrunkPC) - Operating system for homemade 8-bit Z80 computer
@@ -2374,7 +2375,7 @@
 - [Edzelf/ESP32-Radio](https://github.com/Edzelf/ESP32-Radio) - Internet radio based on ESP32, VS1053 and a TFT screen.
 - [nicoverduin/ST7735_TFT_PICO](https://github.com/nicoverduin/ST7735_TFT_PICO) - TFT SPI LCD, ST7735 Driver, Raspberry pi PICO RP2040 display  library. C++ SDK
 - [tansiret/Super-Mario-Pico](https://github.com/tansiret/Super-Mario-Pico) - A basic Super Mario demo written in C/C++ for Raspberry Pi Pico/Pico 2
-- [gavinlyonsrepo/displaylib_16bit_PICO](https://github.com/gavinlyonsrepo/displaylib_16bit_PICO) - Display Library for 16-bit color graphic displays for Raspberry PI PICO. C++ SDK, supports ssd1331, st7735, ili9341, st7789, GC9D01, GC9107 and GC9A01.
+- [gavinlyonsrepo/displaylib_16bit_PICO](https://github.com/gavinlyonsrepo/displaylib_16bit_PICO) - Display Library for 16-bit color graphic displays for Raspberry PI PICO. C++ SDK, supports ssd1331, st7735, ili9341, st7789, GC9D01, GC9107, GC9A01 & NV3007.
 - [manzarehassin/AT24C16](https://github.com/manzarehassin/AT24C16) - Library for Interfacing with AT24C16 EEPROM chip in the Arduino environment.
 - [mitra42/webForth](https://github.com/mitra42/webForth) - Forth for the web - implemented in JS and other web technologies
 - [MichaelMiR01/ziptcc_dev](https://github.com/MichaelMiR01/ziptcc_dev) - A self containing, zipenabled version of the TinyCC Compiler
@@ -2643,7 +2644,7 @@
 - [tmr4/T41_SDR](https://github.com/tmr4/T41_SDR) - SDR based on T41-EP
 - [manashmandal/SerialPort](https://github.com/manashmandal/SerialPort) - :large_orange_diamond: C++ Library for Serial Communication with Arduino
 - [F3lda/BP-HistoR](https://github.com/F3lda/BP-HistoR) - Embedded system for receiving audio streams on a historic radio receiver
-- [kp4md/TunaTinS](https://github.com/kp4md/TunaTinS) - Arduino Si5351 VFO Code with 10 MHz Calibration and Iambic Keyer for Tuna Tin S QRP CW Transmitter
+- [kp4md/TunaTinS](https://github.com/kp4md/TunaTinS) - Arduino Si5351 VFO Code Iambic Keyer and 0.1 ppm Frequency Calibration for Tuna Tin S QRP CW Transmitter
 - [ianm8/HySSB](https://github.com/ianm8/HySSB) - 
 - [ianm8/MBDC](https://github.com/ianm8/MBDC) - Multiband direct conversion reciever
 - [ianm8/iDSB](https://github.com/ianm8/iDSB) - 
@@ -5287,7 +5288,7 @@
 - [Tencent/LuaHelper](https://github.com/Tencent/LuaHelper) - LuaHelper is a High-performance lua VSCode plugin, Language Server Protocol for lua.
 - [gennaro-tedesco/gh-s](https://github.com/gennaro-tedesco/gh-s) - 🔎 search github repositories interactively
 - [gennaro-tedesco/gh-i](https://github.com/gennaro-tedesco/gh-i) - 🔎 search your github issues interactively
-- [dnote/dnote](https://github.com/dnote/dnote) - A simple command line notebook
+- [dnote/dnote](https://github.com/dnote/dnote) - A shared memory for you and your agents
 - [itchyny/github-migrator](https://github.com/itchyny/github-migrator) - GitHub repository migrator
 - [itchyny/mmv](https://github.com/itchyny/mmv) - rename multiple files with editor
 - [arsham/blush](https://github.com/arsham/blush) - Grep with colours
@@ -10654,6 +10655,7 @@
 - [haideralipunjabi/polybar-speedtest](https://github.com/haideralipunjabi/polybar-speedtest) - speedtest.net module for Polybar
 - [languitar/i3-workspace-switch](https://github.com/languitar/i3-workspace-switch) - Utility to allow switching i3 workspace by their position on the output. (aka numbers for unnumbered workspaces).
 - [OSInside/kiwi](https://github.com/OSInside/kiwi) - KIWI - Appliance Builder Next Generation
+- [rofrol/dotfiles](https://github.com/rofrol/dotfiles) - 
 - [ZhiyuanLck/vim-float-terminal](https://github.com/ZhiyuanLck/vim-float-terminal) - Simple vim terminal in popup window with a termline.
 - [MakotoKurauchi/helix](https://github.com/MakotoKurauchi/helix) - A compact split ortholinear keyboard.
 - [beetbox/beets](https://github.com/beetbox/beets) - music library manager and MusicBrainz tagger
@@ -12105,14 +12107,12 @@
 - [erictleung/dotfiles](https://github.com/erictleung/dotfiles) - :wrench: A repository of my dotfiles to setup my development environments
 - [kevinhwang91/zsh-tmux-capture](https://github.com/kevinhwang91/zsh-tmux-capture) - Tmux capture content for zsh quickly.
 - [kevinhwang91/fzf-tmux-script](https://github.com/kevinhwang91/fzf-tmux-script) - fzf tmux scripts
-- [kevinhwang91/dotfiles](https://github.com/kevinhwang91/dotfiles) - This is my personal ArchLinux dotfiles.
 - [kevinhwang91/adb-sync-wrap](https://github.com/kevinhwang91/adb-sync-wrap) - Wrap adb-sync.
 - [purcell/setup-emacs](https://github.com/purcell/setup-emacs) - Github action which installs a given Emacs version
 - [mashrafdev/dotfiles](https://github.com/mashrafdev/dotfiles) - 
 - [mashrafdev/vim-curl-demo](https://github.com/mashrafdev/vim-curl-demo) - 
 - [lukas-reineke/dotfiles](https://github.com/lukas-reineke/dotfiles) - My personal dotfiles. do not eat
 - [halkn/dotfiles](https://github.com/halkn/dotfiles) - 
-- [rofrol/dotfiles](https://github.com/rofrol/dotfiles) - 
 - [k-kurumi/dotfiles](https://github.com/k-kurumi/dotfiles) - 
 - [DanCardin/dotfiles](https://github.com/DanCardin/dotfiles) - 
 - [66RING/dotfiles](https://github.com/66RING/dotfiles) - My dotfiles
@@ -12456,7 +12456,7 @@
 - [sublimehq/Packages](https://github.com/sublimehq/Packages) - Syntax highlighting files shipped with Sublime Text and Sublime Merge
 - [rbenv/rbenv](https://github.com/rbenv/rbenv) - Manage your app's Ruby environment
 - [nvie/gitflow](https://github.com/nvie/gitflow) - Git extensions to provide high-level repository operations for Vincent Driessen's branching model.
-- [ohmyzsh/ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) - 🙃   A delightful community-driven (with 2,600+ contributors) framework for managing your zsh configuration. Includes 300+ optional plugins (rails, git, macOS, hub, docker, homebrew, node, php, python,
+- [ohmyzsh/ohmyzsh](https://github.com/ohmyzsh/ohmyzsh) - 🙃 A delightful, community-driven framework for managing your zsh configuration. Built by 2,600+ contributors, with hundreds of plugins (git, rails, laravel, node, python, docker, kubectl, aws, and mor
 - [arduino/toolchain-avr](https://github.com/arduino/toolchain-avr) - The AVR toolchain used by the Arduino IDE
 - [thenigan/git-diffall](https://github.com/thenigan/git-diffall) - Script to perform directory diffs using an external diff tool in Git
 - [sjl/learnvimscriptthehardway](https://github.com/sjl/learnvimscriptthehardway) - 
