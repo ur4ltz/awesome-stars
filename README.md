@@ -200,7 +200,7 @@
 
 - [gusmanb/ZXBasicStudio](https://github.com/gusmanb/ZXBasicStudio) - 
 - [gusmanb/ArkosTrackerToZXBasic](https://github.com/gusmanb/ArkosTrackerToZXBasic) - Commandline tool to convert Arkos Tracker 2 songs to ZX Basic source files
-- [zombu4/121GW-Open-Firmware](https://github.com/zombu4/121GW-Open-Firmware) - Open replacement firmware for the EEVblog 121GW multimeter in hand-written Thumb-2 assembly, with a full emulator
+- [zombu4/121GW-Open-Firmware](https://github.com/zombu4/121GW-Open-Firmware) - Open replacement firmware for the EEVblog 121GW multimeter in Thumb-2 assembly, with a full emulator
 - [drunkbatya/DrunkPC](https://github.com/drunkbatya/DrunkPC) - Operating system for homemade 8-bit Z80 computer
 - [profdc9/Z80SBC](https://github.com/profdc9/Z80SBC) - 
 - [piit79/USBasp](https://github.com/piit79/USBasp) - USBasp is a USB in-circuit programmer for Atmel AVR controllers by Thomas Fischl
@@ -332,6 +332,8 @@
 
 ## C 
 
+- [foldvarid93/JBC_SolderingStation](https://github.com/foldvarid93/JBC_SolderingStation) - JBC_SolderingStation
+- [hrandib/jbc_station](https://github.com/hrandib/jbc_station) - 3 channel universal soldering station for T12, T115, T210, T245, T470 handles
 - [gusmanb/micropicodrive](https://github.com/gusmanb/micropicodrive) - Internal microdrive replacement for the Sinclair QL
 - [evansm7/umac](https://github.com/evansm7/umac) - Micro Mac, minimalist Macintosh 128K emulator
 - [elehobica/pico_fatfs](https://github.com/elehobica/pico_fatfs) - FatFs library for Raspberry Pi Pico / Pico 2 with SPI interface
@@ -2132,7 +2134,6 @@
 - [bonezegei/Bonezegei_LCD1602_I2C](https://github.com/bonezegei/Bonezegei_LCD1602_I2C) - HD44780 LCD connected to PCF8574 I2C
 - [paramoshkinandrew/BME280_Arduino_I2C](https://github.com/paramoshkinandrew/BME280_Arduino_I2C) - A simple library to recive data from BME280 sensor over I2C interface
 - [Natpol50/BME280_mini](https://github.com/Natpol50/BME280_mini) - A lightweight Arduino library for the Bosch BME280 environmental sensor using software I2C implementation.
-- [jvasquez05/BME280_PROAGRO](https://github.com/jvasquez05/BME280_PROAGRO) - Arduino Library for the Proagro Technology Temperature, Relative Humidity and Pressure Sensor..
 - [Zanduino/BME280](https://github.com/Zanduino/BME280) - Arduino library for the Bosch BME280 Temperature / Humidity / Pressure sensor
 - [PTSolns/BMx280](https://github.com/PTSolns/BMx280) - Library for BMP280 and BME280 sensor modules with emphasis on efficient single-burst reading to minimize I²C/SPI bus usage, while maintaining full compatibility with both continuous and forced-mode me
 - [BlueDot-Arduino/BlueDot_BME280](https://github.com/BlueDot-Arduino/BlueDot_BME280) - 
@@ -4815,7 +4816,7 @@
 - [a13/xkb-custom](https://github.com/a13/xkb-custom) - 
 - [Ruin0x11/doom.d](https://github.com/Ruin0x11/doom.d) - 
 - [emacs-lsp/lsp-ui](https://github.com/emacs-lsp/lsp-ui) - UI integrations for lsp-mode
-- [kchanqvq/xwwp](https://github.com/kchanqvq/xwwp) - Enhance the Emacs xwidget-webkit browser
+- [kparen/xwwp](https://github.com/kparen/xwwp) - Enhance the Emacs xwidget-webkit browser
 - [emacs-mirror/emacs](https://github.com/emacs-mirror/emacs) - Mirror of GNU Emacs
 - [seagle0128/icons-in-terminal.el](https://github.com/seagle0128/icons-in-terminal.el) - A utility package to propertize Icon Fonts in both GUI and TUI with Emacs.
 - [domtronn/all-the-icons.el](https://github.com/domtronn/all-the-icons.el) - A utility package to collect various Icon Fonts and propertize them within Emacs.
@@ -5202,7 +5203,7 @@
 - [abs-lang/abs](https://github.com/abs-lang/abs) - Home of the ABS programming language: the joy of shell scripting.
 - [leafo/folio](https://github.com/leafo/folio) - 
 - [charmbracelet/gum](https://github.com/charmbracelet/gum) - A tool for glamorous shell scripts 🎀
-- [joshmedeski/sesh](https://github.com/joshmedeski/sesh) - Smart tmux session manager
+- [joshmedeski/sesh](https://github.com/joshmedeski/sesh) - Smart multiplexer session manager
 - [posener/complete](https://github.com/posener/complete) - bash completion written in go + bash completion for go command
 - [burmilla/os](https://github.com/burmilla/os) - Tiny Linux distro that runs the entire OS as Docker containers
 - [dundee/gdu](https://github.com/dundee/gdu) - Fast disk usage analyzer with console interface written in Go
@@ -5622,6 +5623,7 @@
 - [kholia/Si5351-Module-Clone-TCXO](https://github.com/kholia/Si5351-Module-Clone-TCXO) - Si5351-Module-Clone with low PPM TCXO! Drop-in replacement for the Adafruit's Si5351 module. 3.3v ONLY!
 - [pu2clr/PCF8574](https://github.com/pu2clr/PCF8574) - PCF8574 8-Bit I/O Expander
 - [oristopo/nVhelp](https://github.com/oristopo/nVhelp) - nanoVNA user documentation
+- [twofas/2fas-browser-extension](https://github.com/twofas/2fas-browser-extension) - Source code for 2FAS Auth Browser Extension
 - [kholia/Easy-Transceiver](https://github.com/kholia/Easy-Transceiver) - Easy Digital 'FT8' Transceiver. Easy-Transceiver v0.01.
 - [kholia/Easy-Digital-Beacons-v1](https://github.com/kholia/Easy-Digital-Beacons-v1) - A simple and easy Arduino / Pi Pico / ESP8266-powered WSPR, FT8, and FT4 beacon system which uses NTP + DS3231 RTC for timing. Super extensible! Now comes with optional GPS support.
 - [fmalpartida/New-LiquidCrystal](https://github.com/fmalpartida/New-LiquidCrystal) - Clone of the new liquid crystal library from: https://bitbucket.org/fmalpartida/new-liquidcrystal
@@ -5706,7 +5708,6 @@
 
 - [rustic-rs/docs](https://github.com/rustic-rs/docs) - rustic user documentation
 - [rtorr/vim-cheat-sheet](https://github.com/rtorr/vim-cheat-sheet) - A mobile friendly Vim cheat sheet
-- [microsoft/vscode-codicons](https://github.com/microsoft/vscode-codicons) - The icon font for Visual Studio Code
 
 ## Haskell 
 
@@ -5912,7 +5913,6 @@
 - [nayanio/RTorrent](https://github.com/nayanio/RTorrent) - Remote torrent client
 - [mochajs/mocha](https://github.com/mochajs/mocha) - ☕️ Classic, reliable, trusted test framework for Node.js and the browser
 - [remarkjs/remark-language-server](https://github.com/remarkjs/remark-language-server) - A language server to lint and format markdown files with remark
-- [twofas/2fas-browser-extension](https://github.com/twofas/2fas-browser-extension) - Source code for 2FAS Auth Browser Extension
 - [pu2clr/VFO_BFO_OLED_ARDUINO](https://github.com/pu2clr/VFO_BFO_OLED_ARDUINO) - VFO e BFO com Si5351 e OLED,  controlado por Arduino (Micro)
 - [noopkat/avrgirl-arduino](https://github.com/noopkat/avrgirl-arduino) - :girl: :pager: A NodeJS library for flashing compiled sketch files to Arduino microcontroller boards.
 - [tree-sitter-grammars/tree-sitter-commonlisp](https://github.com/tree-sitter-grammars/tree-sitter-commonlisp) - Common Lisp grammar for tree-sitter
@@ -5983,6 +5983,7 @@
 - [paradoxxxzero/atom-undo-tree](https://github.com/paradoxxxzero/atom-undo-tree) - Never lose your changes on undo/redo anymore.
 - [mathieudutour/scroll-through-time](https://github.com/mathieudutour/scroll-through-time) - :hourglass: :tophat: :rabbit2: Two fingers scroll moves through time instead of space
 - [ya2s/nonicons](https://github.com/ya2s/nonicons) - A next-generation icon set for developers that extends octicons.
+- [microsoft/vscode-codicons](https://github.com/microsoft/vscode-codicons) - The icon font for Visual Studio Code
 - [octokit/fixtures](https://github.com/octokit/fixtures) - Fixtures for all the octokittens
 - [gr2m/octokit.rest](https://github.com/gr2m/octokit.rest) - Sourcode for the octokit.rest website
 - [gr2m/octokit-app-example](https://github.com/gr2m/octokit-app-example) - An example GitHub app implemented using Octokit libraries
@@ -6294,6 +6295,8 @@
 
 ## Lua 
 
+- [ajitjadhav28/conky-config](https://github.com/ajitjadhav28/conky-config) - Conky config with Font Awesome for laptop
+- [hrandib/conky-config](https://github.com/hrandib/conky-config) - Conky config with Font Awesome for laptop
 - [joryeugene/dadbod-grip.nvim](https://github.com/joryeugene/dadbod-grip.nvim) - Dadbod Grip turns database tables into editable Vim buffers, with schema browsing, staged mutations, generated SQL, relationship navigation, and cross-database federation inside Neovim.
 - [mireq/neovim-config](https://github.com/mireq/neovim-config) - My neovim config
 - [kanagawa-community/neovim](https://github.com/kanagawa-community/neovim) - Community-maintained Kanagawa theme for Neovim
@@ -7872,7 +7875,6 @@
 - [ldelossa/litee-filetree.nvim](https://github.com/ldelossa/litee-filetree.nvim) - A file explorer implemented with the litee.nvim library.
 - [anuvyklack/pretty-fold.nvim](https://github.com/anuvyklack/pretty-fold.nvim) - Foldtext customization in Neovim
 - [lucasvianav/nvim](https://github.com/lucasvianav/nvim) - My Neovim config.
-- [olimorris/dotfiles](https://github.com/olimorris/dotfiles) - 💻 My personal dotfiles built around a Ruby Rakefile. Hammerspoon, Fish...
 - [nyngwang/NeoZoom.lua](https://github.com/nyngwang/NeoZoom.lua) - A simple usecase of floating window to help you focus.
 - [cagix/pandoc-lecture](https://github.com/cagix/pandoc-lecture) - Pandoc Markdown Lecture Template: This project defines a skeleton repo for creating lecture slides and handouts including lecture notes out of Pandoc Markdown (https://pandoc.org/MANUAL.html) using a 
 - [cseickel/dotfiles](https://github.com/cseickel/dotfiles) - 
@@ -8238,7 +8240,7 @@
 - [eira-fransham/chat-lua](https://github.com/eira-fransham/chat-lua) - Proof-of-concept chat eDSL in Lua using coroutines
 - [winston0410/cmd-parser.nvim](https://github.com/winston0410/cmd-parser.nvim) - A command-line parser for neovim for plugin authors.
 - [monsonjeremy/onedark.nvim](https://github.com/monsonjeremy/onedark.nvim) - OneDark NeoVim theme written in Lua
-- [navarasu/onedark.nvim](https://github.com/navarasu/onedark.nvim) - One dark and light colorscheme for neovim &gt;= 0.5.0 written in lua based on Atom's One Dark and Light theme. Additionally, it comes with 5 color variant styles
+- [navarasu/onedark.nvim](https://github.com/navarasu/onedark.nvim) - One Dark & Light colorscheme for Neovim in Lua, inspired by Atom. 6 dark styles, each with a light version, plus themes for Ghostty, kitty, Alacritty, WezTerm, iTerm2, tmux and more.
 - [Shatur/neovim-session-manager](https://github.com/Shatur/neovim-session-manager) - A simple wrapper around :mksession.
 - [ethanholz/nvim-lastplace](https://github.com/ethanholz/nvim-lastplace) - A Lua rewrite of vim-lastplace
 - [eugen0329/vim-concertina](https://github.com/eugen0329/vim-concertina) - Accordion-like windows layout
@@ -9334,6 +9336,7 @@
 
 ## Others 
 
+- [andrea-rosa/conky-config](https://github.com/andrea-rosa/conky-config) - Conky config with Font Awesome
 - [pustowhite/rp2040-logic-analyzer](https://github.com/pustowhite/rp2040-logic-analyzer) - An 8-channel RP2040 logic analyzer PCB designed in KiCad, with USB-C and selectable 1.8 V / 3.3 V input logic modes.
 - [dotcypress/kicad-lib](https://github.com/dotcypress/kicad-lib) - 
 - [WeActStudio/WeActStudio.I2SSpeakerModuleV1](https://github.com/WeActStudio/WeActStudio.I2SSpeakerModuleV1) - PCM5100A I2S Speaker Module
@@ -10184,6 +10187,7 @@
 
 ## Python 
 
+- [raspberrypi/documentation](https://github.com/raspberrypi/documentation) - The official documentation for Raspberry Pi computers and microcontrollers
 - [sigrokproject/sigrok-meter](https://github.com/sigrokproject/sigrok-meter) - Read-only mirror of the official repo at git://sigrok.org/sigrok-meter. Pull requests welcome. Please file bugreports at sigrok.org/bugzilla.
 - [sigrokproject/libsigrokdecode](https://github.com/sigrokproject/libsigrokdecode) - Read-only mirror of the official repo at git://sigrok.org/libsigrokdecode. Pull requests welcome. Please file bugreports at sigrok.org/bugzilla.
 - [mireq/http-status-pages](https://github.com/mireq/http-status-pages) - HTTP error / status pages for web servers like nginx, apache2 ...
@@ -11952,6 +11956,7 @@
 - [mohd-akram/jawk](https://github.com/mohd-akram/jawk) - Awk for JSON.
 - [mohd-akram/ghget](https://github.com/mohd-akram/ghget) - A script to download files/directories from GitHub.
 - [anuvyklack/vifmpane](https://github.com/anuvyklack/vifmpane) - Сhoose on which vifm pane to open the current working directory when you enter, and into which directory from which of the panes would you navigate at the exit.
+- [olimorris/dotfiles](https://github.com/olimorris/dotfiles) - 💻 My personal dotfiles built around a Ruby Rakefile. Hammerspoon, Fish...
 - [xlucn/fontpreview-ueberzug](https://github.com/xlucn/fontpreview-ueberzug) - preview fonts in fzf
 - [Xuyuanp/zsh-diff-so-fancy](https://github.com/Xuyuanp/zsh-diff-so-fancy) - forked
 - [LucHermitte/Bash-scripts](https://github.com/LucHermitte/Bash-scripts) - Miscellaneous scripts to enhance bash (prompt, adding directories to variables, ...)
@@ -12424,7 +12429,7 @@
 - [huntie/dotfiles](https://github.com/huntie/dotfiles) - Personal OS and Unix tool configuration
 - [a-schaefers/i3-wm-gruvbox-theme](https://github.com/a-schaefers/i3-wm-gruvbox-theme) - An i3-wm gruvbox theme implementation
 - [whatyouhide/gotham-contrib](https://github.com/whatyouhide/gotham-contrib) - Ports of the Gotham colorscheme for common editors and terminal emulators 🌃
-- [yardnsm/.config](https://github.com/yardnsm/.config) - :zap: Welcome to my world. Managed by https://github.com/yardnsm/.setup
+- [yardnsm/.config](https://github.com/yardnsm/.config) - :zap: Welcome to my world
 - [xombiemp/ultimate-torrent-setup](https://github.com/xombiemp/ultimate-torrent-setup) - All the files needed for the Ultimate Torrent Setup, featuring Ubuntu, rtorrent, ruTorrent, Sonarr, Radarr.
 - [aperezdc/rockz](https://github.com/aperezdc/rockz) - Virtualfish-alike Lua+LuaRocks “Rockenv” wrapper for Zsh
 - [walshie4/Ultimate-Blocklist](https://github.com/walshie4/Ultimate-Blocklist) - A super blocklist made from the most popular ones on the web!
