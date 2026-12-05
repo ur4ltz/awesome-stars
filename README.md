@@ -48,6 +48,7 @@
 - [Go](#go)
 - [Groff](#groff)
 - [Groovy](#groovy)
+- [HLASM](#hlasm)
 - [HTML](#html)
 - [Handlebars](#handlebars)
 - [Haskell](#haskell)
@@ -241,7 +242,6 @@
 - [alemorf/Solitare_for_Ocean_240_i8080_CPU](https://github.com/alemorf/Solitare_for_Ocean_240_i8080_CPU) - Solitaire game for retro computer Ocean 240 (i8080 compatible CPU, 256x256 4 colors)
 - [OwnedByWuigi/DOS](https://github.com/OwnedByWuigi/DOS) - MS-DOS 4.0 fork, with tweaks to make it run on the Envy OS as a subsystem.
 - [Z80-Retro/2063-Z80](https://github.com/Z80-Retro/2063-Z80) - Retro Z80 CPU Board
-- [wwarthen/RomWBW](https://github.com/wwarthen/RomWBW) - System Software for Z80/Z180/Z280 Computers
 - [RC2014Z80/RC2014](https://github.com/RC2014Z80/RC2014) - Official RC2014 repository for hardware schematics / software and more!
 - [joswinemmanuel/Assembly-Language-8051](https://github.com/joswinemmanuel/Assembly-Language-8051) - A collection of assembly language programs for the 8051 microcontroller, showcasing fundamental concepts and practical implementations.
 - [CityAceE/specialist_assembly](https://github.com/CityAceE/specialist_assembly) - 
@@ -332,6 +332,9 @@
 
 ## C 
 
+- [lbthomsen/DAPLink](https://github.com/lbthomsen/DAPLink) - 
+- [Ebiroll/RAK811_BreakBoard](https://github.com/Ebiroll/RAK811_BreakBoard) - RAK811_BreakBoard for platformio from https://github.com/RAKWireless/RAK811_BreakBoard
+- [Ebiroll/esp32_blackmagic](https://github.com/Ebiroll/esp32_blackmagic) - esp32 wifi debugger for ARM Cortex microcontrollers https://github.com/blacksphere/blackmagic
 - [foldvarid93/JBC_SolderingStation](https://github.com/foldvarid93/JBC_SolderingStation) - JBC_SolderingStation
 - [hrandib/jbc_station](https://github.com/hrandib/jbc_station) - 3 channel universal soldering station for T12, T115, T210, T245, T470 handles
 - [gusmanb/micropicodrive](https://github.com/gusmanb/micropicodrive) - Internal microdrive replacement for the Sinclair QL
@@ -595,7 +598,7 @@
 - [leaflabs/maple-bootloader](https://github.com/leaflabs/maple-bootloader) - Bootloader firmware for the Maple ARM Cortex-M3 development board from LeafLabs
 - [WeActStudio/STM32duino-bootloader](https://github.com/WeActStudio/STM32duino-bootloader) - Bootloader for STM32F103 boards, for use with the Arduino_STM32 repo and the Arduino IDE
 - [WeActStudio/STM32_HID_Bootloader](https://github.com/WeActStudio/STM32_HID_Bootloader) - Driverless USB HID bootloader and flashing tool for STM32F10X && STM32F4 devices
-- [lvgl/lvgl](https://github.com/lvgl/lvgl) - LVGL is a free, full-featured embedded UI library for small MCUs and 3D-capable MPUs, enhanced by LVGL Pro, a professional editor and tooling.
+- [lvgl/lvgl](https://github.com/lvgl/lvgl) - A free and full-featured embedded UI library for small MCUs and 3D-capable MPUs. Use it directly in C, or go declarative with LVGL XML for AI integration, Figma import, live preview, and UI updates wi
 - [LonelyWolf/stm32](https://github.com/LonelyWolf/stm32) - STM32 stuff
 - [cropinghigh/sdrpp-tetra-demodulator](https://github.com/cropinghigh/sdrpp-tetra-demodulator) - Tetra demodulator plugin for SDR++ (output can be fed to tetra-rx from osmo-tetra)
 - [microtechnics-main/stm32-st7735-library](https://github.com/microtechnics-main/stm32-st7735-library) - STM32 library for displays with ST7735 controller.
@@ -1116,7 +1119,6 @@
 - [darkbyte-ru/Nixie-Clock-esp32](https://github.com/darkbyte-ru/Nixie-Clock-esp32) - Yet another nixie tube clock with esp32 heart
 - [wb2osz/direwolf](https://github.com/wb2osz/direwolf) - Dire Wolf is a software "soundcard" AX.25 packet modem/TNC and APRS encoder/decoder. It can be used stand-alone to observe APRS traffic, as a tracker, digipeater, APRStt gateway, or Internet Gateway (
 - [Gjorgjevikj/SmoothLCDProgressBars](https://github.com/Gjorgjevikj/SmoothLCDProgressBars) - Libary for diplaying smooth LCD progress bars on the character based LCD displays for Arduino
-- [Gjorgjevikj/SmoothProgress](https://github.com/Gjorgjevikj/SmoothProgress) - Libary for displaying smooth progress bars on the character based LCD displays for Arduino
 - [mobilinkd/NucleoTNC](https://github.com/mobilinkd/NucleoTNC) - The Nucleo TNC is a breadboard implementation of the Mobilinkd TNC3 using a STM32L432KC Nucleo32 board. This TNC faithfully implements the audio section and EEPROM storage of the TNC3. It omits the ba
 - [skuep/AIOC](https://github.com/skuep/AIOC) - Ham Radio All-in-one-Cable
 - [sq5bpf/k5prog](https://github.com/sq5bpf/k5prog) - Quansheng UV-K5 EEPROM programmer
@@ -1901,7 +1903,6 @@
 - [Cloudef/wlc](https://github.com/Cloudef/wlc) - High-level Wayland compositor library
 - [cdown/clipmenu](https://github.com/cdown/clipmenu) - Clipboard management using dmenu
 - [swaywm/sway](https://github.com/swaywm/sway) - i3-compatible Wayland compositor
-- [geany/geany](https://github.com/geany/geany) - A fast and lightweight IDE
 - [mattiasnilsen/lifebar](https://github.com/mattiasnilsen/lifebar) - Transparent workspace bar for i3 window manager.
 - [lynks--/lifebar](https://github.com/lynks--/lifebar) - Transparent workspace bar for i3 window manager.
 - [qnikst/kbdd](https://github.com/qnikst/kbdd) - keyboard library for per-window keyboard layout
@@ -3095,7 +3096,7 @@
 - [RobTillaart/PERIPUMP](https://github.com/RobTillaart/PERIPUMP) - Arduino library for peristaltic pump DFR0523 and compatibles.
 - [RobTillaart/PinInGroup](https://github.com/RobTillaart/PinInGroup) - Arduino library to group reading to 16 input pins in one command
 - [RobTillaart/PinOutGroup](https://github.com/RobTillaart/PinOutGroup) - Arduino library to group writing to 16 output pins in one command
-- [RobTillaart/PIR](https://github.com/RobTillaart/PIR) - Arduino library for 8 channel PIR detection system based upon PCF8574.
+- [RobTillaart/PIR](https://github.com/RobTillaart/PIR) - Arduino library for 8 channel PIR detection system.
 - [RobTillaart/Prandom](https://github.com/RobTillaart/Prandom) - Arduino library for random numbers with Python Random interface
 - [RobTillaart/PrintCharArray](https://github.com/RobTillaart/PrintCharArray) - Arduino library to print to a char array
 - [RobTillaart/PrintSize](https://github.com/RobTillaart/PrintSize) - Arduino library to determine the length of print statements
@@ -5146,6 +5147,7 @@
 
 ## FreeMarker 
 
+- [esden/stm32cube-database](https://github.com/esden/stm32cube-database) - STM32Cube database mirror/history tracking repository
 - [mozilla/testpilot](https://github.com/mozilla/testpilot) - Test Pilot is a platform for performing controlled tests of new product concepts in Firefox
 
 ## G-code 
@@ -5574,8 +5576,13 @@
 
 - [brown-uk/dict_uk](https://github.com/brown-uk/dict_uk) - Project to generate POS tag dictionary for Ukrainian language
 
+## HLASM 
+
+- [wwarthen/RomWBW](https://github.com/wwarthen/RomWBW) - System Software for Z80/Z180/Z280 Computers
+
 ## HTML 
 
+- [nightgryphon/LInTech-network](https://github.com/nightgryphon/LInTech-network) - Reconstructing USSR school retro PC network by LInTech
 - [abhra0897/LameUI_docs](https://github.com/abhra0897/LameUI_docs) - gh-page repo of LameUI documentations. Main repo: github.com/abhra0897/LameUI
 - [yingchaotw/STLinkV3_Adapter](https://github.com/yingchaotw/STLinkV3_Adapter) - This adapter board was designed to retain the STDC14 connector from stlink-v3.
 - [RadioOperator/STLinkV3_Adapter](https://github.com/RadioOperator/STLinkV3_Adapter) - This adapter board was designed to retain the STDC14 connector from stlinkv3-mini.
@@ -5626,6 +5633,7 @@
 - [twofas/2fas-browser-extension](https://github.com/twofas/2fas-browser-extension) - Source code for 2FAS Auth Browser Extension
 - [kholia/Easy-Transceiver](https://github.com/kholia/Easy-Transceiver) - Easy Digital 'FT8' Transceiver. Easy-Transceiver v0.01.
 - [kholia/Easy-Digital-Beacons-v1](https://github.com/kholia/Easy-Digital-Beacons-v1) - A simple and easy Arduino / Pi Pico / ESP8266-powered WSPR, FT8, and FT4 beacon system which uses NTP + DS3231 RTC for timing. Super extensible! Now comes with optional GPS support.
+- [Gjorgjevikj/SmoothProgress](https://github.com/Gjorgjevikj/SmoothProgress) - Libary for displaying smooth progress bars on the character based LCD displays for Arduino
 - [fmalpartida/New-LiquidCrystal](https://github.com/fmalpartida/New-LiquidCrystal) - Clone of the new liquid crystal library from: https://bitbucket.org/fmalpartida/new-liquidcrystal
 - [f4goh/WSPR](https://github.com/f4goh/WSPR) - Weak Signal Propagation Reporter on a breadboard
 - [jackaudio/jackaudio.github.com](https://github.com/jackaudio/jackaudio.github.com) - jackaudio's Website and Wiki hosted at github
@@ -5742,6 +5750,7 @@
 
 ## Java 
 
+- [flauschtrud/broccoli](https://github.com/flauschtrud/broccoli) - Broccoli is a free recipe app that lets you build your own personal recipe collection and helps you cook in a more eco-friendly way.
 - [dgatf/jlac](https://github.com/dgatf/jlac) - Sump's Logic Analyzer Client
 - [syntelos/jlac](https://github.com/syntelos/jlac) - Sump's Logic Analyzer Client
 - [redhat-developer/lsp4ij](https://github.com/redhat-developer/lsp4ij) - LSP & DAP Client for IntelliJ
@@ -6295,6 +6304,7 @@
 
 ## Lua 
 
+- [navid-m/hexal-plugins](https://github.com/navid-m/hexal-plugins) - Plugins for the Hexal Text Editor
 - [ajitjadhav28/conky-config](https://github.com/ajitjadhav28/conky-config) - Conky config with Font Awesome for laptop
 - [hrandib/conky-config](https://github.com/hrandib/conky-config) - Conky config with Font Awesome for laptop
 - [joryeugene/dadbod-grip.nvim](https://github.com/joryeugene/dadbod-grip.nvim) - Dadbod Grip turns database tables into editable Vim buffers, with schema browsing, staged mutations, generated SQL, relationship navigation, and cross-database federation inside Neovim.
@@ -6915,7 +6925,7 @@
 - [tomiis4/hypersonic.nvim](https://github.com/tomiis4/hypersonic.nvim) - A Neovim plugin that provides an explanation for regular expressions.
 - [smoka7/multicursors.nvim](https://github.com/smoka7/multicursors.nvim) - A multi cursor plugin for Neovim.
 - [nvim-zh/colorful-winsep.nvim](https://github.com/nvim-zh/colorful-winsep.nvim) - Make your nvim window separators colorful
-- [thibthib18/glab.nvim](https://github.com/thibthib18/glab.nvim) - 
+- [thibthib18/glab.nvim](https://github.com/thibthib18/glab.nvim) - GitLab merge requests in Neovim: browse, read and diff MRs with Telescope and diffview
 - [yorickpeterse/nvim-window](https://github.com/yorickpeterse/nvim-window) - Easily jump between NeoVim windows.
 - [GCBallesteros/NotebookNavigator.nvim](https://github.com/GCBallesteros/NotebookNavigator.nvim) - A neovim plugin to navigate and execute code cells
 - [linrongbin16/gitlinker.nvim](https://github.com/linrongbin16/gitlinker.nvim) - Maintained fork of ruifm's gitlinker, refactored with bug fixes, ssh aliases, blame support and other improvements.
@@ -8091,7 +8101,7 @@
 - [hrsh7th/cmp-path](https://github.com/hrsh7th/cmp-path) - nvim-cmp source for path
 - [hrsh7th/cmp-buffer](https://github.com/hrsh7th/cmp-buffer) - nvim-cmp source for buffer words
 - [ful1e5/onedark.nvim](https://github.com/ful1e5/onedark.nvim) - Atom's iconic One Dark theme for Neovim, written in Lua
-- [thibthib18/mongo-nvim](https://github.com/thibthib18/mongo-nvim) - Mongo Integration in Neovim
+- [thibthib18/mongo-nvim](https://github.com/thibthib18/mongo-nvim) - Interactive MongoDB exploration and development tooling for Neovim
 - [Yoliani/YetAnotherNeovimConfig](https://github.com/Yoliani/YetAnotherNeovimConfig) - Configuración de Neovim con lua
 - [numToStr/Comment.nvim](https://github.com/numToStr/Comment.nvim) - :brain: :muscle: // Smart and powerful comment plugin for neovim. Supports treesitter, dot repeat, left-right/up-down motions, hooks, and more
 - [Furkanzmc/options.nvim](https://github.com/Furkanzmc/options.nvim) - A small library to create custom options
@@ -8240,7 +8250,7 @@
 - [eira-fransham/chat-lua](https://github.com/eira-fransham/chat-lua) - Proof-of-concept chat eDSL in Lua using coroutines
 - [winston0410/cmd-parser.nvim](https://github.com/winston0410/cmd-parser.nvim) - A command-line parser for neovim for plugin authors.
 - [monsonjeremy/onedark.nvim](https://github.com/monsonjeremy/onedark.nvim) - OneDark NeoVim theme written in Lua
-- [navarasu/onedark.nvim](https://github.com/navarasu/onedark.nvim) - One Dark & Light colorscheme for Neovim in Lua, inspired by Atom. 6 dark styles, each with a light version, plus themes for Ghostty, kitty, Alacritty, WezTerm, iTerm2, tmux and more.
+- [navarasu/onedark.nvim](https://github.com/navarasu/onedark.nvim) - One Dark & Light themes for Neovim, VS Code, Sublime Text and terminals. One Dark Classic: 6 styles, each with a light version (Ghostty, kitty, Alacritty, WezTerm, iTerm2, Windows Terminal).
 - [Shatur/neovim-session-manager](https://github.com/Shatur/neovim-session-manager) - A simple wrapper around :mksession.
 - [ethanholz/nvim-lastplace](https://github.com/ethanholz/nvim-lastplace) - A Lua rewrite of vim-lastplace
 - [eugen0329/vim-concertina](https://github.com/eugen0329/vim-concertina) - Accordion-like windows layout
@@ -9990,6 +10000,7 @@
 - [FlKo/LazarusDockedDesktops](https://github.com/FlKo/LazarusDockedDesktops) - Desktop configuration files for Lazarus IDE
 - [Olivine-Labs/lua-style-guide](https://github.com/Olivine-Labs/lua-style-guide) - Olivine Labs Lua Style Guide
 - [begoon/rk86.ru](https://github.com/begoon/rk86.ru) - 
+- [geany/geany](https://github.com/geany/geany) - A fast and lightweight IDE
 - [bungle/awesome-resty](https://github.com/bungle/awesome-resty) - A List of Quality OpenResty Libraries, and Resources.
 - [micro-editor/plugin-channel](https://github.com/micro-editor/plugin-channel) - Official plugin channel for micro
 - [viluon/LuaExtended](https://github.com/viluon/LuaExtended) - An improved ST3 Lua syntax definition.
@@ -10042,6 +10053,7 @@
 
 ## PHP 
 
+- [crispilly/brassica](https://github.com/crispilly/brassica) - Web app for managing and editing recipes in .broccoli format. Compatible with the Broccoli app.
 - [nextcloud/server](https://github.com/nextcloud/server) - ☁️ Nextcloud server, a safe home for all your data
 - [medariox/scrapeer](https://github.com/medariox/scrapeer) - Essential PHP library that scrapes HTTP(S) and UDP trackers for torrent information.
 - [TasmoAdmin/TasmoAdmin](https://github.com/TasmoAdmin/TasmoAdmin) - TasmoAdmin is an administrative platform for devices flashed with Tasmota
@@ -10187,6 +10199,11 @@
 
 ## Python 
 
+- [yaqwsx/PcbDraw-Lib](https://github.com/yaqwsx/PcbDraw-Lib) - Model library for PcbDraw - https://github.com/yaqwsx/PcbDraw
+- [yaqwsx/PcbDraw](https://github.com/yaqwsx/PcbDraw) - Convert your KiCAD board into a nicely looking 2D drawing suitable for pinout diagrams
+- [yaqwsx/KiKit](https://github.com/yaqwsx/KiKit) - Automation tools for KiCAD
+- [yaqwsx/Pinion](https://github.com/yaqwsx/Pinion) - Generate interactive and nice-looking diagrams for your PCBs!
+- [yaqwsx/jlcparts](https://github.com/yaqwsx/jlcparts) - Better parametric search for components available for JLC PCB assembly
 - [raspberrypi/documentation](https://github.com/raspberrypi/documentation) - The official documentation for Raspberry Pi computers and microcontrollers
 - [sigrokproject/sigrok-meter](https://github.com/sigrokproject/sigrok-meter) - Read-only mirror of the official repo at git://sigrok.org/sigrok-meter. Pull requests welcome. Please file bugreports at sigrok.org/bugzilla.
 - [sigrokproject/libsigrokdecode](https://github.com/sigrokproject/libsigrokdecode) - Read-only mirror of the official repo at git://sigrok.org/libsigrokdecode. Pull requests welcome. Please file bugreports at sigrok.org/bugzilla.
@@ -10474,7 +10491,7 @@
 - [magnetrwn/python-periphery-tm1637](https://github.com/magnetrwn/python-periphery-tm1637) - This module contains functions to drive the TM1637 display module as well as clock, scrolling ASCII text and system information functionality. Attaching this to a SBC can give useful insight on the sy
 - [mcauser/micropython-tm1637](https://github.com/mcauser/micropython-tm1637) - MicroPython driver for TM1637 quad 7-segment LED modules
 - [mcauser/micropython-tm1638](https://github.com/mcauser/micropython-tm1638) - MicroPython driver for TM1638 dual quad 7-segment LED modules with switches
-- [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) - AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters.
+- [Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) - AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.
 - [oobabooga/textgen](https://github.com/oobabooga/textgen) - Open-source desktop app for local LLMs. Text, vision, tool-calling, OpenAI/Anthropic-compatible API. 100% private.
 - [blacklight/nvim-http](https://github.com/blacklight/nvim-http) - An HTTP client for neovim inspired by vscode-restclient and the IntelliJ HTTP client
 - [RobSis/zsh-completion-generator](https://github.com/RobSis/zsh-completion-generator) - Plugin that generates completion functions automatically from getopt-style help texts
@@ -11248,9 +11265,11 @@
 
 ## Rust 
 
+- [navid-m/hexal](https://github.com/navid-m/hexal) - A modal text editor aiming to supersede Helix
 - [rp-rs/rp-hal-boards](https://github.com/rp-rs/rp-hal-boards) - Board Support Packages for RP2040 based PCBs
 - [halilkhrmn/dpimech](https://github.com/halilkhrmn/dpimech) - Cross platform DPI bypass manager with some extra things
 - [tauri-apps/tauri](https://github.com/tauri-apps/tauri) - Build smaller, faster, and more secure desktop and mobile applications with a web frontend.
+- [btmux-dev/btmux](https://github.com/btmux-dev/btmux) - A persistent terminal workspace and session manager for desktop, browser, and mobile. tmux-style UI, built-in dev tools, and coding agent support.
 - [altsem/gitu](https://github.com/altsem/gitu) - A TUI Git client inspired by Magit
 - [embassy-rs/trouble](https://github.com/embassy-rs/trouble) - A Rust BLE Host stack
 - [AriZuu/ds18b20](https://github.com/AriZuu/ds18b20) - 
@@ -11908,7 +11927,7 @@
 - [raghur/zsh-arduino](https://github.com/raghur/zsh-arduino) - zsh plugin for arduino build, upload and monitor
 - [JoshuaEstes/pms](https://github.com/JoshuaEstes/pms) - Framework for managing different shells. Allows easy switching between them, plugins, themes, and more.
 - [alexbarton/ax-zsh](https://github.com/alexbarton/ax-zsh) - Modular configuration system for the Z shell (ZSH)
-- [mattmc3/antidote](https://github.com/mattmc3/antidote) - https://antidote.sh - the cure to slow zsh plugin management
+- [mattmc3/antidote](https://github.com/mattmc3/antidote) - ⚗️ antidote - the cure to slow zsh plugin management (https://antidote.sh)
 - [PatrickF1/colored_man_pages.fish](https://github.com/PatrickF1/colored_man_pages.fish) - Fish shell plugin to colorize man pages
 - [tarjoilija/zgen](https://github.com/tarjoilija/zgen) - A lightweight and simple plugin manager for ZSH
 - [agkozak/zcomet](https://github.com/agkozak/zcomet) - zcomet - Fast, Simple Zsh Plugin Manager
@@ -12449,7 +12468,7 @@
 - [ashinkarov/i3-extras](https://github.com/ashinkarov/i3-extras) - Repository to keep patches and extras for i3 window manager.
 - [Ponce/slackbuilds](https://github.com/Ponce/slackbuilds) - fork of master branch from git://git.slackbuilds.org/slackbuilds.git (read more on wiki). If you want to fork/pull request do it only over master (the other branches are temporary and are always rebas
 - [codeinclined/rice-scripts](https://github.com/codeinclined/rice-scripts) - A set of scripts I have made while ricing my Linux systems to make things more convenient or beautiful.
-- [mbadolato/iTerm2-Color-Schemes](https://github.com/mbadolato/iTerm2-Color-Schemes) - Our next-generation, interactive app is currently in beta!  Come try it out at terminalthemes.com! Over 1000 terminal color schemes/themes for iTerm, with ports to Terminal, Konsole, PuTTY, Xresources
+- [mbadolato/iTerm2-Color-Schemes](https://github.com/mbadolato/iTerm2-Color-Schemes) - Our next-generation, interactive app is currently in beta!  Come try it out at terminalthemes.com! Over 1200 terminal color schemes/themes for iTerm, with ports to Terminal, Konsole, PuTTY, Xresources
 - [acrisci/i3ipc-lua](https://github.com/acrisci/i3ipc-lua) - An improved Lua library to control i3wm
 - [sbopkg/sbopkg](https://github.com/sbopkg/sbopkg) - Slackbuilds.org Package Browser
 - [rvm/rvm](https://github.com/rvm/rvm) - Ruby enVironment Manager (RVM)
@@ -12551,7 +12570,6 @@
 - [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) - 🙌 OpenHands: AI-Driven Development
 - [e2b-dev/e2b-cookbook](https://github.com/e2b-dev/e2b-cookbook) - Examples of using E2B
 - [vercel-labs/wterm](https://github.com/vercel-labs/wterm) - A terminal emulator for the web
-- [btmux-dev/btmux](https://github.com/btmux-dev/btmux) - A persistent terminal workspace and session manager for desktop, browser, and mobile. tmux-style UI, built-in dev tools, and coding agent support.
 - [withastro/starlight](https://github.com/withastro/starlight) - 🌟 Build beautiful, accessible, high-performance documentation websites with Astro
 - [kirodotdev/Kiro](https://github.com/kirodotdev/Kiro) - Kiro is an agentic IDE that works alongside you from prototype to production.
 - [microsoft/vscode-makefile-tools](https://github.com/microsoft/vscode-makefile-tools) - Makefile Tools offers a robust workflow for Makefile projects in VS Code, with pre and post-configure script automation, easy configuration switching, and IntelliSense support for Makefile. The custom
