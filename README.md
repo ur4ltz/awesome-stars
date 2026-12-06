@@ -199,6 +199,8 @@
 
 ## Assembly 
 
+- [vadrov/tetris-zx-spectrum-z80-asm](https://github.com/vadrov/tetris-zx-spectrum-z80-asm) - Tetris game for ZX-Spectrum 48 (and compatible). The toy was written by me in 1996 in Z80 assembler in the Gens program from HiSoft's DevPack (1983). In 2020, the program source code from Gens was rec
+- [ChokshiUtsav/BitTorrent](https://github.com/ChokshiUtsav/BitTorrent) - Bit torrent application written for KolibriOS in assembly language
 - [gusmanb/ZXBasicStudio](https://github.com/gusmanb/ZXBasicStudio) - 
 - [gusmanb/ArkosTrackerToZXBasic](https://github.com/gusmanb/ArkosTrackerToZXBasic) - Commandline tool to convert Arkos Tracker 2 songs to ZX Basic source files
 - [zombu4/121GW-Open-Firmware](https://github.com/zombu4/121GW-Open-Firmware) - Open replacement firmware for the EEVblog 121GW multimeter in Thumb-2 assembly, with a full emulator
@@ -332,6 +334,12 @@
 
 ## C 
 
+- [vadrov/stm32f401ccu6-usb-vcp-clone-windows-desktop-to-display](https://github.com/vadrov/stm32f401ccu6-usb-vcp-clone-windows-desktop-to-display) - Playing streaming video (motion jpeg). The server (computer) continuously takes screenshots of the desktop, encodes them in jpeg and transmits via VCP them to the client (microcontroller). The microco
+- [vadrov/stm32f401ccu6_ili9341_st7789_Read_Memory](https://github.com/vadrov/stm32f401ccu6_ili9341_st7789_Read_Memory) - The project demonstrates reading pixel color data from the ili9341 (full-duplex spi with MOSI and MISO lines) and st7789 (half-duplex spi with SDA line) displays controllers memory into a buffer for f
+- [vadrov/esp32_display_spi_dma_low_layer_driver_jpeg_rendering](https://github.com/vadrov/esp32_display_spi_dma_low_layer_driver_jpeg_rendering) - ESP32 low layer driver for spi displays (esp-idf-v5.1.2). Optimized JPEG decoder. Demonstration of line-by-line graphics rendering running on two cpu cores.
+- [vadrov/stm32f4_fast_optimized_avi_player_osd](https://github.com/vadrov/stm32f4_fast_optimized_avi_player_osd) - Highly optimized STM32 AVI video player with OSD menu. MJPEG video stream, MP3 audio stream.
+- [vadrov/stm32g031f6p6-ws2812b-led-strips-screen-controller](https://github.com/vadrov/stm32g031f6p6-ws2812b-led-strips-screen-controller) - LED controller for displaying graphic information on a screen consisting of strips connected in series with addressable LEDs on a ws2812b chip. The LED controller is assembled on a circuit board using
+- [vadrov/stm32f407vet6_display_fsmc_ili9488_ili9341_st7789_xpt2046](https://github.com/vadrov/stm32f407vet6_display_fsmc_ili9488_ili9341_st7789_xpt2046) - Connecting a display with a parallel interface to a popular development board based on the stm32f407vet6 microcontroller (FSMC DMA). Connecting an XPT2046 resistive touchscreen controller. JPEG decode
 - [lbthomsen/DAPLink](https://github.com/lbthomsen/DAPLink) - 
 - [Ebiroll/RAK811_BreakBoard](https://github.com/Ebiroll/RAK811_BreakBoard) - RAK811_BreakBoard for platformio from https://github.com/RAKWireless/RAK811_BreakBoard
 - [Ebiroll/esp32_blackmagic](https://github.com/Ebiroll/esp32_blackmagic) - esp32 wifi debugger for ARM Cortex microcontrollers https://github.com/blacksphere/blackmagic
@@ -8665,7 +8673,7 @@
 - [glepnir/nvim](https://github.com/glepnir/nvim) - neovim configuration written in lua
 - [nvimdev/zephyr-nvim](https://github.com/nvimdev/zephyr-nvim) - A dark neovim colorscheme written in lua
 - [nvimdev/galaxyline.nvim](https://github.com/nvimdev/galaxyline.nvim) - neovim statusline plugin written in lua
-- [budswa/nvim](https://github.com/budswa/nvim) - 
+- [confit-co/nvim](https://github.com/confit-co/nvim) - 
 - [svermeulen/vimpeccable-lua-vimrc-advanced-example](https://github.com/svermeulen/vimpeccable-lua-vimrc-advanced-example) - 
 - [svermeulen/vimpeccable-lua-vimrc-example](https://github.com/svermeulen/vimpeccable-lua-vimrc-example) - 
 - [chipsenkbeil/vimwiki.nvim](https://github.com/chipsenkbeil/vimwiki.nvim) - Neovim plugin that offers enhanced and alternative functionality for the vimwiki language.
@@ -8863,6 +8871,7 @@
 - [rxi/json.lua](https://github.com/rxi/json.lua) - A lightweight JSON library for Lua
 - [rxi/lite-plugins](https://github.com/rxi/lite-plugins) - Plugins for the lite text editor
 - [rxi/lite](https://github.com/rxi/lite) - A lightweight text editor written in Lua
+- [nvim-treesitter/nvim-treesitter](https://github.com/nvim-treesitter/nvim-treesitter) - Nvim Treesitter configurations and abstraction layer
 - [creationix/weblit](https://github.com/creationix/weblit) - A web framework for luvit 2.0 and lit
 - [pkulchenko/serpent](https://github.com/pkulchenko/serpent) - Lua serializer and pretty printer.
 - [rokf/widgets](https://github.com/rokf/widgets) - Widgets for the awesome window manager (https://awesomewm.org)
@@ -10294,7 +10303,7 @@
 - [alberti42/tmux-fzf-links](https://github.com/alberti42/tmux-fzf-links) - 🚀 Open any kind of link with highly customizable matching patterns
 - [vcs-python/g](https://github.com/vcs-python/g) - g: Sync your current directories VCS (or reach for one via `--cwd`)
 - [vcs-python/libvcs](https://github.com/vcs-python/libvcs) - ⚙️ Lite, typed, pythonic utilities for git, svn, mercurial, etc.
-- [vcs-python/vcspull](https://github.com/vcs-python/vcspull) - 🔄 Synchronize projects via yaml/json manifest. Built using `libvcs`.
+- [vcs-python/vcspull](https://github.com/vcs-python/vcspull) - 🔄 Synchronize projects via yaml/json manifest. Built using libvcs.
 - [tony/tmuxp-config](https://github.com/tony/tmuxp-config) - Configs for tmuxp (https://github.com/tony/tmuxp)
 - [kuroko-lang/kuroko](https://github.com/kuroko-lang/kuroko) - Dialect of Python with explicit variable declaration and block scoping, with a lightweight and easy-to-embed bytecode compiler and interpreter.
 - [dandavison/tools](https://github.com/dandavison/tools) - Command-line tools
@@ -11265,6 +11274,7 @@
 
 ## Rust 
 
+- [parallelno/v6asm](https://github.com/parallelno/v6asm) - CLI Intel 8080/Z80 assembler
 - [navid-m/hexal](https://github.com/navid-m/hexal) - A modal text editor aiming to supersede Helix
 - [rp-rs/rp-hal-boards](https://github.com/rp-rs/rp-hal-boards) - Board Support Packages for RP2040 based PCBs
 - [halilkhrmn/dpimech](https://github.com/halilkhrmn/dpimech) - Cross platform DPI bypass manager with some extra things
@@ -12563,7 +12573,6 @@
 - [bennypowers/webc.nvim](https://github.com/bennypowers/webc.nvim) - WebC Support for NeoVim
 - [RRethy/nvim-treesitter-textsubjects](https://github.com/RRethy/nvim-treesitter-textsubjects) - Location and syntax aware text objects which *do what you mean*
 - [nvim-treesitter/nvim-treesitter-textobjects](https://github.com/nvim-treesitter/nvim-treesitter-textobjects) - 
-- [nvim-treesitter/nvim-treesitter](https://github.com/nvim-treesitter/nvim-treesitter) - Nvim Treesitter configurations and abstraction layer
 
 ## TypeScript 
 
