@@ -334,6 +334,9 @@
 
 ## C 
 
+- [thanks4opensource/stm32flash](https://github.com/thanks4opensource/stm32flash) - Clone/fork of https://sourceforge.net/p/stm32flash/code/ci/master/tree/
+- [thanks4opensource/buck50](https://github.com/thanks4opensource/buck50) - STM32F103 logic analyzer and more
+- [ddrown/stm32-sump](https://github.com/ddrown/stm32-sump) - 7.2MHz logic analyzer speaking the SUMP protocol for the stm32f103
 - [vadrov/stm32f401ccu6-usb-vcp-clone-windows-desktop-to-display](https://github.com/vadrov/stm32f401ccu6-usb-vcp-clone-windows-desktop-to-display) - Playing streaming video (motion jpeg). The server (computer) continuously takes screenshots of the desktop, encodes them in jpeg and transmits via VCP them to the client (microcontroller). The microco
 - [vadrov/stm32f401ccu6_ili9341_st7789_Read_Memory](https://github.com/vadrov/stm32f401ccu6_ili9341_st7789_Read_Memory) - The project demonstrates reading pixel color data from the ili9341 (full-duplex spi with MOSI and MISO lines) and st7789 (half-duplex spi with SDA line) displays controllers memory into a buffer for f
 - [vadrov/esp32_display_spi_dma_low_layer_driver_jpeg_rendering](https://github.com/vadrov/esp32_display_spi_dma_low_layer_driver_jpeg_rendering) - ESP32 low layer driver for spi displays (esp-idf-v5.1.2). Optimized JPEG decoder. Demonstration of line-by-line graphics rendering running on two cpu cores.
@@ -2041,6 +2044,7 @@
 
 ## C# # 
 
+- [pliable3/STM32-Logic-Analyzer](https://github.com/pliable3/STM32-Logic-Analyzer) - Very inexpensive Logic Analyzer employing an STM32 F4/F3 Discovery board to capture inputs and transmit them to a PC for graphic display. C code for the micro and C# code for the Windows PC.
 - [EEVblog/EEVblog-121GW](https://github.com/EEVblog/EEVblog-121GW) - A Multimeter Application. For nightly builds goto: https://gitlab.com/Sepps/app-121gw
 - [stratumauth/app](https://github.com/stratumauth/app) - 📱 Two-Factor Authentication (2FA) client for Android + Wear OS
 - [PowerShell/PowerShell](https://github.com/PowerShell/PowerShell) - PowerShell for every system!
@@ -2075,6 +2079,7 @@
 
 ## C++ 
 
+- [aster94/logic-analyzer](https://github.com/aster94/logic-analyzer) - Logic Analyzer, for Arduino, AVR, ESP8266 and STM32 with a very nice working processing interface, you could run it also on any Android device.
 - [dgatf/OpenHantek6022](https://github.com/dgatf/OpenHantek6022) - OpenHantek6022 is a DSO software for Hantek USB digital signal oscilloscopes 6022BE / BL. Development OS is Debian Linux, but the program also works on FreeBSD, MacOS, RaspberryPi and Windows. No supp
 - [OpenHantek/OpenHantek6022](https://github.com/OpenHantek/OpenHantek6022) - OpenHantek6022 is a DSO software for Hantek USB digital signal oscilloscopes 6022BE / BL. Development OS is Debian Linux, but the program also works on FreeBSD, MacOS, RaspberryPi and Windows. No supp
 - [dgatf/pulseview](https://github.com/dgatf/pulseview) - Read-only mirror of the official repo at git://sigrok.org/pulseview. Pull requests welcome. Please file bugreports at sigrok.org/bugzilla.
@@ -6149,6 +6154,7 @@
 - [dstillman/amo-validator-bypass](https://github.com/dstillman/amo-validator-bypass) - 
 - [gorhill/uMatrix](https://github.com/gorhill/uMatrix) - uMatrix: Point and click matrix to filter net requests according to source, destination and type
 - [virgo-agent-toolkit/virgo.js](https://github.com/virgo-agent-toolkit/virgo.js) - Library for agents in node.js
+- [markedjs/marked](https://github.com/markedjs/marked) - A markdown parser and compiler. Built for speed.
 - [powerman/userjs-github-asciidoc](https://github.com/powerman/userjs-github-asciidoc) - UserJS for GitHub: fix Asciidoc rendering
 - [gorhill/uBlock](https://github.com/gorhill/uBlock) - uBlock Origin - An efficient blocker for Chromium and Firefox. Fast and lean.
 - [runpaint/vim-recipes](https://github.com/runpaint/vim-recipes) - A cookbook for the Vim text editor.
@@ -10062,6 +10068,7 @@
 
 ## PHP 
 
+- [sh4rkt3ch/TagShift](https://github.com/sh4rkt3ch/TagShift) - Auto* replacement with built in scheduler
 - [crispilly/brassica](https://github.com/crispilly/brassica) - Web app for managing and editing recipes in .broccoli format. Compatible with the Broccoli app.
 - [nextcloud/server](https://github.com/nextcloud/server) - ☁️ Nextcloud server, a safe home for all your data
 - [medariox/scrapeer](https://github.com/medariox/scrapeer) - Essential PHP library that scrapes HTTP(S) and UDP trackers for torrent information.
@@ -10208,6 +10215,7 @@
 
 ## Python 
 
+- [processing/libprocessing](https://github.com/processing/libprocessing) - An experimental implementation of the Processing API in Rust
 - [yaqwsx/PcbDraw-Lib](https://github.com/yaqwsx/PcbDraw-Lib) - Model library for PcbDraw - https://github.com/yaqwsx/PcbDraw
 - [yaqwsx/PcbDraw](https://github.com/yaqwsx/PcbDraw) - Convert your KiCAD board into a nicely looking 2D drawing suitable for pinout diagrams
 - [yaqwsx/KiKit](https://github.com/yaqwsx/KiKit) - Automation tools for KiCAD
@@ -11307,7 +11315,7 @@
 - [stm32-rs/stm32f4xx-hal](https://github.com/stm32-rs/stm32f4xx-hal) - A Rust embedded-hal HAL for all MCUs in the STM32 F4 family
 - [Disasm/stm32f4xx-hal](https://github.com/Disasm/stm32f4xx-hal) - A Rust embedded-hal HAL for all MCUs in the STM32 F4 family
 - [stm32-rs/synopsys-usb-otg](https://github.com/stm32-rs/synopsys-usb-otg) - usb-device implementation for Synopsys USB OTG IP cores
-- [fallow-rs/fallow](https://github.com/fallow-rs/fallow) - Codebase intelligence for TypeScript and JavaScript. Health, complexity hotspots, duplication, architecture boundaries, circular dependencies, design-system drift, and unused code, from one graph. CLI
+- [fallow-rs/fallow](https://github.com/fallow-rs/fallow) - Keep TypeScript and JavaScript codebases clean without reading every line. Catches dead code, duplication, architecture rule violations, import cycles, complexity hotspots, styling drift, and weak tes
 - [dhruvasagar/lattice](https://github.com/dhruvasagar/lattice) - A modal, GPU-accelerated, plugin-first text editor in Rust
 - [dhruvasagar/cursed-timer](https://github.com/dhruvasagar/cursed-timer) - A Console Rubik Cube's Timer using tui-rs
 - [ewhauser/shuck](https://github.com/ewhauser/shuck) - A lightning fast shell linter/formatter/LSP server with zsh support
@@ -12803,7 +12811,6 @@
 - [ahmedelgabri/dotfiles](https://github.com/ahmedelgabri/dotfiles) - ~ 🍭 ~
 - [onivim/oni](https://github.com/onivim/oni) - Oni: Modern Modal Editing - powered by Neovim
 - [electron/asar](https://github.com/electron/asar) - Simple extensive tar-like archive format with indexing
-- [markedjs/marked](https://github.com/markedjs/marked) - A markdown parser and compiler. Built for speed.
 - [brackets-userland/brackets-git](https://github.com/brackets-userland/brackets-git) - brackets-git — git extension for adobe/brackets
 
 ## V 
