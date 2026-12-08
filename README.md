@@ -674,7 +674,6 @@
 - [alex-courtis/dwm](https://github.com/alex-courtis/dwm) - 
 - [katef/kgt](https://github.com/katef/kgt) - BNF wrangling and railroad diagrams
 - [katef/libfsm](https://github.com/katef/libfsm) - DFA regular expression library & friends
-- [DependencyCodeEditorLand/Oniguruma](https://github.com/DependencyCodeEditorLand/Oniguruma) - regular expression library
 - [tavianator/bfs](https://github.com/tavianator/bfs) - A breadth-first version of the UNIX find command
 - [dasm-assembler/dasm](https://github.com/dasm-assembler/dasm) - Macro assembler with support for several 8-bit microprocessors
 - [Ho-Ro/ComponentTester](https://github.com/Ho-Ro/ComponentTester) - This repo presents Markus' ComponentTester firmware (https://github.com/Mikrocontroller-net/transistortester/tree/master/Software/Markus and https://github.com/madires/Transistortester-Warehouse) in t
@@ -4376,7 +4375,6 @@
 - [rougier/svg-lib](https://github.com/rougier/svg-lib) - Emacs SVG libraries for creatings tags, icons and bars
 - [Gavinok/emacs.d](https://github.com/Gavinok/emacs.d) - nothing to see here 👀
 - [xFA25E/sxhkd-mode](https://github.com/xFA25E/sxhkd-mode) - Emacs mode for editing sxhkd configuration file
-- [xFA25E/cyrillic-dvorak-im](https://github.com/xFA25E/cyrillic-dvorak-im) - Cyrillic-dvorak input method or emacs
 - [xFA25E/mediainfo-mode](https://github.com/xFA25E/mediainfo-mode) - View media files in emacs
 - [xFA25E/yt-com](https://github.com/xFA25E/yt-com) - Reliable YouTube comments front-end for Emacs using invidious.
 - [xFA25E/pueue](https://github.com/xFA25E/pueue) - Emacs interface for Pueue
@@ -5221,7 +5219,7 @@
 - [joshmedeski/sesh](https://github.com/joshmedeski/sesh) - Smart multiplexer session manager
 - [posener/complete](https://github.com/posener/complete) - bash completion written in go + bash completion for go command
 - [burmilla/os](https://github.com/burmilla/os) - Tiny Linux distro that runs the entire OS as Docker containers
-- [dundee/gdu](https://github.com/dundee/gdu) - Fast disk usage analyzer with console interface written in Go
+- [dundee/gdu](https://github.com/dundee/gdu) - Fast disk usage analyzer with console and web interface written in Go
 - [JanDeDobbeleer/oh-my-posh](https://github.com/JanDeDobbeleer/oh-my-posh) - The most customisable and low-latency cross platform/shell prompt renderer
 - [jezek/xgb](https://github.com/jezek/xgb) - The X Go Binding is a low-level API to communicate with the X server. It is modeled on XCB and supports many X extensions.
 - [elves/elvish](https://github.com/elves/elvish) - Powerful scripting language & versatile interactive shell
@@ -7328,7 +7326,7 @@
 - [folke/neoconf.nvim](https://github.com/folke/neoconf.nvim) - 💼 Neovim plugin to manage global and project-local settings
 - [folke/lazy.nvim](https://github.com/folke/lazy.nvim) - 💤 A modern plugin manager for Neovim
 - [rareitems/printer.nvim](https://github.com/rareitems/printer.nvim) - Neovim plugin adding debug printing operator
-- [EricDriussi/remember-me.nvim](https://github.com/EricDriussi/remember-me.nvim) - Super simple and non-intrusive session management for your projects
+- [ericintheshell/remember-me.nvim](https://github.com/ericintheshell/remember-me.nvim) - Super simple and non-intrusive session management for your projects
 - [trmckay/based.nvim](https://github.com/trmckay/based.nvim) - Neovim plugin to convert numberical base of selection or current word
 - [debugloop/telescope-undo.nvim](https://github.com/debugloop/telescope-undo.nvim) - A telescope extension to view and search your undo tree 🌴
 - [uloco/bluloco.nvim](https://github.com/uloco/bluloco.nvim) - bluloco theme for neovim
@@ -9299,6 +9297,7 @@
 - [mhanberg/.dotfiles](https://github.com/mhanberg/.dotfiles) - My dotfiles
 - [aserowy/dots](https://github.com/aserowy/dots) - dotfiles
 - [jghauser/auto-pandoc.nvim](https://github.com/jghauser/auto-pandoc.nvim) - Use pandoc to convert markdown files according to options from a yaml block
+- [xFA25E/cyrillic-dvorak-im](https://github.com/xFA25E/cyrillic-dvorak-im) - Cyrillic-dvorak input method or emacs
 - [b3nj5m1n/serverdots](https://github.com/b3nj5m1n/serverdots) - 
 - [varbhat/nixcfg](https://github.com/varbhat/nixcfg) - ❄️ configuration of my systems
 - [chayward1/dotfiles](https://github.com/chayward1/dotfiles) - I showed you my source code, pls respond
@@ -12816,7 +12815,7 @@
 ## V 
 
 - [vlang/vls](https://github.com/vlang/vls) - V language server
-- [vlang/ved](https://github.com/vlang/ved) - 1 MB text editor written in V with hardware accelerated text rendering. Compiles in &lt;1s.
+- [vededitor/ved-mini](https://github.com/vededitor/ved-mini) - 1 MB text editor written in V with hardware accelerated text rendering. Compiles in &lt;1s.
 - [vlang/v](https://github.com/vlang/v) - Simple, fast, safe, compiled language for developing maintainable software. Compiles itself in &lt;1s with zero library dependencies. Supports automatic C =&gt; V translation. https://vlang.io
 
 ## VBA 
