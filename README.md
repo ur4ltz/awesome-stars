@@ -130,6 +130,7 @@
 - [Verilog](#verilog)
 - [Vim Script](#vim-script)
 - [Vim Snippet](#vim-snippet)
+- [Vim9 Script](#vim9-script)
 - [Visual Basic](#visual-basic)
 - [Visual Basic 6.0](#visual-basic-6.0)
 - [Vue](#vue)
@@ -334,6 +335,7 @@
 
 ## C 
 
+- [Alex-Zor/zx-rgbi-to-vga-hdmi](https://github.com/Alex-Zor/zx-rgbi-to-vga-hdmi) - RP2040 Zero digital RGBI to VGA/HDMI converter for ZX Spectrum & compatibles. Features Frame Blend (Multicolor/Gigascreen), 512x192 mono, 14/7/3.5MHz DDR auto-detect, and experimental VGA scandoubler.
 - [thanks4opensource/stm32flash](https://github.com/thanks4opensource/stm32flash) - Clone/fork of https://sourceforge.net/p/stm32flash/code/ci/master/tree/
 - [thanks4opensource/buck50](https://github.com/thanks4opensource/buck50) - STM32F103 logic analyzer and more
 - [ddrown/stm32-sump](https://github.com/ddrown/stm32-sump) - 7.2MHz logic analyzer speaking the SUMP protocol for the stm32f103
@@ -2428,7 +2430,7 @@
 - [schreibfaul1/ESP8266-LED-Matrix-Clock](https://github.com/schreibfaul1/ESP8266-LED-Matrix-Clock) - Clock with six 8x8 Led-Matrix, watch my video at YouTube: https://www.youtube.com/watch?v=mea5-qX4O54
 - [schreibfaul1/ESP32-LED-Matrix-Clock](https://github.com/schreibfaul1/ESP32-LED-Matrix-Clock) - Clock with six 8x8 Led-Matrix, similar to my video at YouTube: https://www.youtube.com/watch?v=mea5-qX4O54
 - [schreibfaul1/ESP32-MiniWebRadio](https://github.com/schreibfaul1/ESP32-MiniWebRadio) - Internetradio with ESP32-S3/P4, I2S DAC and SPI/RGB/DSI TFT Display with Touchpad
-- [schreibfaul1/ESP32_Arduino_ESPIDF](https://github.com/schreibfaul1/ESP32_Arduino_ESPIDF) - 
+- [schreibfaul1/AudioI2S_Arduino](https://github.com/schreibfaul1/AudioI2S_Arduino) - 
 - [Yveaux/AC101](https://github.com/Yveaux/AC101) - AC101 audio codec driver library for Arduino
 - [schreibfaul1/ESP32-audioI2S](https://github.com/schreibfaul1/ESP32-audioI2S) - Play mp3 files from SD via I2S
 - [liman324/AD7705](https://github.com/liman324/AD7705) - Скетч и описание
@@ -6846,7 +6848,7 @@
 - [mangelozzi/rgflow.nvim](https://github.com/mangelozzi/rgflow.nvim) - Help you get in the flow with ripgrep in Neovim
 - [luckasRanarison/clear-action.nvim](https://github.com/luckasRanarison/clear-action.nvim) - Predictable LSP code actions
 - [sontungexpt/stcursorword](https://github.com/sontungexpt/stcursorword) - A concise, precise, and high-performance cursor word highlighting plugin for Neovim, implemented in Lua.
-- [sontungexpt/url-open](https://github.com/sontungexpt/url-open) - Minimal plugin allow you to open url under cursor in neovim without netrw with default browser of your system and highlight url
+- [sontungexpt/url-open](https://github.com/sontungexpt/url-open) - A Neovim plugin that highlights and safely opens URLs, local paths, and package references under the cursor. Package-aware for npm, PyPI, Cargo, RubyGems, Go, Composer, NuGet, Maven/Gradle, Docker, Ni
 - [coffebar/neovim-project](https://github.com/coffebar/neovim-project) - Neovim project plugin simplifies project management by maintaining project history and providing quick access to projects via Telescope, snacks.nvim or fzf-lua
 - [cryptomilk/nightcity.nvim](https://github.com/cryptomilk/nightcity.nvim) - 🏙 Night City - A dark colorscheme for Neovim with LSP support
 - [judaew/ronny.nvim](https://github.com/judaew/ronny.nvim) - A dark Neovim colorscheme inspired by Monokai
@@ -9197,6 +9199,7 @@
 - [emacsmirror/epkgs](https://github.com/emacsmirror/epkgs) - Emacs package database
 - [stefandevai/fennel-tic80-game](https://github.com/stefandevai/fennel-tic80-game) - Boilerplate code for a TIC-80 game using Fennel lisp.
 - [tonyaldon/keyboard-layout](https://github.com/tonyaldon/keyboard-layout) - keyboard-layout pools all the needed files to set up my custom XKB keyboard layout (takbl) on Linux Ubuntu.
+- [regolith-linux/regolith-desktop](https://github.com/regolith-linux/regolith-desktop) - Meta package for the Regolith Desktop Environment
 - [kakoune-editor/kakoune-extra-filetypes](https://github.com/kakoune-editor/kakoune-extra-filetypes) - Extra highlighters for the Kakoune editor
 - [drmargarido/surf_monitor](https://github.com/drmargarido/surf_monitor) - Live previewer of changes in your website while you edit the code
 - [javalikescript/luaclibs](https://github.com/javalikescript/luaclibs) - Lua and modules for developing stand-alone applications
@@ -9886,7 +9889,6 @@
 - [addy-dclxvi/openbox-theme-collections](https://github.com/addy-dclxvi/openbox-theme-collections) - My Openbox Theme Collections
 - [nanotee/nvim-lua-guide](https://github.com/nanotee/nvim-lua-guide) - A guide to using Lua in Neovim
 - [herrbischoff/iterm2-gruvbox](https://github.com/herrbischoff/iterm2-gruvbox) - Gruvbox color scheme for iTerm 2.
-- [regolith-linux/regolith-desktop](https://github.com/regolith-linux/regolith-desktop) - Meta package for the Regolith Desktop Environment
 - [regolith-linux/regolith-i3-gaps-config](https://github.com/regolith-linux/regolith-i3-gaps-config) - Regolith configuration for i3-gaps in Regolith 1.x
 - [matteocrippa/awesome-vim](https://github.com/matteocrippa/awesome-vim) - A collaborative list of awesome vim resources. Feel free to contribute!
 - [kimyvgy/gitstatus-zsh-theme](https://github.com/kimyvgy/gitstatus-zsh-theme) - 
@@ -11912,7 +11914,6 @@
 - [imomaliev/tmux-keyboard-layout](https://github.com/imomaliev/tmux-keyboard-layout) - Tmux plugin to show current keyboard layout
 - [bjesus/muxile](https://github.com/bjesus/muxile) - Putting tmux on your mobile - Muxile is a tmux plugin that lets you control a running tmux session with your phone, no app needed.
 - [ofirgall/tmux-browser](https://github.com/ofirgall/tmux-browser) - Web browser sessions attached to tmux sessions
-- [crivotz/dot_files](https://github.com/crivotz/dot_files) - My dot_files for linux - i3, zinit, tmux, tmuxinator, urxvt and Co
 - [yutkat/my-neovim-pluginlist](https://github.com/yutkat/my-neovim-pluginlist) - My personal list of Neovim plugins
 - [neovim/neovim-snap](https://github.com/neovim/neovim-snap) - Snap package for Nvim
 - [vigneshwaranr/bd](https://github.com/vigneshwaranr/bd) - Quickly go back to a parent directory in linux instead of typing "cd ../../.." repeatedly
@@ -11938,7 +11939,6 @@
 - [tortious/zplugin-configs](https://github.com/tortious/zplugin-configs) - Real-world configuration files (basically zshrc-s) holding Zplugin invocations
 - [klesh/nvim-runscript](https://github.com/klesh/nvim-runscript) - Neovim users, you may not need Postman
 - [lvim-tech/sshfsm](https://github.com/lvim-tech/sshfsm) - SSHFS Manager
-- [jorgebucaran/getopts.fish](https://github.com/jorgebucaran/getopts.fish) - Parse CLI options in Fish
 - [jorgebucaran/autopair.fish](https://github.com/jorgebucaran/autopair.fish) - Auto-complete matching pairs in the Fish command line
 - [junghans/cwdiff](https://github.com/junghans/cwdiff) - A (w)diff wrapper to support directories and colorize the output
 - [raghur/zsh-arduino](https://github.com/raghur/zsh-arduino) - zsh plugin for arduino build, upload and monitor
@@ -12485,7 +12485,7 @@
 - [ashinkarov/i3-extras](https://github.com/ashinkarov/i3-extras) - Repository to keep patches and extras for i3 window manager.
 - [Ponce/slackbuilds](https://github.com/Ponce/slackbuilds) - fork of master branch from git://git.slackbuilds.org/slackbuilds.git (read more on wiki). If you want to fork/pull request do it only over master (the other branches are temporary and are always rebas
 - [codeinclined/rice-scripts](https://github.com/codeinclined/rice-scripts) - A set of scripts I have made while ricing my Linux systems to make things more convenient or beautiful.
-- [mbadolato/iTerm2-Color-Schemes](https://github.com/mbadolato/iTerm2-Color-Schemes) - Our next-generation, interactive app is currently in beta!  Come try it out at terminalthemes.com! Over 1200 terminal color schemes/themes for iTerm, with ports to Terminal, Konsole, PuTTY, Xresources
+- [mbadolato/iTerm2-Color-Schemes](https://github.com/mbadolato/iTerm2-Color-Schemes) - Our next-generation, interactive app is currently in beta!  Come try it out at terminalthemes.com! Over 1250 terminal color schemes/themes for iTerm, with ports to Terminal, Konsole, PuTTY, Xresources
 - [acrisci/i3ipc-lua](https://github.com/acrisci/i3ipc-lua) - An improved Lua library to control i3wm
 - [sbopkg/sbopkg](https://github.com/sbopkg/sbopkg) - Slackbuilds.org Package Browser
 - [rvm/rvm](https://github.com/rvm/rvm) - Ruby enVironment Manager (RVM)
@@ -12763,6 +12763,7 @@
 - [yuki-yano/fzf-preview.vim](https://github.com/yuki-yano/fzf-preview.vim) - The plugin that powerfully integrates fzf and (Neo)vim. It is also possible to integrate with coc.nvim.
 - [raineorshine/npm-check-updates](https://github.com/raineorshine/npm-check-updates) - Find newer versions of package dependencies than what your package.json allows
 - [silverwind/updates](https://github.com/silverwind/updates) - CLI to update npm, uv, cargo, go, docker and actions dependencies
+- [VueTorrent/VueTorrent](https://github.com/VueTorrent/VueTorrent) - The sleekest looking WEBUI for qBittorrent made with Vuejs!
 - [bill-ahmed/qbit-matUI](https://github.com/bill-ahmed/qbit-matUI) - A material WebUI for qBittorrent, written in Angular.
 - [nikivdev/ts](https://github.com/nikivdev/ts) - TS tools, libraries
 - [tympanix/Electorrent](https://github.com/tympanix/Electorrent) - A remote control client for µTorrent, qBittorrent, rTorrent, Transmission, Synology & Deluge
@@ -12824,6 +12825,7 @@
 
 ## VHDL 
 
+- [Alex-Zor/ZX-MultiIO](https://github.com/Alex-Zor/ZX-MultiIO) - Expansion Board for ZX PentaDiv NEMO
 - [freitz85/AppleIISd](https://github.com/freitz85/AppleIISd) - SD card based ProFile replacement for IIe
 - [dawsonjon/FPGA-radio](https://github.com/dawsonjon/FPGA-radio) - Software Defined Radio in FPGA uses LVDS IO pins as 1-bit ADC
 - [skiselev/tiny_z80](https://github.com/skiselev/tiny_z80) - Business Card Sized Z80 Single Board Computer
@@ -13319,7 +13321,6 @@
 - [echel0nn/mlp-ultimate-config](https://github.com/echel0nn/mlp-ultimate-config) - vim, xmonad, xmobar, bashrc, bash profile and inits
 - [yegappan/bufselect](https://github.com/yegappan/bufselect) - Buffer Selector - Vim plugin for selecting a buffer to edit using a popup menu
 - [yegappan/fileselect](https://github.com/yegappan/fileselect) - File Selector Vim Plugin
-- [yegappan/lsp](https://github.com/yegappan/lsp) - Language Server Protocol (LSP) plugin for Vim9
 - [wlemuel/vim-tldr](https://github.com/wlemuel/vim-tldr) - tldr client for vim/neovim
 - [TheBB/dotnvim](https://github.com/TheBB/dotnvim) - 
 - [ojroques/vim-scrollstatus](https://github.com/ojroques/vim-scrollstatus) - A Vim plugin to display a scrollbar in the statusline
@@ -14160,6 +14161,10 @@
 - [gillescastel/latex-snippets](https://github.com/gillescastel/latex-snippets) - Vim + LaTeX snippets setup
 - [ljalil/dotfiles](https://github.com/ljalil/dotfiles) - My dotfiles for vim, bash and others
 
+## Vim9 Script 
+
+- [yegappan/lsp](https://github.com/yegappan/lsp) - Language Server Protocol (LSP) plugin for Vim9
+
 ## Visual Basic 
 
 - [chrisbra/histwin.vim](https://github.com/chrisbra/histwin.vim) - A Vim Plugin for browsing the undo tree
@@ -14175,7 +14180,6 @@
 - [silenty4ng/k5web](https://github.com/silenty4ng/k5web) - 网页 UV-K5 写频工具箱
 - [6c65726f79/Transmissionic](https://github.com/6c65726f79/Transmissionic) - Remote for Transmission Daemon
 - [rubjo/victor-mono](https://github.com/rubjo/victor-mono) - A free programming font with cursive italics and ligatures. Donations welcome ❤️
-- [VueTorrent/VueTorrent](https://github.com/VueTorrent/VueTorrent) - The sleekest looking WEBUI for qBittorrent made with Vuejs!
 - [CzBiX/qb-web](https://github.com/CzBiX/qb-web) - A qBittorrent Web UI, write in TypeScript+Vue.
 
 ## Wren 
