@@ -335,6 +335,7 @@
 
 ## C 
 
+- [jrowberg/Adafruit_TinyUSB_Arduino](https://github.com/jrowberg/Adafruit_TinyUSB_Arduino) - Arduino library for TinyUSB
 - [Alex-Zor/zx-rgbi-to-vga-hdmi](https://github.com/Alex-Zor/zx-rgbi-to-vga-hdmi) - RP2040 Zero digital RGBI to VGA/HDMI converter for ZX Spectrum & compatibles. Features Frame Blend (Multicolor/Gigascreen), 512x192 mono, 14/7/3.5MHz DDR auto-detect, and experimental VGA scandoubler.
 - [thanks4opensource/stm32flash](https://github.com/thanks4opensource/stm32flash) - Clone/fork of https://sourceforge.net/p/stm32flash/code/ci/master/tree/
 - [thanks4opensource/buck50](https://github.com/thanks4opensource/buck50) - STM32F103 logic analyzer and more
@@ -2080,6 +2081,12 @@
 
 ## C++ 
 
+- [nickgammon/HTTPserver](https://github.com/nickgammon/HTTPserver) - 
+- [perilib/perilib-arduino-silabs-bgapi](https://github.com/perilib/perilib-arduino-silabs-bgapi) - Silicon Labs BGAPI protocol Arduino definitions for Bluegiga series BLE, dual-mode Bluetooth, and Wifi modules
+- [perilib/perilib-arduino-core](https://github.com/perilib/perilib-arduino-core) - Arduino implementation of Perilib core structure, hardware abstraction, and protocol frameworks
+- [derdacavga/Arduino-Based-Portable-Display](https://github.com/derdacavga/Arduino-Based-Portable-Display) - I made a portable display with using Esp8266 Micro Processor and St7789 Display. Compileable on arduino IDE
+- [derdacavga/Wifi-Control-Mini-Tank](https://github.com/derdacavga/Wifi-Control-Mini-Tank) - Esp8266 wifi controlled Rc mini Tank
+- [derdacavga/Wireless-Keyboard](https://github.com/derdacavga/Wireless-Keyboard) - In this project based esp32s3 and BLe. I build a wireless keyboard for a PC. You can type in remotely
 - [aster94/logic-analyzer](https://github.com/aster94/logic-analyzer) - Logic Analyzer, for Arduino, AVR, ESP8266 and STM32 with a very nice working processing interface, you could run it also on any Android device.
 - [dgatf/OpenHantek6022](https://github.com/dgatf/OpenHantek6022) - OpenHantek6022 is a DSO software for Hantek USB digital signal oscilloscopes 6022BE / BL. Development OS is Debian Linux, but the program also works on FreeBSD, MacOS, RaspberryPi and Windows. No supp
 - [OpenHantek/OpenHantek6022](https://github.com/OpenHantek/OpenHantek6022) - OpenHantek6022 is a DSO software for Hantek USB digital signal oscilloscopes 6022BE / BL. Development OS is Debian Linux, but the program also works on FreeBSD, MacOS, RaspberryPi and Windows. No supp
@@ -5195,6 +5202,7 @@
 
 ## Go 
 
+- [maxmind/geoipupdate](https://github.com/maxmind/geoipupdate) - GeoIP update client code
 - [AdguardTeam/dnsproxy](https://github.com/AdguardTeam/dnsproxy) - Simple DNS proxy with DoH, DoT, DoQ and DNSCrypt support
 - [kgfly/simplenvimeditor](https://github.com/kgfly/simplenvimeditor) - Simple Nvim Editor: Lightweight Cross-Platform Neovim GUI in Go
 - [Link-/gh-token](https://github.com/Link-/gh-token) - Manage installation access tokens for GitHub apps from your terminal 💻
@@ -5595,11 +5603,11 @@
 
 ## HTML 
 
+- [Alex-Zor/PentaDiv3Plus](https://github.com/Alex-Zor/PentaDiv3Plus) - ZX Spectrum clone with Pentagon 128 timings - 1.5MB RAM, OPL3, TurboSound, DivMMC, DivIDE, HDMI/VGA
 - [nightgryphon/LInTech-network](https://github.com/nightgryphon/LInTech-network) - Reconstructing USSR school retro PC network by LInTech
 - [abhra0897/LameUI_docs](https://github.com/abhra0897/LameUI_docs) - gh-page repo of LameUI documentations. Main repo: github.com/abhra0897/LameUI
 - [yingchaotw/STLinkV3_Adapter](https://github.com/yingchaotw/STLinkV3_Adapter) - This adapter board was designed to retain the STDC14 connector from stlink-v3.
 - [RadioOperator/STLinkV3_Adapter](https://github.com/RadioOperator/STLinkV3_Adapter) - This adapter board was designed to retain the STDC14 connector from stlinkv3-mini.
-- [everruns/bashkit](https://github.com/everruns/bashkit) - Virtual Bash interpreter with a virtual file system for multi-tenant environments.
 - [yiancar/barleycorn_pcb](https://github.com/yiancar/barleycorn_pcb) - A 1800 f-row less throughole keyboard with USBC. Inspired by the Plaid
 - [megamind4089/STeMCell](https://github.com/megamind4089/STeMCell) - STM32F4 breakout board in pro micro pinout. Designed mainly for ergo split keyboards.
 - [jpconstantineau/EncoderPad_RP2040](https://github.com/jpconstantineau/EncoderPad_RP2040) - 
@@ -5700,7 +5708,6 @@
 - [Deadleg/idea-openresty-lua-support](https://github.com/Deadleg/idea-openresty-lua-support) - Idea plugin that adds completion of the openresty Nginx API
 - [chrisbra/vim_faq](https://github.com/chrisbra/vim_faq) - The Vim FAQ from http://vimdoc.sourceforge.net/ (outdated), updates available at:
 - [blindFS/blog-raw](https://github.com/blindFS/blog-raw) - get bored
-- [howl-editor/howl](https://github.com/howl-editor/howl) - The Howl Editor
 - [AnySoftKeyboard/LanguagePack](https://github.com/AnySoftKeyboard/LanguagePack) - [deprecated]
 - [alexanderk23/zxdn](https://github.com/alexanderk23/zxdn) - ZXDN
 - [picandocodigo/emacs.sexy](https://github.com/picandocodigo/emacs.sexy) - Emacs.sexy
@@ -8679,7 +8686,7 @@
 - [glepnir/nvim](https://github.com/glepnir/nvim) - neovim configuration written in lua
 - [nvimdev/zephyr-nvim](https://github.com/nvimdev/zephyr-nvim) - A dark neovim colorscheme written in lua
 - [nvimdev/galaxyline.nvim](https://github.com/nvimdev/galaxyline.nvim) - neovim statusline plugin written in lua
-- [confit-co/nvim](https://github.com/confit-co/nvim) - 
+- [tarp0/nvim](https://github.com/tarp0/nvim) - 
 - [svermeulen/vimpeccable-lua-vimrc-advanced-example](https://github.com/svermeulen/vimpeccable-lua-vimrc-advanced-example) - 
 - [svermeulen/vimpeccable-lua-vimrc-example](https://github.com/svermeulen/vimpeccable-lua-vimrc-example) - 
 - [chipsenkbeil/vimwiki.nvim](https://github.com/chipsenkbeil/vimwiki.nvim) - Neovim plugin that offers enhanced and alternative functionality for the vimwiki language.
@@ -8757,6 +8764,7 @@
 - [ms-jpq/coq_nvim](https://github.com/ms-jpq/coq_nvim) - Fast as FUCK nvim completion. SQLite, concurrent scheduler, hundreds of hours of optimization.
 - [ms-jpq/lua-async-await](https://github.com/ms-jpq/lua-async-await) - Async Await in 90 lines of code.
 - [mut-ex/awesome-wm-slidebar](https://github.com/mut-ex/awesome-wm-slidebar) - an easy to use, configurable, multi-purpose, animated widget bar written in Lua for Awesome WM
+- [skanehira/dotfiles](https://github.com/skanehira/dotfiles) - my dotfiles
 - [lelybar/hydra.nse](https://github.com/lelybar/hydra.nse) - NSE-script for brute force open ports
 - [harshbaliyan126/dotfiles](https://github.com/harshbaliyan126/dotfiles) - My ArchLinux dotfiles
 - [gagbo/awesome-config](https://github.com/gagbo/awesome-config) - The huge mess that is my awesome configuration
@@ -9008,6 +9016,7 @@
 - [bfredl/nvim-miniyank](https://github.com/bfredl/nvim-miniyank) - killring-alike plugin for neovim and vim 8 with no default mappings
 - [svermeulen/nvim-moonmaker](https://github.com/svermeulen/nvim-moonmaker) - Moonscript plugin support for neovim
 - [maks/.textadept](https://github.com/maks/.textadept) - 
+- [howl-editor/howl](https://github.com/howl-editor/howl) - The Howl Editor
 - [viruscamp/luadec](https://github.com/viruscamp/luadec) - Lua Decompiler for lua 5.1 , 5.2 and 5.3
 - [lipp/ludent](https://github.com/lipp/ludent) - A primitive Lua indenter / formatter / beautfier
 - [skywind3000/z.lua](https://github.com/skywind3000/z.lua) - :zap: A new cd command that helps you navigate faster by learning your habits.
@@ -9363,6 +9372,7 @@
 
 ## Others 
 
+- [strongswan/strongswan-docs](https://github.com/strongswan/strongswan-docs) - AsciiDoc source files for the docs.strongswan.org website
 - [andrea-rosa/conky-config](https://github.com/andrea-rosa/conky-config) - Conky config with Font Awesome
 - [pustowhite/rp2040-logic-analyzer](https://github.com/pustowhite/rp2040-logic-analyzer) - An 8-channel RP2040 logic analyzer PCB designed in KiCad, with USB-C and selectable 1.8 V / 3.3 V input logic modes.
 - [dotcypress/kicad-lib](https://github.com/dotcypress/kicad-lib) - 
@@ -10216,7 +10226,6 @@
 
 ## Python 
 
-- [processing/libprocessing](https://github.com/processing/libprocessing) - An experimental implementation of the Processing API in Rust
 - [yaqwsx/PcbDraw-Lib](https://github.com/yaqwsx/PcbDraw-Lib) - Model library for PcbDraw - https://github.com/yaqwsx/PcbDraw
 - [yaqwsx/PcbDraw](https://github.com/yaqwsx/PcbDraw) - Convert your KiCAD board into a nicely looking 2D drawing suitable for pinout diagrams
 - [yaqwsx/KiKit](https://github.com/yaqwsx/KiKit) - Automation tools for KiCAD
@@ -11283,12 +11292,13 @@
 
 ## Rust 
 
+- [processing/libprocessing](https://github.com/processing/libprocessing) - An experimental implementation of the Processing API in Rust
 - [parallelno/v6asm](https://github.com/parallelno/v6asm) - CLI Intel 8080/Z80 assembler
 - [navid-m/hexal](https://github.com/navid-m/hexal) - A modal text editor aiming to supersede Helix
 - [rp-rs/rp-hal-boards](https://github.com/rp-rs/rp-hal-boards) - Board Support Packages for RP2040 based PCBs
 - [halilkhrmn/dpimech](https://github.com/halilkhrmn/dpimech) - Cross platform DPI bypass manager with some extra things
 - [tauri-apps/tauri](https://github.com/tauri-apps/tauri) - Build smaller, faster, and more secure desktop and mobile applications with a web frontend.
-- [btmux-dev/btmux](https://github.com/btmux-dev/btmux) - A persistent terminal workspace and session manager for desktop, browser, and mobile. tmux-style UI, built-in dev tools, and coding agent support.
+- [oodi-dev/oodi](https://github.com/oodi-dev/oodi) - A persistent terminal workspace and session manager for desktop, browser, and mobile. tmux-style UI, built-in dev tools, and coding agent support.
 - [altsem/gitu](https://github.com/altsem/gitu) - A TUI Git client inspired by Magit
 - [embassy-rs/trouble](https://github.com/embassy-rs/trouble) - A Rust BLE Host stack
 - [AriZuu/ds18b20](https://github.com/AriZuu/ds18b20) - 
@@ -11320,6 +11330,7 @@
 - [dhruvasagar/lattice](https://github.com/dhruvasagar/lattice) - A modal, GPU-accelerated, plugin-first text editor in Rust
 - [dhruvasagar/cursed-timer](https://github.com/dhruvasagar/cursed-timer) - A Console Rubik Cube's Timer using tui-rs
 - [ewhauser/shuck](https://github.com/ewhauser/shuck) - A lightning fast shell linter/formatter/LSP server with zsh support
+- [everruns/bashkit](https://github.com/everruns/bashkit) - Virtual Bash interpreter with a virtual file system for multi-tenant environments.
 - [MeanderingProgrammer/yadm-rs](https://github.com/MeanderingProgrammer/yadm-rs) - Yet Another Dotfiles Manager in Rust
 - [probe-rs/rusty-probe-firmware](https://github.com/probe-rs/rusty-probe-firmware) - 
 - [probe-rs/rtt-target](https://github.com/probe-rs/rtt-target) - Target side implementation of the RTT (Real-Time Transfer) I/O protocol
@@ -12235,7 +12246,6 @@
 - [kazhala/dotbare](https://github.com/kazhala/dotbare) - Manage dotfiles and any git directories interactively with fzf
 - [sebastiencs/icons-in-terminal](https://github.com/sebastiencs/icons-in-terminal) - Use any fonts in the terminal without replacing or patching
 - [seagle0128/bspwm-config](https://github.com/seagle0128/bspwm-config) - Bspwm configuration files.
-- [skanehira/dotfiles](https://github.com/skanehira/dotfiles) - my dotfiles
 - [resloved/bin](https://github.com/resloved/bin) - 🗑️ — Misc. Scripts
 - [Mi-Al/WiFi-autopwner](https://github.com/Mi-Al/WiFi-autopwner) - WiFi-autopwner: script to automate searching and auditing Wi-Fi networks with weak security
 - [zsh-users/zsh-autosuggestions](https://github.com/zsh-users/zsh-autosuggestions) - Fish-like autosuggestions for zsh
@@ -12358,7 +12368,7 @@
 - [andrejlevkovitch/basic_oauth](https://github.com/andrejlevkovitch/basic_oauth) - 
 - [EllaTheCat/i3-parkinson](https://github.com/EllaTheCat/i3-parkinson) - An article by /u/EllaTheCat about using i3 with and because of Parkinsons's Disease (PD)
 - [netlify/build-image](https://github.com/netlify/build-image) - This is the build image used for running automated builds
-- [MikaelElkiaer/dotfiles](https://github.com/MikaelElkiaer/dotfiles) - 
+- [MikaelElkiaer/dotfiles](https://github.com/MikaelElkiaer/dotfiles) - My personal dotfiles - mostly Nix
 - [thimc/vifmimg](https://github.com/thimc/vifmimg) - Image previews for Vifm (vi file manager) using Überzug
 - [nvm-sh/nvm](https://github.com/nvm-sh/nvm) - Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions.
 - [dm1try/git_fastfix](https://github.com/dm1try/git_fastfix) - fast git fixups using neovim UI
@@ -12583,6 +12593,7 @@
 
 ## TypeScript 
 
+- [folke/zaly](https://github.com/folke/zaly) - Hackable terminal coding agent
 - [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) - 🙌 OpenHands: AI-Driven Development
 - [e2b-dev/e2b-cookbook](https://github.com/e2b-dev/e2b-cookbook) - Examples of using E2B
 - [vercel-labs/wterm](https://github.com/vercel-labs/wterm) - A terminal emulator for the web
