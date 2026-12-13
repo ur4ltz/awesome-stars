@@ -379,7 +379,7 @@
 - [littlefs-project/littlefs](https://github.com/littlefs-project/littlefs) - A little fail-safe filesystem designed for microcontrollers
 - [EEVblog/121GW-Firmware-Claude](https://github.com/EEVblog/121GW-Firmware-Claude) - Reverse Engineered 121GW Firmware using Claude. NOTE: It doesn't NOT WORK, for educational purposes only.
 - [EEVblog/121GW-Multimeter-Firmware-RE](https://github.com/EEVblog/121GW-Multimeter-Firmware-RE) - EEVblog 121GW multimeter firmware (v2.05) reverse-engineered into plain C. Builds with GCC and CMake, matches the original in emulation, and is tested on the meter.
-- [windowsair/wireless-esp8266-dap](https://github.com/windowsair/wireless-esp8266-dap) - CMSIS-DAP compatible wireless debugger for ESP8266/ESP32/ESP32C3/ESP32S3. Optional 40MHz SPI acceleration, etc.                                                                                         
+- [windowsair/wireless-esp8266-dap](https://github.com/windowsair/wireless-esp8266-dap) - CMSIS-DAP compatible wireless debugger for ESP8266/ESP32/ESP32C3/ESP32C5/ESP32S3. Optional 40MHz SPI acceleration, etc.                                                                                 
 - [lbthomsen/stm32-tm16xx](https://github.com/lbthomsen/stm32-tm16xx) - TM1637 Driver for STM32
 - [STM32World/hybridlink](https://github.com/STM32World/hybridlink) - Hybrid - combined st-link/daplink probe open source firmware
 - [vkumpan/TEA5767](https://github.com/vkumpan/TEA5767) - Arduino library for controlling TEA5767 FM radio module.
@@ -2082,6 +2082,7 @@
 
 ## C++ 
 
+- [mail-ru-im/im-desktop](https://github.com/mail-ru-im/im-desktop) - 
 - [nickgammon/HTTPserver](https://github.com/nickgammon/HTTPserver) - 
 - [perilib/perilib-arduino-silabs-bgapi](https://github.com/perilib/perilib-arduino-silabs-bgapi) - Silicon Labs BGAPI protocol Arduino definitions for Bluegiga series BLE, dual-mode Bluetooth, and Wifi modules
 - [perilib/perilib-arduino-core](https://github.com/perilib/perilib-arduino-core) - Arduino implementation of Perilib core structure, hardware abstraction, and protocol frameworks
@@ -3401,7 +3402,7 @@
 - [MoonFox2006/AVR_Optimization](https://github.com/MoonFox2006/AVR_Optimization) - Example of code optimization for Arduino UNO
 - [MoonFox2006/AttinyScore](https://github.com/MoonFox2006/AttinyScore) - Attiny13 and TM1637 display score counter
 - [MoonFox2006/AHT10_Test](https://github.com/MoonFox2006/AHT10_Test) - AHT10 Library
-- [rzvncj/xCHM](https://github.com/rzvncj/xCHM) - xCHM is a cross-platform GPL frontend for CHMLIB (http://www.jedrea.com/chmlib/) written with the wxWidgets framework.
+- [rzvncj/xCHM](https://github.com/rzvncj/xCHM) - xCHM is a cross-platform GPL CHM viewer.
 - [thewtex/tmux-mem-cpu-load](https://github.com/thewtex/tmux-mem-cpu-load) - CPU, RAM, and load monitor for use with tmux
 - [RybinDen/arduino-clock](https://github.com/RybinDen/arduino-clock) - my projects of arduino talking clock
 - [glebzlat/arduino-lcmeter](https://github.com/glebzlat/arduino-lcmeter) - Simple Arduino LC-meter
@@ -5203,6 +5204,7 @@
 
 ## Go 
 
+- [imgproxy/imgproxy](https://github.com/imgproxy/imgproxy) - Fast and secure standalone server for resizing, processing, and converting images on the fly
 - [maxmind/geoipupdate](https://github.com/maxmind/geoipupdate) - GeoIP update client code
 - [AdguardTeam/dnsproxy](https://github.com/AdguardTeam/dnsproxy) - Simple DNS proxy with DoH, DoT, DoQ and DNSCrypt support
 - [kgfly/simplenvimeditor](https://github.com/kgfly/simplenvimeditor) - Simple Nvim Editor: Lightweight Cross-Platform Neovim GUI in Go
@@ -11302,7 +11304,7 @@
 - [rp-rs/rp-hal-boards](https://github.com/rp-rs/rp-hal-boards) - Board Support Packages for RP2040 based PCBs
 - [halilkhrmn/dpimech](https://github.com/halilkhrmn/dpimech) - Cross platform DPI bypass manager with some extra things
 - [tauri-apps/tauri](https://github.com/tauri-apps/tauri) - Build smaller, faster, and more secure desktop and mobile applications with a web frontend.
-- [oodi-dev/oodi](https://github.com/oodi-dev/oodi) - A persistent terminal workspace and session manager for desktop, browser, and mobile. tmux-style UI, built-in dev tools, and coding agent support.
+- [oodi-dev/oodi](https://github.com/oodi-dev/oodi) - A workspace for terminals and coding agents.
 - [altsem/gitu](https://github.com/altsem/gitu) - A TUI Git client inspired by Magit
 - [embassy-rs/trouble](https://github.com/embassy-rs/trouble) - A Rust BLE Host stack
 - [AriZuu/ds18b20](https://github.com/AriZuu/ds18b20) - 
@@ -11358,6 +11360,7 @@
 - [Automattic/harper](https://github.com/Automattic/harper) - Offline, privacy-first grammar checker. Fast, open-source, Rust-powered
 - [neocmakelsp/neocmakelsp](https://github.com/neocmakelsp/neocmakelsp) - Another CMake LSP
 - [rust-osdev/bootimage](https://github.com/rust-osdev/bootimage) - Tool to create bootable disk images from a Rust OS kernel.
+- [anomalyco/opencode](https://github.com/anomalyco/opencode) - The open source coding agent.
 - [OXY2DEV/spinn-rs](https://github.com/OXY2DEV/spinn-rs) - Spinn(e)rs for the terminal, now written in rust!
 - [dmtrKovalenko/fff](https://github.com/dmtrKovalenko/fff) - The fastest and the most accurate file search SDK for AI agents, Neovim, Rust, C,  Python, Bun and NodeJS
 - [Orange-OpenSource/hurl](https://github.com/Orange-OpenSource/hurl) - Hurl, run and test HTTP requests with plain text.
@@ -12595,7 +12598,7 @@
 
 ## TypeScript 
 
-- [folke/zaly](https://github.com/folke/zaly) - Hackable terminal coding agent
+- [folke/zaly](https://github.com/folke/zaly) - Code your coding agent
 - [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) - 🙌 OpenHands: AI-Driven Development
 - [e2b-dev/e2b-cookbook](https://github.com/e2b-dev/e2b-cookbook) - Examples of using E2B
 - [vercel-labs/wterm](https://github.com/vercel-labs/wterm) - A terminal emulator for the web
@@ -12626,7 +12629,6 @@
 - [Koenkk/zigbee2mqtt](https://github.com/Koenkk/zigbee2mqtt) - Zigbee 🐝 to MQTT bridge 🌉, get rid of your proprietary Zigbee bridges 🔨
 - [nmoroze/tclint-vscode](https://github.com/nmoroze/tclint-vscode) - VS Code extension that lints and formats Tcl and EDA scripts.
 - [Mellbourn/lsColorsToToml](https://github.com/Mellbourn/lsColorsToToml) - 
-- [anomalyco/opencode](https://github.com/anomalyco/opencode) - The open source coding agent.
 - [johnpapa/vscode-peacock](https://github.com/johnpapa/vscode-peacock) - Subtly change the color of your Visual Studio Code workspace. Ideal when you have multiple VS Code instances, use VS Live Share, or use VS Code's Remote features, and you want to quickly identify your
 - [wader/vscode-jq](https://github.com/wader/vscode-jq) - jq extension for VSCode and (Neo)vim.
 - [jupyterlab/jupyterlab-git](https://github.com/jupyterlab/jupyterlab-git) - A Git extension for JupyterLab
