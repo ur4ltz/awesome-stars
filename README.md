@@ -335,6 +335,7 @@
 
 ## C 
 
+- [Bismuth208/ST7735](https://github.com/Bismuth208/ST7735) - Graphics library for ST7735 and STM32
 - [Stranger21/stm32_soldering_iron_controller](https://github.com/Stranger21/stm32_soldering_iron_controller) - Custom firmware for Quicko and KSGER T12 soldering stations
 - [jrowberg/Adafruit_TinyUSB_Arduino](https://github.com/jrowberg/Adafruit_TinyUSB_Arduino) - Arduino library for TinyUSB
 - [Alex-Zor/zx-rgbi-to-vga-hdmi](https://github.com/Alex-Zor/zx-rgbi-to-vga-hdmi) - RP2040 Zero digital RGBI to VGA/HDMI converter for ZX Spectrum & compatibles. Features Frame Blend (Multicolor/Gigascreen), 512x192 mono, 14/7/3.5MHz DDR auto-detect, and experimental VGA scandoubler.
@@ -1229,6 +1230,7 @@
 - [desdic/dwm](https://github.com/desdic/dwm) - my patched dwm
 - [avrdudes/avrdude](https://github.com/avrdudes/avrdude) - AVRDUDE is a utility to program AVR microcontrollers
 - [tenbaht/sduino](https://github.com/tenbaht/sduino) - An Arduino-like programming API for the STM8
+- [himikat123/Weather-monitor-BIM32](https://github.com/himikat123/Weather-monitor-BIM32) - Weather monitor based on ESP32 (Arduino Project)
 - [billygr/avr-lcmeter](https://github.com/billygr/avr-lcmeter) - AVR LC Meter
 - [billygr/avr-ethernet-w5100](https://github.com/billygr/avr-ethernet-w5100) - AVR Ethernet library based on w5100
 - [billygr/avr-matrix-5x7](https://github.com/billygr/avr-matrix-5x7) - AVR Matrix LED 5x7 example
@@ -1752,7 +1754,6 @@
 - [ibara/mg](https://github.com/ibara/mg) - OpenBSD Mg editor. Portable Public Domain Micro Emacs for *BSD, Cygwin, Linux, Mac OS X.
 - [felias-fogg/SoftI2CMaster](https://github.com/felias-fogg/SoftI2CMaster) - Software I2C Arduino library
 - [wereHamster/transmission](https://github.com/wereHamster/transmission) - Inofficial mirror of the Transmission BitTorrent client
-- [rizonesoft/Notepad3](https://github.com/rizonesoft/Notepad3) - Notepad like text editor based on the Scintilla source code. Notepad3 based on code from Notepad2 and MiniPath on code from metapath. Download Notepad3:
 - [scmrtos/openocd-scmrtos](https://github.com/scmrtos/openocd-scmrtos) - 
 - [trol73/avr-ic-tester](https://github.com/trol73/avr-ic-tester) - 
 - [vsergeev/vpicdisasm](https://github.com/vsergeev/vpicdisasm) - vPICdisasm is a Microchip PIC disassembler for Baseline, Mid-Range, and Mid-Range Enhanced 8-bit PIC cores.
@@ -1917,6 +1918,7 @@
 - [Cloudef/wlc](https://github.com/Cloudef/wlc) - High-level Wayland compositor library
 - [cdown/clipmenu](https://github.com/cdown/clipmenu) - Clipboard management using dmenu
 - [swaywm/sway](https://github.com/swaywm/sway) - i3-compatible Wayland compositor
+- [geany/geany](https://github.com/geany/geany) - A fast and lightweight IDE
 - [mattiasnilsen/lifebar](https://github.com/mattiasnilsen/lifebar) - Transparent workspace bar for i3 window manager.
 - [lynks--/lifebar](https://github.com/lynks--/lifebar) - Transparent workspace bar for i3 window manager.
 - [qnikst/kbdd](https://github.com/qnikst/kbdd) - keyboard library for per-window keyboard layout
@@ -3306,7 +3308,6 @@
 - [livegrep/livegrep](https://github.com/livegrep/livegrep) - Interactively grep source code. Source for http://livegrep.com/
 - [himikat123/Weather-Monitor-BIM](https://github.com/himikat123/Weather-Monitor-BIM) - Weather monitor based on ESP8266
 - [himikat123/Wireless-sensor-on-ESP8266](https://github.com/himikat123/Wireless-sensor-on-ESP8266) - (OUTDATED, UNSUPPORTED) Wireless temperature/humidity/pressure/ambient light sensor based on ESP8266
-- [himikat123/Weather-monitor-BIM32](https://github.com/himikat123/Weather-monitor-BIM32) - Weather monitor based on ESP32 (Arduino Project)
 - [himikat123/Clock](https://github.com/himikat123/Clock) - (OUTDATED, UNSUPPORTED) Clock "BIM" based on ESP8266 and (TM1637 and/or MAX7219)
 - [pavelmc/BMux](https://github.com/pavelmc/BMux) - Analog Button Muxer, click & hold: the intuitive way.
 - [pavelmc/Yatuli](https://github.com/pavelmc/Yatuli) - Yet another tune lib: Linear volume control instead a rotary encoder, from the bitx40 idea.
@@ -3690,6 +3691,7 @@
 - [Testato/SoftwareWire](https://github.com/Testato/SoftwareWire) - Creates a software I2C/TWI bus on every pins
 - [felias-fogg/SlowSoftI2CMaster](https://github.com/felias-fogg/SlowSoftI2CMaster) - 
 - [LibreCAD/LibreCAD](https://github.com/LibreCAD/LibreCAD) - LibreCAD is a cross-platform 2D CAD program. It can read DXF/DWG, and write DXF/DWG/PDF/SVG files. It supports point/line/circle/ellipse/parabola/hyperbola/spline primitives. The GUI is highly customi
+- [rizonesoft/Notepad3](https://github.com/rizonesoft/Notepad3) - Notepad like text editor based on the Scintilla source code. Notepad3 based on code from Notepad2 and MiniPath on code from metapath. Download Notepad3:
 - [etherkit/MenuArduino](https://github.com/etherkit/MenuArduino) - A generic menu system to be used with a display on an Arduino
 - [scmrtos/scmrtos](https://github.com/scmrtos/scmrtos) - scmRTOS embedded operating system
 - [hasepompase/Adafruit_Si5351_Library](https://github.com/hasepompase/Adafruit_Si5351_Library) - Driver for Adafruit's Si5351 Clockgen Breakout
@@ -3853,7 +3855,7 @@
 - [miranda-ng/miranda-ng](https://github.com/miranda-ng/miranda-ng) - Miranda NG: Next Generation of Miranda IM
 - [lsdev/LiteStep](https://github.com/lsdev/LiteStep) - LiteStep Alternative Shell
 - [njh/EtherCard](https://github.com/njh/EtherCard) - EtherCard is an IPv4 driver for the ENC28J60 chip, compatible with Arduino IDE
-- [XRPLF/rippled](https://github.com/XRPLF/rippled) - Decentralized cryptocurrency blockchain daemon implementing the XRP Ledger protocol in C++
+- [XRPLF/xrpld](https://github.com/XRPLF/xrpld) - Decentralized cryptocurrency blockchain daemon implementing the XRP Ledger protocol in C++
 - [nsf/interlua](https://github.com/nsf/interlua) - C++11/Lua bindings generator
 - [visualfc/liteide](https://github.com/visualfc/liteide) - LiteIDE is a simple, open source, cross-platform Go IDE.
 - [REhints/HexRaysCodeXplorer](https://github.com/REhints/HexRaysCodeXplorer) - Hex-Rays Decompiler plugin for better code navigation
@@ -5616,7 +5618,6 @@
 - [jpconstantineau/EncoderPad_RP2040](https://github.com/jpconstantineau/EncoderPad_RP2040) - 
 - [itsnoteasy/gingerham](https://github.com/itsnoteasy/gingerham) - a fork of the gingham keyboard pcb which keeps the iso 60% layout but drops the i/o expander.
 - [piit79/donegal-c](https://github.com/piit79/donegal-c) - a fork of the gingham keyboard pcb which keeps the iso 60% layout but drops the i/o expander.
-- [ravitemer/mcp-registry](https://github.com/ravitemer/mcp-registry) - A community-maintained registry of Model Context Protocol (MCP) servers with structured installation configurations for easy integration.
 - [cesanta/mongoose-os-docs](https://github.com/cesanta/mongoose-os-docs) - Mongoose OS Documentation
 - [PCKorvet/LInTech-network](https://github.com/PCKorvet/LInTech-network) - Reconstructing USSR school retro PC network by LInTech
 - [XGudron/url-to-pdf-api](https://github.com/XGudron/url-to-pdf-api) - Web page PDF/PNG rendering done right. Self-hosted service for rendering receipts, invoices, or any content.
@@ -5890,6 +5891,7 @@
 - [wroyca/dotfiles](https://github.com/wroyca/dotfiles) - My dotfiles, managed with chezmoi.
 - [MeanderingProgrammer/tree-sitter-srt](https://github.com/MeanderingProgrammer/tree-sitter-srt) - SubRip Subtitle grammar for tree-sitter
 - [sometimesdigital/screenduino](https://github.com/sometimesdigital/screenduino) - 📟 make LCD custom characters using the createChar() function from the LiquidCrystal library
+- [ravitemer/mcp-registry](https://github.com/ravitemer/mcp-registry) - A community-maintained registry of Model Context Protocol (MCP) servers with structured installation configurations for easy integration.
 - [accius/openhamclock](https://github.com/accius/openhamclock) - "The original HamClock will cease to function in June 2026. OpenHamClock aims to carry on Elwood's legacy with a modern, open-source implementation that the community can maintain and improve together
 - [spm81/Multi-UVTools](https://github.com/spm81/Multi-UVTools) - QuanSheng UV-K5 (All models) & UV-K1 UVTOOL and more...
 - [yargs/yargs](https://github.com/yargs/yargs) - yargs the modern, pirate-themed successor to optimist.
@@ -6059,6 +6061,7 @@
 - [voronianski/oceanic-next-color-scheme](https://github.com/voronianski/oceanic-next-color-scheme) - :triangular_ruler: Sublime Text color scheme ready for next generation JavaScript syntax
 - [skeeto/lorenz-webgl](https://github.com/skeeto/lorenz-webgl) - Lorenz System WebGL
 - [ilyabirman/Jouele](https://github.com/ilyabirman/Jouele) - The best web audio player on the planet
+- [skanehira/dotfiles](https://github.com/skanehira/dotfiles) - my dotfiles
 - [freearhey/iptv-playlist-parser](https://github.com/freearhey/iptv-playlist-parser) - A basic IPTV playlist parser
 - [detroitenglish/iptv-checker-module](https://github.com/detroitenglish/iptv-checker-module) - Check connectivity of the IPTV channels in an .m3u playlist file
 - [freearhey/iptv-checker](https://github.com/freearhey/iptv-checker) - Node.js CLI tool for checking links in IPTV playlists
@@ -8769,7 +8772,6 @@
 - [ms-jpq/coq_nvim](https://github.com/ms-jpq/coq_nvim) - Fast as FUCK nvim completion. SQLite, concurrent scheduler, hundreds of hours of optimization.
 - [ms-jpq/lua-async-await](https://github.com/ms-jpq/lua-async-await) - Async Await in 90 lines of code.
 - [mut-ex/awesome-wm-slidebar](https://github.com/mut-ex/awesome-wm-slidebar) - an easy to use, configurable, multi-purpose, animated widget bar written in Lua for Awesome WM
-- [skanehira/dotfiles](https://github.com/skanehira/dotfiles) - my dotfiles
 - [lelybar/hydra.nse](https://github.com/lelybar/hydra.nse) - NSE-script for brute force open ports
 - [harshbaliyan126/dotfiles](https://github.com/harshbaliyan126/dotfiles) - My ArchLinux dotfiles
 - [gagbo/awesome-config](https://github.com/gagbo/awesome-config) - The huge mess that is my awesome configuration
@@ -8830,7 +8832,6 @@
 - [nvim-tree/nvim-web-devicons](https://github.com/nvim-tree/nvim-web-devicons) - Provides Nerd Font icons (glyphs) for use by neovim plugins
 - [vv9k/configs](https://github.com/vv9k/configs) - 
 - [wbthomason/dotfiles](https://github.com/wbthomason/dotfiles) - My dotfiles
-- [dandavison/dotfiles](https://github.com/dandavison/dotfiles) - My dotfiles
 - [open-dynaMIX/simple-mpv-webui](https://github.com/open-dynaMIX/simple-mpv-webui) - A web based user interface with controls for the mpv mediaplayer.
 - [jonniek/mpv-playlistmanager](https://github.com/jonniek/mpv-playlistmanager) - Mpv lua script to create and manage playlists
 - [wbthomason/pdf-scribe.nvim](https://github.com/wbthomason/pdf-scribe.nvim) - Neovim plugin for importing annotations and metadata from PDFs
@@ -9377,6 +9378,7 @@
 
 ## Others 
 
+- [offpic/ST7789-SPI-TEST-CLOCK-STM32-STM32F446-](https://github.com/offpic/ST7789-SPI-TEST-CLOCK-STM32-STM32F446-) - ST7789 SPI TEST CLOCK STM32 STM32F446
 - [strongswan/strongswan-docs](https://github.com/strongswan/strongswan-docs) - AsciiDoc source files for the docs.strongswan.org website
 - [andrea-rosa/conky-config](https://github.com/andrea-rosa/conky-config) - Conky config with Font Awesome
 - [pustowhite/rp2040-logic-analyzer](https://github.com/pustowhite/rp2040-logic-analyzer) - An 8-channel RP2040 logic analyzer PCB designed in KiCad, with USB-C and selectable 1.8 V / 3.3 V input logic modes.
@@ -10031,7 +10033,6 @@
 - [FlKo/LazarusDockedDesktops](https://github.com/FlKo/LazarusDockedDesktops) - Desktop configuration files for Lazarus IDE
 - [Olivine-Labs/lua-style-guide](https://github.com/Olivine-Labs/lua-style-guide) - Olivine Labs Lua Style Guide
 - [begoon/rk86.ru](https://github.com/begoon/rk86.ru) - 
-- [geany/geany](https://github.com/geany/geany) - A fast and lightweight IDE
 - [bungle/awesome-resty](https://github.com/bungle/awesome-resty) - A List of Quality OpenResty Libraries, and Resources.
 - [micro-editor/plugin-channel](https://github.com/micro-editor/plugin-channel) - Official plugin channel for micro
 - [viluon/LuaExtended](https://github.com/viluon/LuaExtended) - An improved ST3 Lua syntax definition.
@@ -10723,7 +10724,6 @@
 - [Xuerian/BetterLua-Firefall](https://github.com/Xuerian/BetterLua-Firefall) - BetterLua syntax with Firefall support
 - [olemartinorg/i3-alternating-layout](https://github.com/olemartinorg/i3-alternating-layout) - Scripts to open new windows in i3wm using alternating layouts (splith/splitv) for each new window
 - [TyberiusPrime/i3-instant-layout](https://github.com/TyberiusPrime/i3-instant-layout) - 
-- [socketwiz/dotfiles](https://github.com/socketwiz/dotfiles) - A place to store my configuration files
 - [karlch/vimiv-qt](https://github.com/karlch/vimiv-qt) - An image viewer with vim-like keybindings
 - [microsoft/cascadia-code](https://github.com/microsoft/cascadia-code) - This is a fun, new monospaced font that includes programming ligatures and is designed to enhance the modern look and feel of the Windows Terminal.
 - [zulip/zulip-terminal](https://github.com/zulip/zulip-terminal) - Official Zulip terminal client.
@@ -11153,6 +11153,7 @@
 - [dgatf/Oscilloscope](https://github.com/dgatf/Oscilloscope) - An Oscilloscope application that reads the values at the serial port, that can be generated by an Arduino board
 - [elkowar/dots-of-war](https://github.com/elkowar/dots-of-war) - My dotfiles, mostly. This is the wild west. don't expect to understand this mess. Don't try to understand this mess. This serves as a good way to backup my configs, nothing more.
 - [nuxshed/dotfiles](https://github.com/nuxshed/dotfiles) - pls help
+- [socketwiz/dotfiles](https://github.com/socketwiz/dotfiles) - A place to store my configuration files
 
 ## QMake 
 
@@ -11298,6 +11299,7 @@
 
 ## Rust 
 
+- [OpenMouse-Project/Desktop](https://github.com/OpenMouse-Project/Desktop) - OpenMouse desktop app (GPUI).
 - [processing/libprocessing](https://github.com/processing/libprocessing) - An experimental implementation of the Processing API in Rust
 - [parallelno/v6asm](https://github.com/parallelno/v6asm) - CLI Intel 8080/Z80 assembler
 - [navid-m/hexal](https://github.com/navid-m/hexal) - A modal text editor aiming to supersede Helix
@@ -11623,6 +11625,7 @@
 
 ## Shell 
 
+- [minnyres/docker-amule-dlp](https://github.com/minnyres/docker-amule-dlp) - aMule docker container with dynamic leech protection (DLP) support
 - [dgatf/sigrok-build](https://github.com/dgatf/sigrok-build) - Read-only mirror of the official repo at git://sigrok.org/sigrok-build. Pull requests welcome. Please file bugreports at sigrok.org/bugzilla.
 - [sigrokproject/sigrok-util](https://github.com/sigrokproject/sigrok-util) - Read-only mirror of the official repo at git://sigrok.org/sigrok-util. Pull requests welcome. Please file bugreports at sigrok.org/bugzilla.
 - [sigrokproject/sigrok-build](https://github.com/sigrokproject/sigrok-build) - Read-only mirror of the official repo at git://sigrok.org/sigrok-build. Pull requests welcome. Please file bugreports at sigrok.org/bugzilla.
@@ -11956,7 +11959,7 @@
 - [tortious/zplugin-configs](https://github.com/tortious/zplugin-configs) - Real-world configuration files (basically zshrc-s) holding Zplugin invocations
 - [klesh/nvim-runscript](https://github.com/klesh/nvim-runscript) - Neovim users, you may not need Postman
 - [lvim-tech/sshfsm](https://github.com/lvim-tech/sshfsm) - SSHFS Manager
-- [jorgebucaran/autopair.fish](https://github.com/jorgebucaran/autopair.fish) - Auto-complete matching pairs in the Fish command line
+- [jorgebucaran/autopair.fish](https://github.com/jorgebucaran/autopair.fish) - Close brackets and quotes as you type in the Fish command line│
 - [junghans/cwdiff](https://github.com/junghans/cwdiff) - A (w)diff wrapper to support directories and colorize the output
 - [raghur/zsh-arduino](https://github.com/raghur/zsh-arduino) - zsh plugin for arduino build, upload and monitor
 - [JoshuaEstes/pms](https://github.com/JoshuaEstes/pms) - Framework for managing different shells. Allows easy switching between them, plugins, themes, and more.
@@ -12316,6 +12319,7 @@
 - [Zeioth/rofi-zeal](https://github.com/Zeioth/rofi-zeal) - Use rofi to search documentation on Zeal and Man
 - [nymann/dotfiles](https://github.com/nymann/dotfiles) - My dotfiles
 - [deadc0de6/gitell](https://github.com/deadc0de6/gitell) - Quickly get the status of all your local git repositories
+- [dandavison/dotfiles](https://github.com/dandavison/dotfiles) - My dotfiles
 - [dandavison/shell-config](https://github.com/dandavison/shell-config) - Bash configuration
 - [agilecreativity/dotfiles](https://github.com/agilecreativity/dotfiles) - My personal dotfiles
 - [jez/dotfiles](https://github.com/jez/dotfiles) - My personal collection of configuration files.
