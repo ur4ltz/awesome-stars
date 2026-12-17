@@ -335,6 +335,7 @@
 
 ## C 
 
+- [MegaTheLEGEND/Open-UV5R-Mini](https://github.com/MegaTheLEGEND/Open-UV5R-Mini) - Open-source firmware for the Baofeng UV-5R Mini
 - [Bismuth208/ST7735](https://github.com/Bismuth208/ST7735) - Graphics library for ST7735 and STM32
 - [Stranger21/stm32_soldering_iron_controller](https://github.com/Stranger21/stm32_soldering_iron_controller) - Custom firmware for Quicko and KSGER T12 soldering stations
 - [jrowberg/Adafruit_TinyUSB_Arduino](https://github.com/jrowberg/Adafruit_TinyUSB_Arduino) - Arduino library for TinyUSB
@@ -355,7 +356,7 @@
 - [hrandib/jbc_station](https://github.com/hrandib/jbc_station) - 3 channel universal soldering station for T12, T115, T210, T245, T470 handles
 - [gusmanb/micropicodrive](https://github.com/gusmanb/micropicodrive) - Internal microdrive replacement for the Sinclair QL
 - [evansm7/umac](https://github.com/evansm7/umac) - Micro Mac, minimalist Macintosh 128K emulator
-- [elehobica/pico_fatfs](https://github.com/elehobica/pico_fatfs) - FatFs library for Raspberry Pi Pico / Pico 2 with SPI interface
+- [elehobica/pico_fatfs](https://github.com/elehobica/pico_fatfs) - FatFs library for Raspberry Pi Pico / Pico 2
 - [gusmanb/pico-mac-dvi](https://github.com/gusmanb/pico-mac-dvi) - Modification of pico-mac to work with DVI
 - [ARMmbed/mbed-os](https://github.com/ARMmbed/mbed-os) - Arm Mbed OS is a platform operating system designed for the internet of things
 - [dlbeer/dhara](https://github.com/dlbeer/dhara) - NAND flash translation layer for low-memory systems
@@ -1126,7 +1127,7 @@
 - [piotr022/k5prog](https://github.com/piotr022/k5prog) - Quansheng UV-K5 EEPROM programmer
 - [projecthorus/horusdemodlib](https://github.com/projecthorus/horusdemodlib) - High Altitude Balloon Telemetry Library
 - [kgoba/ft8_lib](https://github.com/kgoba/ft8_lib) - FT8 library
-- [drowe67/codec2](https://github.com/drowe67/codec2) - Open source speech codec designed for communications quality speech between 700 and 3200 bit/s. The main application is low bandwidth HF/VHF digital radio.
+- [drowe67/codec2](https://github.com/drowe67/codec2) - Open source communications quality speech codec
 - [F5OEO/rpitx](https://github.com/F5OEO/rpitx) - RF transmitter for Raspberry Pi
 - [m0khz/Simple_VFO](https://github.com/m0khz/Simple_VFO) - Simple VFO using Si5351 & custom hardware
 - [chipKIT32/chipKIT-core](https://github.com/chipKIT32/chipKIT-core) - Downloadable chipKIT core for use with Arduino 1.6 - 1.8+ IDE, PlatformIO, and UECIDE
@@ -1262,7 +1263,7 @@
 - [AlexAlexFr/TM1637-Driver](https://github.com/AlexAlexFr/TM1637-Driver) - TM1637 driver for AVR MCU (gcc); avr-gcc version 5.4.0; Toolchain  version 3.6.2_1778; IDE - Atmel Studio 7
 - [Danya0x07/tm1637-simple-library](https://github.com/Danya0x07/tm1637-simple-library) - Simple and cross-platform library for interfacing TM1637 four-digit seven-segment indicators.
 - [mcore1976/thermometer-LM35-TM1637](https://github.com/mcore1976/thermometer-LM35-TM1637) - Digital LED thermometer on ATTINY13 / LM35 and 4-digit TM1637 module for Arduino. Uses LM35 analog themperature sensor (0-100C degrees).
-- [nimaltd/tm1637](https://github.com/nimaltd/tm1637) - tm1637 display library for STM32
+- [nimaltd/tm1637](https://github.com/nimaltd/tm1637) - TM1637 seven segment display driver for the STM32 HAL on any two GPIO pins: text and printf on 1 to 6 digits, no delays to tune, and a display that drops out comes back by itself
 - [MahdaSystem/TM1638](https://github.com/MahdaSystem/TM1638) - TM1638 driver for AVR (ATmega32), STM32 (HAL) and ESP32 (esp-idf)
 - [20k-ultra/dotfiles](https://github.com/20k-ultra/dotfiles) - Function and form
 - [ashish-yadav11/st](https://github.com/ashish-yadav11/st) - My fork of the suckless terminal with proper scrolling support, text reflow and a few other additions.
@@ -2316,7 +2317,7 @@
 - [Hamberthm/ats-mini](https://github.com/Hamberthm/ats-mini) - ATS Mini firmware fork
 - [fredilarsen/ReconnectingMqttClient](https://github.com/fredilarsen/ReconnectingMqttClient) - Portable simple header-only C++ MQTT client for WIndows, Linux, Arduino, Raspberry, ESP8266, ESP32++
 - [rainerschoe/PjonHL](https://github.com/rainerschoe/PjonHL) - PjonHL is a modern highlevel C++ (&gt;=14) wrapper around PJON
-- [gioblu/PJON](https://github.com/gioblu/PJON) - PJON (Padded Jittering Operative Network) is an experimental, arduino-compatible, multi-master, multi-media network protocol.
+- [gioblu/PJON](https://github.com/gioblu/PJON) - PJON (Padded Jittering Operative Network) is an experimental, arduino-compatible, multi-master, multi-media network protocol
 - [TaeronKW/Arduino-TPI-Programmer](https://github.com/TaeronKW/Arduino-TPI-Programmer) - A programmer for the ATTiny TPI interface with support for ATTiny102 and ATTiny104.
 - [Lauszus/Arduino-PID-Library](https://github.com/Lauszus/Arduino-PID-Library) - 
 - [mafrmt00/Apple_II_Keyboard](https://github.com/mafrmt00/Apple_II_Keyboard) - Arduino Sketch to use a USB keyboard with an Apple II as ASCII keyboard.
@@ -3630,7 +3631,7 @@
 - [aesophor/wmderland](https://github.com/aesophor/wmderland) - 🌳 X11 tiling window manager using space partitioning trees
 - [nmapsi4/nmapsi4](https://github.com/nmapsi4/nmapsi4) - NmapSi4 is a complete Qt-based Gui with the design goals to provide a complete nmap interface for Users, in order to management all options of this powerful security net scanner!
 - [sdhzdmzzl/iptv_channel_scanner_linux](https://github.com/sdhzdmzzl/iptv_channel_scanner_linux) - scan iptv channel in linux
-- [vnotex/vnote](https://github.com/vnotex/vnote) - A pleasant note-taking platform with native speed, majoring in Markdown, MindMap, Typst, and plain text.
+- [vnotex/vnote](https://github.com/vnotex/vnote) - A pleasant note-taking platform with native speed, majoring in Markdown, MindMap, Typst, rich text, and plain text.
 - [amsynth/amsynth](https://github.com/amsynth/amsynth) - Simple software synthesizer for Linux
 - [cmdrkotori/mpc-qt-origin](https://github.com/cmdrkotori/mpc-qt-origin) - Media Player Classic Qute Theater
 - [qt-labs/qthttpserver](https://github.com/qt-labs/qthttpserver) - Qt HTTP Server
@@ -5774,6 +5775,7 @@
 
 ## Java 
 
+- [SmartReFleX/UV-Studio-Mobile](https://github.com/SmartReFleX/UV-Studio-Mobile) - Independent native Android client compatible with UV Studio by F4HWN, for Quansheng UV-K1 / UV-K5 V3 - live view, firmware flashing, multiboot slots, app manager, calibration, boot logo, RF log. Unoff
 - [flauschtrud/broccoli](https://github.com/flauschtrud/broccoli) - Broccoli is a free recipe app that lets you build your own personal recipe collection and helps you cook in a more eco-friendly way.
 - [dgatf/jlac](https://github.com/dgatf/jlac) - Sump's Logic Analyzer Client
 - [syntelos/jlac](https://github.com/syntelos/jlac) - Sump's Logic Analyzer Client
@@ -11536,7 +11538,7 @@
 - [Peltoche/vixi](https://github.com/Peltoche/vixi) - A vim like client for the xi backend
 - [vv9k/rkd](https://github.com/vv9k/rkd) - Rusty keybinding daemon
 - [xi-editor/xi-editor](https://github.com/xi-editor/xi-editor) - A modern editor with a backend written in Rust.
-- [dandavison/delta](https://github.com/dandavison/delta) - A syntax-highlighting interface for git, diff, blame, and grep/ripgrep
+- [dandavison/delta](https://github.com/dandavison/delta) - An interface for git, diff, blame, grep/ripgrep, and local code review
 - [rizsotto/Bear](https://github.com/rizsotto/Bear) - Generate compile_commands.json for any C or C++ build
 - [euclio/vim-markdown-composer](https://github.com/euclio/vim-markdown-composer) - An asynchronous markdown preview plugin for Vim and Neovim.
 - [orhun/kmon](https://github.com/orhun/kmon) - Linux Kernel Manager and Activity Monitor 🐧💻
@@ -11842,7 +11844,7 @@
 - [laughedelic/pisces](https://github.com/laughedelic/pisces) - ♓️ Fish shell plugin that helps you to work with paired symbols in the command line
 - [gazorby/fish-abbreviation-tips](https://github.com/gazorby/fish-abbreviation-tips) - 💡 Help you remembering your abbreviations
 - [jorgebucaran/replay.fish](https://github.com/jorgebucaran/replay.fish) - Run Bash commands, replay changes in Fish 🍤
-- [jorgebucaran/hydro](https://github.com/jorgebucaran/hydro) - Ultra-pure, lag-free prompt with async Git status—just for Fish
+- [jorgebucaran/hydro](https://github.com/jorgebucaran/hydro) - ❱ Ultra-pure, lag-free Fish prompt with async Git status
 - [jethrokuan/z](https://github.com/jethrokuan/z) - Pure-fish z directory jumping
 - [jorgebucaran/nvm.fish](https://github.com/jorgebucaran/nvm.fish) - A Node version manager for Fish
 - [paysonwallach/fish-you-should-use](https://github.com/paysonwallach/fish-you-should-use) - A fish plugin that reminds you to use your aliases.
@@ -12460,7 +12462,7 @@
 - [zsh-users/zsh-history-substring-search](https://github.com/zsh-users/zsh-history-substring-search) - 🐠 ZSH port of Fish history search (up arrow)
 - [vbatts/slackware-container](https://github.com/vbatts/slackware-container) - Minimal rootfs creation for slackware linux (ideal for container images)
 - [danhper/fundle](https://github.com/danhper/fundle) - A minimalist package manager for fish shell
-- [jorgebucaran/fisher](https://github.com/jorgebucaran/fisher) - A plugin manager for Fish
+- [jorgebucaran/fisher](https://github.com/jorgebucaran/fisher) - A plugin manager for Fish, the friendly interactive shell
 - [nonstop/slackbuilds](https://github.com/nonstop/slackbuilds) - SlackBuild scripts for creating Slackware packages
 - [fisadev/fisa-tmux-config](https://github.com/fisadev/fisa-tmux-config) - My personal tmux configuration
 - [klen/dotfiles](https://github.com/klen/dotfiles) - kk .dotfiles / use it for your own risks
@@ -12921,7 +12923,6 @@
 - [jessepav/vim-boxdraw](https://github.com/jessepav/vim-boxdraw) - Vim 9 plugin to draw boxes, tables, and lines
 - [chrispane11/miniterm.vim](https://github.com/chrispane11/miniterm.vim) - Simple Vim9 toggle-terminal manager
 - [ubaldot/vim-poptools](https://github.com/ubaldot/vim-poptools) - Exploit popups as much as you can!
-- [ycm/poplar.vim](https://github.com/ycm/poplar.vim) - Popup filetree and pinned files for vim9
 - [kennypete/.vimrc](https://github.com/kennypete/.vimrc) - My .vimrc
 - [kennypete/vim-tene](https://github.com/kennypete/vim-tene) - Vim 9 - teRNARY STATUSLIne
 - [bennyyip/plugpac.vim](https://github.com/bennyyip/plugpac.vim) - Plugpac is a plugin manger written in Vim9 based on minpac, provides vim-plug-like experience
@@ -14182,6 +14183,7 @@
 
 ## Vim9 Script 
 
+- [ycm/poplar.vim](https://github.com/ycm/poplar.vim) - Popup filetree and pinned files for vim9
 - [yegappan/lsp](https://github.com/yegappan/lsp) - Language Server Protocol (LSP) plugin for Vim9
 
 ## Visual Basic 
