@@ -5601,6 +5601,7 @@
 
 ## Groovy 
 
+- [embeddedartistry/project-skeleton](https://github.com/embeddedartistry/project-skeleton) - A C & C++ project skeleton for new Embedded Artistry projects
 - [brown-uk/dict_uk](https://github.com/brown-uk/dict_uk) - Project to generate POS tag dictionary for Ukrainian language
 
 ## HLASM 
@@ -6161,7 +6162,7 @@
 - [zhovner/zaborona_help](https://github.com/zhovner/zaborona_help) - Бесплатный сервис для обхода блокировок сайтов в Украине — https://zaborona.help
 - [sergioramos/jsctags](https://github.com/sergioramos/jsctags) - jsctags generator using tern
 - [ternjs/tern](https://github.com/ternjs/tern) - A JavaScript code analyzer for deep, cross-editor language support
-- [IonicaBizau/cli-github](https://github.com/IonicaBizau/cli-github) - :smile_cat: A fancy GitHub client for command line.
+- [IonicaBizau/cli-github](https://github.com/IonicaBizau/cli-github) - 😸 A fancy GitHub client for the command line.
 - [cavestri/themoviedb-javascript-library](https://github.com/cavestri/themoviedb-javascript-library) - A Javascript library to interact with themoviedb.org Rest API.
 - [torrentsTime/embed](https://github.com/torrentsTime/embed) - Embed Torrents Time in your site or project with a tiny piece of code
 - [mswift42/theme-creator](https://github.com/mswift42/theme-creator) - create emacs 24 themes.
@@ -8189,7 +8190,7 @@
 - [ishan9299/nvim-solarized-lua](https://github.com/ishan9299/nvim-solarized-lua) - solarized colorscheme in lua for nvim 0.5
 - [David-Kunz/jester](https://github.com/David-Kunz/jester) - A Neovim plugin to easily run and debug Jest tests
 - [folke/persistence.nvim](https://github.com/folke/persistence.nvim) - 💾  Simple session management for Neovim
-- [ttys3/nvim-config](https://github.com/ttys3/nvim-config) - following HEAD (nightly build) neovim lua config, for Linux only, clone it to `~/.config/nvim`
+- [ttys3/nvim-config](https://github.com/ttys3/nvim-config) - neovim lua config for Linux and macOS, clone it to `~/.config/nvim`
 - [mathewmariani/lite-macos](https://github.com/mathewmariani/lite-macos) - Unofficial macOS port for Lite - A lightweight text editor written in Lua
 - [vincens2005/lite-xl-updatechecker](https://github.com/vincens2005/lite-xl-updatechecker) - 
 - [lite-xl/console](https://github.com/lite-xl/console) - A console plugin for the lite text editor
@@ -9238,7 +9239,6 @@
 
 ## Meson 
 
-- [embeddedartistry/project-skeleton](https://github.com/embeddedartistry/project-skeleton) - A C & C++ project skeleton for new Embedded Artistry projects
 - [embeddedartistry/compiler-rt](https://github.com/embeddedartistry/compiler-rt) - Wrapper project for llvm compiler-rt, using meson to build and use with the embedded framework
 - [embeddedartistry/meson-buildsystem](https://github.com/embeddedartistry/meson-buildsystem) - Helper scripts, cross-compilation-files, makefile shims, and other helpful tools for working with Meson
 
@@ -12462,7 +12462,7 @@
 - [zsh-users/zsh-history-substring-search](https://github.com/zsh-users/zsh-history-substring-search) - 🐠 ZSH port of Fish history search (up arrow)
 - [vbatts/slackware-container](https://github.com/vbatts/slackware-container) - Minimal rootfs creation for slackware linux (ideal for container images)
 - [danhper/fundle](https://github.com/danhper/fundle) - A minimalist package manager for fish shell
-- [jorgebucaran/fisher](https://github.com/jorgebucaran/fisher) - A plugin manager for Fish, the friendly interactive shell
+- [jorgebucaran/fisher](https://github.com/jorgebucaran/fisher) - A plugin manager for Fish
 - [nonstop/slackbuilds](https://github.com/nonstop/slackbuilds) - SlackBuild scripts for creating Slackware packages
 - [fisadev/fisa-tmux-config](https://github.com/fisadev/fisa-tmux-config) - My personal tmux configuration
 - [klen/dotfiles](https://github.com/klen/dotfiles) - kk .dotfiles / use it for your own risks
