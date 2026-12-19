@@ -398,7 +398,6 @@
 - [AlexKaut/ST7789-STM32-DMA](https://github.com/AlexKaut/ST7789-STM32-DMA) - Using STM32's Hardware SPI to drive a ST7789 based IPS display (DMA fixed)
 - [AriZuu/ttf2ugui](https://github.com/AriZuu/ttf2ugui) - Simple utility to convert TTF fonts into uGUI bitmap fonts.
 - [elmot/clion-iar-stm32f3-demo](https://github.com/elmot/clion-iar-stm32f3-demo) - CLion + IAR ARM Compiler example
-- [ivpn/android-app](https://github.com/ivpn/android-app) - Official IVPN Android app
 - [x893/CMSIS-DAP](https://github.com/x893/CMSIS-DAP) - STM32 port for CMSIS-DAP with additional serial (CDC) support
 - [devanlai/dap42](https://github.com/devanlai/dap42) - CMSIS-DAP debugger firmware for STM32F042Fx and STM32F103xx
 - [DoctorWkt/acwj](https://github.com/DoctorWkt/acwj) - A Compiler Writing Journey
@@ -6261,6 +6260,7 @@
 - [element-hq/element-x-android](https://github.com/element-hq/element-x-android) - Android Matrix messenger application using the Matrix Rust Sdk and Jetpack Compose
 - [evilgenius79/transdroid](https://github.com/evilgenius79/transdroid) - Manage your torrents from your Android device
 - [Acamol/Captain-qBit](https://github.com/Acamol/Captain-qBit) - Free, open-source Android app for remotely managing qBittorrent. No ads, no tracking.
+- [ivpn/android-app](https://github.com/ivpn/android-app) - Official IVPN Android app
 - [eyalm2000/adns](https://github.com/eyalm2000/adns) - Android's Private DNS Supercharged
 - [DubsterDev/HamTestAndroid](https://github.com/DubsterDev/HamTestAndroid) - An Android App for preparing for all three US Amateur Radio license exams
 - [NeoApplications/Neo-Store](https://github.com/NeoApplications/Neo-Store) - An F-Droid client with modern UI and an arsenal of extra features.
@@ -11355,7 +11355,7 @@
 - [pierrechevalier83/effortless](https://github.com/pierrechevalier83/effortless) - A 3d printed split keyboard (3x5+2) that feels really good and takes minimal effort to print/assemble
 - [cargo-bins/cargo-binstall](https://github.com/cargo-bins/cargo-binstall) - Binary installation for rust projects
 - [atusy/kakehashi](https://github.com/atusy/kakehashi) - language server that bridges the gap between languages, editors, and tooling
-- [iwe-org/iwe](https://github.com/iwe-org/iwe) - Markdown knowledge graph — LSP for your editor, CLI + MCP memory for your AI agents
+- [iwe-org/iwe](https://github.com/iwe-org/iwe) - Markdown knowledge graph — persistent memory for your AI agents
 - [nushell/nushell](https://github.com/nushell/nushell) - A new type of shell
 - [brioche-dev/brioche](https://github.com/brioche-dev/brioche) - A delicious package manager
 - [rustic-rs/rustic](https://github.com/rustic-rs/rustic) - rustic - fast, encrypted, and deduplicated backups powered by Rust
@@ -12621,7 +12621,7 @@
 - [mcu-debug/rtos-views](https://github.com/mcu-debug/rtos-views) - RTOS views for microcontrollers
 - [theacodes/kicanvas](https://github.com/theacodes/kicanvas) - The KiCAD web viewer
 - [dlants/magenta.nvim](https://github.com/dlants/magenta.nvim) - A tool-use-focused LLM plugin for neovim.
-- [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code) - An open-source AI coding agent that lives in your terminal.
+- [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code) - Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.
 - [GopeedLab/browser-extension](https://github.com/GopeedLab/browser-extension) - A browser extension for Gopeed.
 - [Marus/cortex-debug-dp-stm32f1](https://github.com/Marus/cortex-debug-dp-stm32f1) - Device Support Pack for Cortex-Debug for the STM32F1 family of microcontrollers.
 - [Marus/cortex-debug-db-stm32f4](https://github.com/Marus/cortex-debug-db-stm32f4) - Device Support Pack for STM32F4 Family
