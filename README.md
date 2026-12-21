@@ -283,7 +283,6 @@
 - [rgimad/fasm_programs](https://github.com/rgimad/fasm_programs) - fasm related stuff
 - [rgimad/chip8_kolibri](https://github.com/rgimad/chip8_kolibri) - CHIP-8 emulator for KolibriOS, written in fasm
 - [hearsilent/8051-Course](https://github.com/hearsilent/8051-Course) - 
-- [maziac/DeZog](https://github.com/maziac/DeZog) - Visual Studio Code Debugger for Z80/ZX Spectrum.
 - [skiselev/minimax8085](https://github.com/skiselev/minimax8085) - Simple Intel 8085 based Single Board Computer (SBC)
 - [skiselev/radio-86rk](https://github.com/skiselev/radio-86rk) - Re-make of the Soviet Ham Radio computer published in Radio Magazine in 1986
 - [begoon/rk86-ex1](https://github.com/begoon/rk86-ex1) - 8080/8085 CPU Exerciser для Радио-86РК
@@ -11355,7 +11354,7 @@
 - [pierrechevalier83/effortless](https://github.com/pierrechevalier83/effortless) - A 3d printed split keyboard (3x5+2) that feels really good and takes minimal effort to print/assemble
 - [cargo-bins/cargo-binstall](https://github.com/cargo-bins/cargo-binstall) - Binary installation for rust projects
 - [atusy/kakehashi](https://github.com/atusy/kakehashi) - language server that bridges the gap between languages, editors, and tooling
-- [iwe-org/iwe](https://github.com/iwe-org/iwe) - Markdown knowledge graph — persistent memory for your AI agents
+- [iwe-org/iwe](https://github.com/iwe-org/iwe) - Markdown knowledge graph — persistent memory for you and your AI agents
 - [nushell/nushell](https://github.com/nushell/nushell) - A new type of shell
 - [brioche-dev/brioche](https://github.com/brioche-dev/brioche) - A delicious package manager
 - [rustic-rs/rustic](https://github.com/rustic-rs/rustic) - rustic - fast, encrypted, and deduplicated backups powered by Rust
@@ -12741,6 +12740,7 @@
 - [tailwindlabs/tailwindcss-intellisense](https://github.com/tailwindlabs/tailwindcss-intellisense) - Intelligent Tailwind CSS tooling for Visual Studio Code
 - [bash-lsp/bash-language-server](https://github.com/bash-lsp/bash-language-server) - A language server for Bash
 - [rubyide/vscode-ruby](https://github.com/rubyide/vscode-ruby) - Provides Ruby language and debugging support for Visual Studio Code
+- [maziac/DeZog](https://github.com/maziac/DeZog) - Visual Studio Code Debugger for Z80/ZX Spectrum.
 - [golang/vscode-go](https://github.com/golang/vscode-go) - Go extension for Visual Studio Code
 - [TypeScriptToLua/TypeScriptToLua](https://github.com/TypeScriptToLua/TypeScriptToLua) - Typescript to lua transpiler. https://typescripttolua.github.io/
 - [tomblind/local-lua-debugger-vscode](https://github.com/tomblind/local-lua-debugger-vscode) - Local Lua Debugger for VSCode
