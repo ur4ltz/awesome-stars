@@ -334,6 +334,8 @@
 
 ## C 
 
+- [miniwinwm/BluePillDemo](https://github.com/miniwinwm/BluePillDemo) - A collection of small example projects tailored for the Blue Pill board created in STM32CubeIDE.  No further updates.
+- [Bismuth208/STMGPU](https://github.com/Bismuth208/STMGPU) - 2D GPU for Arduino
 - [MegaTheLEGEND/Open-UV5R-Mini](https://github.com/MegaTheLEGEND/Open-UV5R-Mini) - Open-source firmware for the Baofeng UV-5R Mini
 - [Bismuth208/ST7735](https://github.com/Bismuth208/ST7735) - Graphics library for ST7735 and STM32
 - [Stranger21/stm32_soldering_iron_controller](https://github.com/Stranger21/stm32_soldering_iron_controller) - Custom firmware for Quicko and KSGER T12 soldering stations
@@ -613,7 +615,7 @@
 - [leaflabs/maple-bootloader](https://github.com/leaflabs/maple-bootloader) - Bootloader firmware for the Maple ARM Cortex-M3 development board from LeafLabs
 - [WeActStudio/STM32duino-bootloader](https://github.com/WeActStudio/STM32duino-bootloader) - Bootloader for STM32F103 boards, for use with the Arduino_STM32 repo and the Arduino IDE
 - [WeActStudio/STM32_HID_Bootloader](https://github.com/WeActStudio/STM32_HID_Bootloader) - Driverless USB HID bootloader and flashing tool for STM32F10X && STM32F4 devices
-- [lvgl/lvgl](https://github.com/lvgl/lvgl) - A free and full-featured embedded UI library for small MCUs and 3D-capable MPUs. Use it directly in C, or go declarative with LVGL XML for AI integration, Figma import, live preview, and UI updates wi
+- [lvgl/lvgl](https://github.com/lvgl/lvgl) - A free and full-featured embedded UI library for small MCUs and 3D-capable MPUs. Build UIs with LVGL XML using the LVGL Pro Editor and CLI, with AI integration, Figma import, live preview, and runtime
 - [LonelyWolf/stm32](https://github.com/LonelyWolf/stm32) - STM32 stuff
 - [cropinghigh/sdrpp-tetra-demodulator](https://github.com/cropinghigh/sdrpp-tetra-demodulator) - Tetra demodulator plugin for SDR++ (output can be fed to tetra-rx from osmo-tetra)
 - [microtechnics-main/stm32-st7735-library](https://github.com/microtechnics-main/stm32-st7735-library) - STM32 library for displays with ST7735 controller.
@@ -769,6 +771,7 @@
 - [KostiantynHolinskyi/STM32_Lib_Si5351_8KHz_160MHz](https://github.com/KostiantynHolinskyi/STM32_Lib_Si5351_8KHz_160MHz) - STM32 Lib Si5351 8KHz-160MHz
 - [libopencm3/libopencm3](https://github.com/libopencm3/libopencm3) - Open source ARM Cortex-M microcontroller library
 - [michalin/Arduino-C64-Emulator](https://github.com/michalin/Arduino-C64-Emulator) - A Commodore 64 emulator running on an Arduino
+- [tree-sitter-grammars/tree-sitter-vim](https://github.com/tree-sitter-grammars/tree-sitter-vim) - Vimscript grammar for tree-sitter
 - [jimahlstrom/quisk](https://github.com/jimahlstrom/quisk) - Quisk Software Defined Radio
 - [db-electronics/asmx](https://github.com/db-electronics/asmx) - Fork of Bruce Tomlin's ASMX cross-assembler
 - [lynchaj/rhyophyre](https://github.com/lynchaj/rhyophyre) - Single Board Computer featuring Zilog Z180 processor and NEC µPD7220 Graphics Display Controller
@@ -2354,6 +2357,7 @@
 - [wagiminator/ATtiny84-TinyCalibrator](https://github.com/wagiminator/ATtiny84-TinyCalibrator) - OSC Calibrator and High-Voltage Fuse Resetter for 8-Pin ATtinys
 - [wagiminator/ATtiny84-TinyHVSP](https://github.com/wagiminator/ATtiny84-TinyHVSP) - High-Voltage Serial Programmer and Fuse Resetter
 - [wagiminator/ATmega-EEPROM-Programmer](https://github.com/wagiminator/ATmega-EEPROM-Programmer) - Parallel EEPROM Programmer for 28C64B and 28C256
+- [wagiminator/MCU-Flash-Tools](https://github.com/wagiminator/MCU-Flash-Tools) - Simple ISP Flash Tools for various Microcontrollers
 - [widjis/ATmega-Soldering-Station](https://github.com/widjis/ATmega-Soldering-Station) - T12 Quick Heating Soldering Station
 - [MLXXXp/Arduboy2_text_colors](https://github.com/MLXXXp/Arduboy2_text_colors) - Class to extend the Arduboy2 text functions to allow "inverted" color and better transparent color handling
 - [MLXXXp/ArduboyFastPrint](https://github.com/MLXXXp/ArduboyFastPrint) - A class with (restricted) fast text printing overload functions for the Arduboy2 library
@@ -5925,7 +5929,6 @@
 - [OXY2DEV/tree-sitter-vhs](https://github.com/OXY2DEV/tree-sitter-vhs) - Tree-sitter grammar for the CLI video recorder(.tape files)
 - [OXY2DEV/tree-sitter-qf](https://github.com/OXY2DEV/tree-sitter-qf) - Tree-sitter parser for Vim's quickfix list.
 - [OXY2DEV/tree-sitter-lua_patterns](https://github.com/OXY2DEV/tree-sitter-lua_patterns) - Tree-sitter parser for Lua patterns
-- [tree-sitter-grammars/tree-sitter-vim](https://github.com/tree-sitter-grammars/tree-sitter-vim) - Vimscript grammar for tree-sitter
 - [tree-sitter-grammars/tree-sitter-kdl](https://github.com/tree-sitter-grammars/tree-sitter-kdl) - KDL grammar for tree-sitter
 - [webtorrent/bittorrent-dht](https://github.com/webtorrent/bittorrent-dht) - 🕸 Simple, robust, BitTorrent DHT implementation
 - [leoherzog/TorrentParts](https://github.com/leoherzog/TorrentParts) - 📑 A website to inspect and edit what's in your Torrent file or Magnet link
@@ -5995,7 +5998,6 @@
 - [sindresorhus/hyper-snazzy](https://github.com/sindresorhus/hyper-snazzy) - Elegant Hyper theme with bright colors
 - [atom/spell-check](https://github.com/atom/spell-check) - Spell check Atom package
 - [wooorm/dictionaries](https://github.com/wooorm/dictionaries) - Hunspell dictionaries in UTF-8
-- [kwerle/ide-ruby](https://github.com/kwerle/ide-ruby) - Atom package used to integrate https://github.com/kwerle/ruby_language_server with Atom.  Development happens on the develop branch. Production is master.
 - [castwide/atom-solargraph](https://github.com/castwide/atom-solargraph) - An Atom package for Solargraph.
 - [platformio/platformio-atom-ide](https://github.com/platformio/platformio-atom-ide) - PlatformIO IDE for Atom: The next generation integrated development environment for IoT
 - [RRethy/book](https://github.com/RRethy/book) - 
@@ -6410,7 +6412,7 @@
 - [t-troebst/config.nvim](https://github.com/t-troebst/config.nvim) - My neovim configuration
 - [fredrikaverpil/godoc.nvim](https://github.com/fredrikaverpil/godoc.nvim) - Fuzzy search Go packages/symbols and view docs from within Neovim
 - [fredrikaverpil/neotest-golang](https://github.com/fredrikaverpil/neotest-golang) - Reliable Neotest adapter for running Go tests in Neovim.
-- [nickjvandyke/opencode.nvim](https://github.com/nickjvandyke/opencode.nvim) - Neovim 🤝 OpenCode in the flow that you already know.
+- [nickjvandyke/opencode.nvim](https://github.com/nickjvandyke/opencode.nvim) - Neovim 🤝 OpenCode — standard editor primitives, in the flow that you already know.
 - [adibhanna/gruvdark.nvim](https://github.com/adibhanna/gruvdark.nvim) - Gruvdark: Neovim colorscheme
 - [chrisatmachine/onedark.nvim](https://github.com/chrisatmachine/onedark.nvim) - My take on the iconic Onedark colorscheme
 - [adibhanna/nvim-notes](https://github.com/adibhanna/nvim-notes) - Minimal Notes App for Neovim
@@ -6756,7 +6758,7 @@
 - [Fildo7525/reloader.nvim](https://github.com/Fildo7525/reloader.nvim) - Easy setup of C++ projects
 - [MagicDuck/grug-far.nvim](https://github.com/MagicDuck/grug-far.nvim) - Find And Replace plugin for neovim
 - [slugbyte/unruly-worker.nvim](https://github.com/slugbyte/unruly-worker.nvim) - a ridiculously fun neovim plugin for the workman keyboard layout
-- [arminveres/md-pdf.nvim](https://github.com/arminveres/md-pdf.nvim) - Preview markdown files and convert to PDF inside Neovim!
+- [arminveres/md-pdf.nvim](https://github.com/arminveres/md-pdf.nvim) - Preview markdown files by converting to PDF from inside Neovim!
 - [simonhughxyz/neorg-bookmark](https://github.com/simonhughxyz/neorg-bookmark) - A bookmark manager the neorg way
 - [pysan3/pathlib.nvim](https://github.com/pysan3/pathlib.nvim) - Ultimate solution to path handling in neovim. OS Independent.
 - [jakobkhansen/journal.nvim](https://github.com/jakobkhansen/journal.nvim) - 🖋️ Highly extensible journaling system for Neovim
@@ -9458,7 +9460,7 @@
 - [nikolai2111/HW_STM32G474_Dev-Board](https://github.com/nikolai2111/HW_STM32G474_Dev-Board) - The compact and convenient STM32-Pills are intriguing tools for prototyping, but their current digital focus leaves room for exploration. In contrast, the STM32G474's integration of analog and digital
 - [sidprice/blackpill_carrier](https://github.com/sidprice/blackpill_carrier) - Carrier for Blackpill F411 when used as Blackmagic Probe
 - [orbcode/orbmule](https://github.com/orbcode/orbmule) - Mule boards and examples for Orb
-- [esden/bitmagic](https://github.com/esden/bitmagic) - Open Source Logic Analyzers and data Syphons
+- [esden/bitmagic](https://github.com/esden/bitmagic) - Migrated to codeberg.
 - [flipperdevices/flipperzero-devboard-stlinkv3](https://github.com/flipperdevices/flipperzero-devboard-stlinkv3) - Devboard for Flipper Zero based on ST-Link V3
 - [Am0k-GIT/STM32F4_DEV_BOARD](https://github.com/Am0k-GIT/STM32F4_DEV_BOARD) - 
 - [koendv/blackmagic-firmware](https://github.com/koendv/blackmagic-firmware) - Black Magic Probe firmware.
@@ -10006,7 +10008,7 @@
 - [MikeMcQuaid/GitInPractice](https://github.com/MikeMcQuaid/GitInPractice) - 📖 An opinionated intermediate/advanced Git book
 - [bluescan/proggyfonts](https://github.com/bluescan/proggyfonts) - Monospaced fonts for programming.
 - [Apress/def-guide-to-sqlite](https://github.com/Apress/def-guide-to-sqlite) - Source code for 'The Definitive Guide to SQLite' by Mike Owens
-- [jorgebucaran/awsm.fish](https://github.com/jorgebucaran/awsm.fish) - A curation of prompts, plugins & other Fish treasures 🐚
+- [jorgebucaran/awsm.fish](https://github.com/jorgebucaran/awsm.fish) - A curation of prompts, plugins & other Fish treasures 🫧
 - [h3xx/dotfiles](https://github.com/h3xx/dotfiles) - configuration files (Slackware-centric)
 - [h3xx/vim-late_evening](https://github.com/h3xx/vim-late_evening) - Dark, high-contrast vim colorscheme
 - [noctuid/evil-guide](https://github.com/noctuid/evil-guide) - Draft of a guide for using emacs with evil
@@ -10264,7 +10266,7 @@
 - [timschneeb/awesome-shizuku](https://github.com/timschneeb/awesome-shizuku) - Curated list of awesome Android apps making use of Shizuku
 - [jamescherti/git-commitflow](https://github.com/jamescherti/git-commitflow) - git-commitflow - Git Add, Diff, Commit, and Push Helper
 - [stm32-rs/stm32-rs](https://github.com/stm32-rs/stm32-rs) - Embedded Rust device crates for STM32 microcontrollers
-- [GlasgowEmbedded/glasgow](https://github.com/GlasgowEmbedded/glasgow) - Scots Army Knife for electronics
+- [GlasgowEmbedded/glasgow](https://github.com/GlasgowEmbedded/glasgow) - 301 Moved Permanently
 - [jamescherti/ultyas](https://github.com/jamescherti/ultyas) - Convert Ultisnips snippets to YASnippet format
 - [jamescherti/pre-commit-elisp](https://github.com/jamescherti/pre-commit-elisp) - Pre-commit hooks for Emacs Lisp (Elisp) Git repositories: pre-commit-elisp
 - [jamescherti/pathaction](https://github.com/jamescherti/pathaction) - Pathaction - One command to run, deploy, or debug any file or directory
@@ -10335,7 +10337,7 @@
 - [dandavison/open-in-editor](https://github.com/dandavison/open-in-editor) - Open a local file from a URL at a line number in an editor/IDE
 - [kayak/pypika](https://github.com/kayak/pypika) - PyPika is a python SQL query builder that exposes the full richness of the SQL language using a syntax that reflects the resulting query. PyPika excels at all sorts of SQL queries but is especially us
 - [libgit2/pygit2](https://github.com/libgit2/pygit2) - Python bindings for libgit2
-- [marimo-team/marimo](https://github.com/marimo-team/marimo) - A reactive notebook for Python — run reproducible experiments, query with SQL, execute as a script, deploy as an app, and version with git. Stored as pure Python. All in a modern, AI-native editor.
+- [marimo-team/marimo](https://github.com/marimo-team/marimo) - The reactive Python notebook: pair program with agents, execute as a script, share as an app, and version with Git.
 - [jedrzejboczar/kicad-coil-generator](https://github.com/jedrzejboczar/kicad-coil-generator) - Simple script for generating coil footprints for KiCad.
 - [fagci/audio-modem](https://github.com/fagci/audio-modem) - 
 - [G1LRO/chirp2cxf](https://github.com/G1LRO/chirp2cxf) - A utility to convert from CHIRP CSV export files to the CXF file format used by the Quansheng UV-K5 radio CPS- now enhanced with GUI and DCS support
@@ -10347,7 +10349,6 @@
 - [felias-fogg/PyAvrOCD](https://github.com/felias-fogg/PyAvrOCD) - A cross-platform GDB server for AVR MCUs integrated into the Arduino IDE 2
 - [pamoroso/suite8080](https://github.com/pamoroso/suite8080) - A suite of Intel 8080 Assembly tools
 - [afiskon/wireless-explorer](https://github.com/afiskon/wireless-explorer) - Graphical Wi-Fi scanner for Linux
-- [wagiminator/MCU-Flash-Tools](https://github.com/wagiminator/MCU-Flash-Tools) - Simple ISP Flash Tools for various Microcontrollers
 - [ironlungx/nvim-pio](https://github.com/ironlungx/nvim-pio) - Template repo to be used with neovim and platformIO
 - [pi-sigma/snake](https://github.com/pi-sigma/snake) - Recreaction of the classical snake game
 - [prime31/sublime-zig-language](https://github.com/prime31/sublime-zig-language) - Zig language support for Sublime Text
@@ -11842,7 +11843,7 @@
 - [meaningful-ooo/sponge](https://github.com/meaningful-ooo/sponge) - 🧽 Clean fish history from typos automatically
 - [laughedelic/pisces](https://github.com/laughedelic/pisces) - ♓️ Fish shell plugin that helps you to work with paired symbols in the command line
 - [gazorby/fish-abbreviation-tips](https://github.com/gazorby/fish-abbreviation-tips) - 💡 Help you remembering your abbreviations
-- [jorgebucaran/replay.fish](https://github.com/jorgebucaran/replay.fish) - Run Bash commands, replay changes in Fish 🍤
+- [jorgebucaran/replay.fish](https://github.com/jorgebucaran/replay.fish) - Run Bash commands, replay changes in Fish
 - [jorgebucaran/hydro](https://github.com/jorgebucaran/hydro) - ❱ Ultra-pure, lag-free Fish prompt with async Git status
 - [jethrokuan/z](https://github.com/jethrokuan/z) - Pure-fish z directory jumping
 - [jorgebucaran/nvm.fish](https://github.com/jorgebucaran/nvm.fish) - A Node version manager for Fish
