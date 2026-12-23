@@ -334,6 +334,7 @@
 
 ## C 
 
+- [philburk/pforth](https://github.com/philburk/pforth) - Portable Forth in C
 - [miniwinwm/BluePillDemo](https://github.com/miniwinwm/BluePillDemo) - A collection of small example projects tailored for the Blue Pill board created in STM32CubeIDE.  No further updates.
 - [Bismuth208/STMGPU](https://github.com/Bismuth208/STMGPU) - 2D GPU for Arduino
 - [MegaTheLEGEND/Open-UV5R-Mini](https://github.com/MegaTheLEGEND/Open-UV5R-Mini) - Open-source firmware for the Baofeng UV-5R Mini
@@ -2023,7 +2024,7 @@
 - [damellis/attiny](https://github.com/damellis/attiny) - ATtiny microcontroller support for the Arduino IDE
 - [libgit2/libgit2](https://github.com/libgit2/libgit2) - A cross-platform, linkable library implementation of Git that you can use in your application.
 - [libgit2/luagit2](https://github.com/libgit2/luagit2) - Lua bindings for libgit2
-- [curl/curl](https://github.com/curl/curl) - A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, SCP, SF
+- [curl/curl](https://github.com/curl/curl) - A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, MQTT, MQTTS, POP3, POP3S, RTSP, RTSPS, 
 - [nsf/termbox](https://github.com/nsf/termbox) - Library for writing text-based user interfaces
 - [nsf/ccode](https://github.com/nsf/ccode) - An autocompletion daemon for the C programming language (vim, libclang, omnifunc)
 - [vinniefalco/LuaBridge](https://github.com/vinniefalco/LuaBridge) - A lightweight, dependency-free library for binding Lua to C++
@@ -2851,7 +2852,7 @@
 - [Ximi1970/systray-x](https://github.com/Ximi1970/systray-x) - SysTray-X: A system tray extension for Thunderbird. Needs both the addon AND the companion app installed to work. Will not work with TB flatpaks or snaps.
 - [kk4das/VWS-Direct-Conversion-Receiver](https://github.com/kk4das/VWS-Direct-Conversion-Receiver) - HF Direct Conversion Receiver project from the Vienna Wireless Society Makers
 - [kk4das/SSB_Radio_Control](https://github.com/kk4das/SSB_Radio_Control) - Amateur Radio Single Sideband Transceiver Controller for Arduino and SI5351 Clock generator.  Includes Dual VFO, single or double band support for 20 and 40 meter bands,  CAT control, optional S-meter
-- [locple/LCDI2C_Multilingual](https://github.com/locple/LCDI2C_Multilingual) - Arduino library for printing multi-lingual UTF8 strings (French, Spanish, Finnish, Russian, Vietnamese, Katakana, etc.) to LCD1602, LCD2004, LCD0801, etc. via I2C.
+- [locple/LCDI2C_Multilingual](https://github.com/locple/LCDI2C_Multilingual) - Arduino library for displaying multilingual UTF-8 strings on text-based LCDs (LCD1602, LCD2004, etc.) via I2C
 - [locple/LiquidCrystal_I2C_UTF8](https://github.com/locple/LiquidCrystal_I2C_UTF8) - Arduino library extended from LiquidCrystal_I2C to print UTF-8 strings (Vietnamese, Russian) to LCDs
 - [prt459/Simple_CW_keyer](https://github.com/prt459/Simple_CW_keyer) - Basic CW keyer for Arduino
 - [prt459/Digichirp](https://github.com/prt459/Digichirp) - Simple CW keyer and beacon with simulated chirp and drift, for nostalgia!
@@ -3429,7 +3430,7 @@
 - [simnalamburt/arduino-practice](https://github.com/simnalamburt/arduino-practice) - My own arduino practice
 - [ScintillaOrg/lexilla](https://github.com/ScintillaOrg/lexilla) - A library of language lexers for use with Scintilla
 - [VioletGiraffe/embeddedUI](https://github.com/VioletGiraffe/embeddedUI) - Embedded UI library for the Arduino framework
-- [VioletGiraffe/Signal-Generator-Arduino](https://github.com/VioletGiraffe/Signal-Generator-Arduino) - An arbitrary signal / waveform generator based on Arduino Due
+- [VioletGiraffe/Signal-Generator-Arduino](https://github.com/VioletGiraffe/Signal-Generator-Arduino) - Sine and square wave signal generator based on Arduino Due, with frequency and amplitude controls on a TM1638 LED and button module
 - [VioletGiraffe/Oscilloscope-Arduino](https://github.com/VioletGiraffe/Oscilloscope-Arduino) - A portable oscilloscope device based on Arduino Due
 - [VioletGiraffe/arduino-utils](https://github.com/VioletGiraffe/arduino-utils) - 
 - [VioletGiraffe/AudioGenerator](https://github.com/VioletGiraffe/AudioGenerator) - Simple Arduino-based audio waveform generator device
@@ -5209,6 +5210,7 @@
 
 ## Go 
 
+- [fdamador/eForth](https://github.com/fdamador/eForth) - eForth port from C to Go based on Dr. C. H. Ting ceForth virtual machine
 - [imgproxy/imgproxy](https://github.com/imgproxy/imgproxy) - Fast and secure standalone server for resizing, processing, and converting images on the fly
 - [maxmind/geoipupdate](https://github.com/maxmind/geoipupdate) - GeoIP update client code
 - [AdguardTeam/dnsproxy](https://github.com/AdguardTeam/dnsproxy) - Simple DNS proxy with DoH, DoT, DoQ and DNSCrypt support
@@ -6129,7 +6131,7 @@
 - [linuxmint/cinnamon-spices-applets](https://github.com/linuxmint/cinnamon-spices-applets) - Applets for the Cinnamon desktop
 - [iamcco/vim-language-server](https://github.com/iamcco/vim-language-server) - VImScript language server, LSP for vim script
 - [xodio/xod](https://github.com/xodio/xod) - XOD IDE
-- [yarnpkg/yarn](https://github.com/yarnpkg/yarn) - The 1.x line is frozen - features and bugfixes now happen on https://github.com/yarnpkg/berry
+- [yarnpkg/yarn](https://github.com/yarnpkg/yarn) - The 1.x line is frozen - features and bugfixes now happen on https://github.com/yarnpkg/zpm
 - [hiasmstudio/hion](https://github.com/hiasmstudio/hion) - HiAsm WEB ide online
 - [platformio/platformio-home](https://github.com/platformio/platformio-home) - PlatformIO Home
 - [naman14/gnome-android-tool](https://github.com/naman14/gnome-android-tool) - Gnome shell extension for adb tools
@@ -6256,6 +6258,8 @@
 
 ## Kotlin 
 
+- [rkarikari/9GRadio](https://github.com/rkarikari/9GRadio) - 9GRadio is an Android SDR app for RTL-SDR USB dongles.  It's  for radio-spectrum monitoring/analysis and decoding of analog/HAM Radio/aviation/marine radio traffic.
+- [Serg398/Radiola](https://github.com/Serg398/Radiola) - 
 - [KerballOne/SpamBlocker-Extended](https://github.com/KerballOne/SpamBlocker-Extended) - Android Call/SMS/Notification blocker
 - [chenxiaolong/BasicSync](https://github.com/chenxiaolong/BasicSync) - A simple app for running Syncthing on Android
 - [element-hq/element-x-android](https://github.com/element-hq/element-x-android) - Android Matrix messenger application using the Matrix Rust Sdk and Jetpack Compose
@@ -7991,6 +7995,7 @@
 - [mfussenegger/nvim-lsp-compl](https://github.com/mfussenegger/nvim-lsp-compl) - A fast and asynchronous auto-completion plugin for Neovim, focused on LSP.
 - [mfussenegger/nvim-treehopper](https://github.com/mfussenegger/nvim-treehopper) - Region selection with hints on the AST nodes of a document powered by treesitter
 - [nvim-telekasten/telekasten.nvim](https://github.com/nvim-telekasten/telekasten.nvim) - A Neovim (lua) plugin for working with a markdown zettelkasten / wiki and mixing it with a journal, based on telescope.nvim
+- [ldelossa/dotfiles](https://github.com/ldelossa/dotfiles) - 
 - [onsails/diaglist.nvim](https://github.com/onsails/diaglist.nvim) - Live render workspace diagnostics in quickfix with current buf errors on top, buffer diagnostics in loclist
 - [ner0-m/cmp-git](https://github.com/ner0-m/cmp-git) - Git source for nvim-cmp
 - [ner0-m/dotfiles](https://github.com/ner0-m/dotfiles) - My dotfiles
@@ -8208,7 +8213,7 @@
 - [alexghergh/nvim-tmux-navigation](https://github.com/alexghergh/nvim-tmux-navigation) - Easy Neovim-Tmux navigation, completely written in Lua
 - [edluffy/hologram.nvim](https://github.com/edluffy/hologram.nvim) - 👻 A cross platform terminal image viewer for Neovim. Extensible and fast, written in Lua and C. Works on macOS and Linux.
 - [lspcontainers/lspcontainers.nvim](https://github.com/lspcontainers/lspcontainers.nvim) - Neovim plugin for lspcontainers.
-- [disrupted/dotfiles](https://github.com/disrupted/dotfiles) - 👨🏻‍💻 My configs for Rex terminal, Nushell, Neovim nightly etc.
+- [disrupted/dotfiles](https://github.com/disrupted/dotfiles) - 👨🏻‍💻 My configs for Neovim nightly, Rex terminal, Nushell etc.
 - [doom-neovim/doom-nvim](https://github.com/doom-neovim/doom-nvim) - A Neovim configuration for the advanced martian hacker
 - [luissimas/eval.nvim](https://github.com/luissimas/eval.nvim) - A simple code evaluator for neovim.
 - [cuducos/yaml.nvim](https://github.com/cuducos/yaml.nvim) - 🍒 YAML toolkit for Neovim users
@@ -8646,6 +8651,7 @@
 - [solidiquis/dotfiles](https://github.com/solidiquis/dotfiles) - Me confeegs.. me precious confeegs.
 - [Yonaba/Moses](https://github.com/Yonaba/Moses) - Utility library for functional programming  in Lua
 - [kavotaman/dotfiles_old](https://github.com/kavotaman/dotfiles_old) - 
+- [nvim-treesitter/nvim-treesitter-textobjects](https://github.com/nvim-treesitter/nvim-treesitter-textobjects) - 
 - [rktjmp/lush.nvim](https://github.com/rktjmp/lush.nvim) - Create Neovim themes with real-time feedback, export anywhere.
 - [bkegley/dotfiles](https://github.com/bkegley/dotfiles) - 
 - [vigoux/treesitter-context.nvim](https://github.com/vigoux/treesitter-context.nvim) - A context.vim clone powered by treesitter.
@@ -10235,6 +10241,7 @@
 
 ## Python 
 
+- [parsimo2010/CWformer](https://github.com/parsimo2010/CWformer) - Real-time neural CW decoder for ham radio operators. High-accuracy, field-tested conversion of Morse code audio to text with &lt;1s latency using streaming Conformer architecture.
 - [yaqwsx/PcbDraw-Lib](https://github.com/yaqwsx/PcbDraw-Lib) - Model library for PcbDraw - https://github.com/yaqwsx/PcbDraw
 - [yaqwsx/PcbDraw](https://github.com/yaqwsx/PcbDraw) - Convert your KiCAD board into a nicely looking 2D drawing suitable for pinout diagrams
 - [yaqwsx/KiKit](https://github.com/yaqwsx/KiKit) - Automation tools for KiCAD
@@ -10935,7 +10942,6 @@
 - [sublimelsp/LSP](https://github.com/sublimelsp/LSP) - Client implementation of the Language Server Protocol for Sublime Text
 - [Shougo/defx.nvim](https://github.com/Shougo/defx.nvim) - :file_folder: The dark powered file explorer implementation for neovim/Vim8
 - [ValdikSS/blockcheck](https://github.com/ValdikSS/blockcheck) - Russian ISP blocking type checker NOTE: NOT WORKING CURRENTLY. ВНИМАНИЕ: НЕ РАБОТАЕТ НА ТЕКУЩИЙ МОМЕНТ
-- [rkiyanchuk/dotfiles](https://github.com/rkiyanchuk/dotfiles) - Personal configuration files
 - [Haron-Prime/My_config_files](https://github.com/Haron-Prime/My_config_files) - My configs backups
 - [viniarck/rofi-tmux](https://github.com/viniarck/rofi-tmux) - :heavy_check_mark: rft (rofi-tmux). Quickly switches tmux sessions, windows and tmuxinator projects
 - [bitcrazed/24bit-color](https://github.com/bitcrazed/24bit-color) - Selection of Bash/*NIX scripts for generating 24-bit color tests
@@ -11308,7 +11314,6 @@
 - [rp-rs/rp-hal-boards](https://github.com/rp-rs/rp-hal-boards) - Board Support Packages for RP2040 based PCBs
 - [halilkhrmn/dpimech](https://github.com/halilkhrmn/dpimech) - Cross platform DPI bypass manager with some extra things
 - [tauri-apps/tauri](https://github.com/tauri-apps/tauri) - Build smaller, faster, and more secure desktop and mobile applications with a web frontend.
-- [oodi-dev/oodi](https://github.com/oodi-dev/oodi) - A workspace for terminals and coding agents.
 - [altsem/gitu](https://github.com/altsem/gitu) - A TUI Git client inspired by Magit
 - [embassy-rs/trouble](https://github.com/embassy-rs/trouble) - A Rust BLE Host stack
 - [AriZuu/ds18b20](https://github.com/AriZuu/ds18b20) - 
@@ -11844,7 +11849,7 @@
 - [laughedelic/pisces](https://github.com/laughedelic/pisces) - ♓️ Fish shell plugin that helps you to work with paired symbols in the command line
 - [gazorby/fish-abbreviation-tips](https://github.com/gazorby/fish-abbreviation-tips) - 💡 Help you remembering your abbreviations
 - [jorgebucaran/replay.fish](https://github.com/jorgebucaran/replay.fish) - Run Bash commands, replay changes in Fish
-- [jorgebucaran/hydro](https://github.com/jorgebucaran/hydro) - ❱ Ultra-pure, lag-free Fish prompt with async Git status
+- [jorgebucaran/hydro](https://github.com/jorgebucaran/hydro) - Fast fish_prompt with async Git status
 - [jethrokuan/z](https://github.com/jethrokuan/z) - Pure-fish z directory jumping
 - [jorgebucaran/nvm.fish](https://github.com/jorgebucaran/nvm.fish) - A Node version manager for Fish
 - [paysonwallach/fish-you-should-use](https://github.com/paysonwallach/fish-you-should-use) - A fish plugin that reminds you to use your aliases.
@@ -12028,7 +12033,6 @@
 - [hollystandring/dwm-bar](https://github.com/hollystandring/dwm-bar) - A modular statusbar for dwm
 - [hollystandring/alarm](https://github.com/hollystandring/alarm) - A shell script to play an alarm at a predetermined time
 - [ldelossa/sway-fzfify](https://github.com/ldelossa/sway-fzfify) - A set of script to incorporate fzf into your sway desktop
-- [ldelossa/dotfiles](https://github.com/ldelossa/dotfiles) - 
 - [tinted-theming/base16-shell-legacy](https://github.com/tinted-theming/base16-shell-legacy) - Base16 for Shells
 - [tinted-theming/tinted-fzf](https://github.com/tinted-theming/tinted-fzf) - base16 colorschemes for fzf
 - [AlphaTechnolog/dotfiles-old](https://github.com/AlphaTechnolog/dotfiles-old) - This is my dotfiles for the xmonadwm, xmobar, qtile, polybar, bspwm, sxhkd, spectrwm, dwm, dwmblocks, i3, polybar-for-i3, custom scripts and others programs configs!
@@ -12600,7 +12604,6 @@
 - [zed-extensions/git_firefly](https://github.com/zed-extensions/git_firefly) - 
 - [bennypowers/webc.nvim](https://github.com/bennypowers/webc.nvim) - WebC Support for NeoVim
 - [RRethy/nvim-treesitter-textsubjects](https://github.com/RRethy/nvim-treesitter-textsubjects) - Location and syntax aware text objects which *do what you mean*
-- [nvim-treesitter/nvim-treesitter-textobjects](https://github.com/nvim-treesitter/nvim-treesitter-textobjects) - 
 
 ## TypeScript 
 
@@ -12608,6 +12611,7 @@
 - [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) - 🙌 OpenHands: AI-Driven Development
 - [e2b-dev/e2b-cookbook](https://github.com/e2b-dev/e2b-cookbook) - Examples of using E2B
 - [vercel-labs/wterm](https://github.com/vercel-labs/wterm) - A terminal emulator for the web
+- [oodi-dev/oodi](https://github.com/oodi-dev/oodi) - A workspace for terminals and coding agents.
 - [withastro/starlight](https://github.com/withastro/starlight) - 🌟 Build beautiful, accessible, high-performance documentation websites with Astro
 - [kirodotdev/Kiro](https://github.com/kirodotdev/Kiro) - Kiro is an agentic IDE that works alongside you from prototype to production.
 - [microsoft/vscode-makefile-tools](https://github.com/microsoft/vscode-makefile-tools) - Makefile Tools offers a robust workflow for Makefile projects in VS Code, with pre and post-configure script automation, easy configuration switching, and IntelliSense support for Makefile. The custom
@@ -12801,7 +12805,7 @@
 - [neovim/node-client](https://github.com/neovim/node-client) - Nvim Node.js client and plugin host
 - [iamcco/coc-flutter](https://github.com/iamcco/coc-flutter) - flutter support for (Neo)vim
 - [koog1000/vscode-fossil](https://github.com/koog1000/vscode-fossil) - Integrated Fossil source control for Visual Studio Code
-- [yarnpkg/berry](https://github.com/yarnpkg/berry) - 📦🐈 Active development trunk for Yarn ⚒
+- [yarnpkg/berry](https://github.com/yarnpkg/berry) - 📦🐈 Yarn 4.x codebase — active development happens in yarnpkg/zpm
 - [microsoft/vscode-json-languageservice](https://github.com/microsoft/vscode-json-languageservice) - JSON language service extracted from VSCode to be reused, e.g in the Monaco editor.
 - [neoclide/coc-json](https://github.com/neoclide/coc-json) - Json language extension for coc.nvim
 - [neoclide/coc-git](https://github.com/neoclide/coc-git) - Git integration of coc.nvim
@@ -12950,7 +12954,6 @@
 - [andykog/fern-search.vim](https://github.com/andykog/fern-search.vim) - 🌿 fern.vim plugin for full-text search/replacement using Ack
 - [andykog/fern-bookmarks.vim](https://github.com/andykog/fern-bookmarks.vim) - 🌿 fern.vim simple bookmarks plugin
 - [tomtom/tcomment_vim](https://github.com/tomtom/tcomment_vim) - An extensible & universal comment vim-plugin that also handles embedded filetypes
-- [lacygoill/vim9-syntax](https://github.com/lacygoill/vim9-syntax) - 
 - [yegappan/searchcomplete](https://github.com/yegappan/searchcomplete) - Vim plugin to complete words in the search command line
 - [andykog/fern-highlight.vim](https://github.com/andykog/fern-highlight.vim) - 🌿 fern.vim plugin that highlights the active file in the viewer
 - [bkad/CamelCaseMotion](https://github.com/bkad/CamelCaseMotion) - A vim script to provide CamelCase motion through words (fork of inkarkat's camelcasemotion script)
@@ -14185,6 +14188,7 @@
 ## Vim9 Script 
 
 - [ycm/poplar.vim](https://github.com/ycm/poplar.vim) - Popup filetree and pinned files for vim9
+- [lacygoill/vim9-syntax](https://github.com/lacygoill/vim9-syntax) - 
 - [yegappan/lsp](https://github.com/yegappan/lsp) - Language Server Protocol (LSP) plugin for Vim9
 
 ## Visual Basic 
@@ -14261,7 +14265,7 @@
 
 - [wader/jq-lsp](https://github.com/wader/jq-lsp) - jq language server
 - [vito-c/jq.vim](https://github.com/vito-c/jq.vim) - Syntax highlighting for jq files in vim/neovim
-- [wader/jqjq](https://github.com/wader/jqjq) - jq implementation of jq
+- [wader/jqjq](https://github.com/wader/jqjq) - I heard you like jq
 - [Freed-Wu/jq-rename](https://github.com/Freed-Wu/jq-rename) - Rename FILE(s) using JQEXPR on each filename.
 - [Freed-Wu/jq-emojify](https://github.com/Freed-Wu/jq-emojify) - A jq implementation for emojify :smile:
 - [zogwarg/SublimeJQ](https://github.com/zogwarg/SublimeJQ) - Sublime Text JQ Language Syntax
