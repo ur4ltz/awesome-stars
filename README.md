@@ -63,6 +63,7 @@
 - [KakouneScript](#kakounescript)
 - [Kotlin](#kotlin)
 - [LLVM](#llvm)
+- [Lean](#lean)
 - [Less](#less)
 - [Limbo](#limbo)
 - [Logos](#logos)
@@ -334,6 +335,10 @@
 
 ## C 
 
+- [pcpackrat/NanoAnalyzer](https://github.com/pcpackrat/NanoAnalyzer) - 
+- [HamRadioDude/NanoVNA-DipStick](https://github.com/HamRadioDude/NanoVNA-DipStick) - Dude Tested DipStick: easy handheld antenna analyzer firmware for the NanoVNA-H4. Ports on top, pick a band, read the SWR. Guided OPEN/SHORT/LOAD calibration with an arrow to the port. Based on NanoVN
+- [armel/NanoVNA-DipStick](https://github.com/armel/NanoVNA-DipStick) - Dude Tested DipStick: easy handheld antenna analyzer firmware for the NanoVNA-H4. Ports on top, pick a band, read the SWR. Guided OPEN/SHORT/LOAD calibration with an arrow to the port. Based on NanoVN
+- [armel/uv-k10pro-firmware-custom](https://github.com/armel/uv-k10pro-firmware-custom) - Private port of the F4HWN UV-K1/K5v3 custom firmware to the Quansheng UV-K10 Pro (same PY32F071 MCU).
 - [philburk/pforth](https://github.com/philburk/pforth) - Portable Forth in C
 - [miniwinwm/BluePillDemo](https://github.com/miniwinwm/BluePillDemo) - A collection of small example projects tailored for the Blue Pill board created in STM32CubeIDE.  No further updates.
 - [Bismuth208/STMGPU](https://github.com/Bismuth208/STMGPU) - 2D GPU for Arduino
@@ -1582,7 +1587,7 @@
 - [the-chenergy/grid88_qmk_firmware](https://github.com/the-chenergy/grid88_qmk_firmware) - A split mechanical keyboard designed and wired from scratch
 - [ibhagwan/picom](https://github.com/ibhagwan/picom) - A lightweight compositor for X11 (previously a compton fork)
 - [yshui/deai](https://github.com/yshui/deai) - One-stop automation system for Linux
-- [starwing/luautf8](https://github.com/starwing/luautf8) - a utf-8 support module for Lua and LuaJIT.
+- [starwing/luautf8](https://github.com/starwing/luautf8) - Alternative UTF-8 support module for Lua and LuaJIT.
 - [rxi/uuid4](https://github.com/rxi/uuid4) - A tiny C library for generating uuid4 strings
 - [jun7/wyebadblock](https://github.com/jun7/wyebadblock) - An adblock extension for wyeb, also webkit2gtk browsers.
 - [torch/torch7](https://github.com/torch/torch7) - http://torch.ch
@@ -5272,7 +5277,6 @@
 - [YouROK/TorrServer](https://github.com/YouROK/TorrServer) - Torrent stream server
 - [gomuks/gomuks](https://github.com/gomuks/gomuks) - A Matrix client written in Go.
 - [forscht/xd](https://github.com/forscht/xd) - Dynamic dmenu generator from yaml config
-- [pierrec/lz4](https://github.com/pierrec/lz4) - LZ4 compression and decompression in pure Go
 - [iamwavecut/retracker](https://github.com/iamwavecut/retracker) - Simple local http torrent tracker written in Go
 - [sot-tech/mochi](https://github.com/sot-tech/mochi) - A customizable, multi-protocol BitTorrent Tracker
 - [xgfone/bttools](https://github.com/xgfone/bttools) - A tool collection about BitTorrent.
@@ -5520,6 +5524,7 @@
 - [neovim/go-client](https://github.com/neovim/go-client) - Nvim Go client
 - [yudai/gojsondiff](https://github.com/yudai/gojsondiff) - Go JSON Diff
 - [yudai/gotty](https://github.com/yudai/gotty) - Share your terminal as a web application
+- [kovidgoyal/kitty](https://github.com/kovidgoyal/kitty) - If you live in the terminal, kitty is made for you! Cross-platform, fast, feature-rich, GPU based.
 - [ortuman/jackal](https://github.com/ortuman/jackal) - 💬 Instant messaging server for the Extensible Messaging and Presence Protocol (XMPP).
 - [schachmat/wego](https://github.com/schachmat/wego) - weather app for the terminal
 - [vim-volt/volt](https://github.com/vim-volt/volt) - A meta-level vim package manager
@@ -5780,6 +5785,7 @@
 
 ## Java 
 
+- [eclipse-cdt/cdt-lsp](https://github.com/eclipse-cdt/cdt-lsp) - Eclipse CDT™ LSP Extensions for CDT
 - [SmartReFleX/UV-Studio-Mobile](https://github.com/SmartReFleX/UV-Studio-Mobile) - Independent native Android client compatible with UV Studio by F4HWN, for Quansheng UV-K1 / UV-K5 V3 - live view, firmware flashing, multiboot slots, app manager, calibration, boot logo, RF log. Unoff
 - [flauschtrud/broccoli](https://github.com/flauschtrud/broccoli) - Broccoli is a free recipe app that lets you build your own personal recipe collection and helps you cook in a more eco-friendly way.
 - [dgatf/jlac](https://github.com/dgatf/jlac) - Sump's Logic Analyzer Client
@@ -6319,6 +6325,10 @@
 - [fagci/UV_K5_playground](https://github.com/fagci/UV_K5_playground) - 
 - [piotr022/UV_K5_playground](https://github.com/piotr022/UV_K5_playground) - 
 - [llvm/llvm-project](https://github.com/llvm/llvm-project) - The LLVM Project is a collection of modular and reusable compiler and toolchain technologies.
+
+## Lean 
+
+- [pierrec/lz4](https://github.com/pierrec/lz4) - LZ4 compression and decompression in pure Go
 
 ## Less 
 
@@ -8842,6 +8852,7 @@
 - [nvim-tree/nvim-web-devicons](https://github.com/nvim-tree/nvim-web-devicons) - Provides Nerd Font icons (glyphs) for use by neovim plugins
 - [vv9k/configs](https://github.com/vv9k/configs) - 
 - [wbthomason/dotfiles](https://github.com/wbthomason/dotfiles) - My dotfiles
+- [dandavison/dotfiles](https://github.com/dandavison/dotfiles) - My dotfiles
 - [open-dynaMIX/simple-mpv-webui](https://github.com/open-dynaMIX/simple-mpv-webui) - A web based user interface with controls for the mpv mediaplayer.
 - [jonniek/mpv-playlistmanager](https://github.com/jonniek/mpv-playlistmanager) - Mpv lua script to create and manage playlists
 - [wbthomason/pdf-scribe.nvim](https://github.com/wbthomason/pdf-scribe.nvim) - Neovim plugin for importing annotations and metadata from PDFs
@@ -9387,6 +9398,7 @@
 
 ## Others 
 
+- [rkarikari/9GTv](https://github.com/rkarikari/9GTv) - Android terrestrial digital TV (DVB-T / DVB-T2) player for RTL-SDR dongles (Blog **V3**, R820T2 tuner), connected via USB-OTG.
 - [offpic/ST7789-SPI-TEST-CLOCK-STM32-STM32F446-](https://github.com/offpic/ST7789-SPI-TEST-CLOCK-STM32-STM32F446-) - ST7789 SPI TEST CLOCK STM32 STM32F446
 - [strongswan/strongswan-docs](https://github.com/strongswan/strongswan-docs) - AsciiDoc source files for the docs.strongswan.org website
 - [andrea-rosa/conky-config](https://github.com/andrea-rosa/conky-config) - Conky config with Font Awesome
@@ -10241,6 +10253,7 @@
 
 ## Python 
 
+- [armel/fusion-community](https://github.com/armel/fusion-community) - Community overlay apps for the F4HWN firmware, listed in the UV Studio catalog
 - [parsimo2010/CWformer](https://github.com/parsimo2010/CWformer) - Real-time neural CW decoder for ham radio operators. High-accuracy, field-tested conversion of Morse code audio to text with &lt;1s latency using streaming Conformer architecture.
 - [yaqwsx/PcbDraw-Lib](https://github.com/yaqwsx/PcbDraw-Lib) - Model library for PcbDraw - https://github.com/yaqwsx/PcbDraw
 - [yaqwsx/PcbDraw](https://github.com/yaqwsx/PcbDraw) - Convert your KiCAD board into a nicely looking 2D drawing suitable for pinout diagrams
@@ -10998,7 +11011,6 @@
 - [matiasmorant/SublimeDebugger](https://github.com/matiasmorant/SublimeDebugger) - Graphical Debugger for Sublime Text
 - [marxin/neo-rtags](https://github.com/marxin/neo-rtags) - Rtags client for neovim
 - [mkdocs/mkdocs](https://github.com/mkdocs/mkdocs) - Project documentation with Markdown.
-- [kovidgoyal/kitty](https://github.com/kovidgoyal/kitty) - If you live in the terminal, kitty is made for you! Cross-platform, fast, feature-rich, GPU based.
 - [pyroscope/pyrobase](https://github.com/pyroscope/pyrobase) - :package: General Python Helpers and Utilities
 - [pyroscope/pyrocore](https://github.com/pyroscope/pyrocore) - :wrench: A collection of tools for the BitTorrent protocol and especially the rTorrent client
 - [timbrel/GitSavvy](https://github.com/timbrel/GitSavvy) - Full git and GitHub integration with Sublime Text
@@ -11314,6 +11326,7 @@
 - [rp-rs/rp-hal-boards](https://github.com/rp-rs/rp-hal-boards) - Board Support Packages for RP2040 based PCBs
 - [halilkhrmn/dpimech](https://github.com/halilkhrmn/dpimech) - Cross platform DPI bypass manager with some extra things
 - [tauri-apps/tauri](https://github.com/tauri-apps/tauri) - Build smaller, faster, and more secure desktop and mobile applications with a web frontend.
+- [oodi-dev/oodi](https://github.com/oodi-dev/oodi) - A workspace for terminals and coding agents.
 - [altsem/gitu](https://github.com/altsem/gitu) - A TUI Git client inspired by Magit
 - [embassy-rs/trouble](https://github.com/embassy-rs/trouble) - A Rust BLE Host stack
 - [AriZuu/ds18b20](https://github.com/AriZuu/ds18b20) - 
@@ -11632,6 +11645,7 @@
 
 ## Shell 
 
+- [eclipse-linuxtools/eclipse-ide-snap](https://github.com/eclipse-linuxtools/eclipse-ide-snap) - Eclipse IDE snap package source
 - [minnyres/docker-amule-dlp](https://github.com/minnyres/docker-amule-dlp) - aMule docker container with dynamic leech protection (DLP) support
 - [dgatf/sigrok-build](https://github.com/dgatf/sigrok-build) - Read-only mirror of the official repo at git://sigrok.org/sigrok-build. Pull requests welcome. Please file bugreports at sigrok.org/bugzilla.
 - [sigrokproject/sigrok-util](https://github.com/sigrokproject/sigrok-util) - Read-only mirror of the official repo at git://sigrok.org/sigrok-util. Pull requests welcome. Please file bugreports at sigrok.org/bugzilla.
@@ -11922,6 +11936,7 @@
 - [tmux-plugins/tmux-battery](https://github.com/tmux-plugins/tmux-battery) - Plug and play battery percentage and icon indicator for Tmux.
 - [termux/termux-packages](https://github.com/termux/termux-packages) - A package build system for Termux.
 - [fidian/ansi](https://github.com/fidian/ansi) - ANSI escape codes in pure bash - change text color, position the cursor, much more
+- [fidian/hexmode](https://github.com/fidian/hexmode) - Vim plugin to edit binary files in a hex mode automatically.
 - [kiyoon/treemux](https://github.com/kiyoon/treemux) - A modern file explorer (Nvim-Tree/Neo-Tree) as a Tmux sidebar, with dynamic updates and bi-directional interaction.
 - [bremme/arduino-project](https://github.com/bremme/arduino-project) - Arduino project skeleton
 - [hyperupcall/autoenv](https://github.com/hyperupcall/autoenv) - Directory-based environments.
@@ -12325,7 +12340,6 @@
 - [Zeioth/rofi-zeal](https://github.com/Zeioth/rofi-zeal) - Use rofi to search documentation on Zeal and Man
 - [nymann/dotfiles](https://github.com/nymann/dotfiles) - My dotfiles
 - [deadc0de6/gitell](https://github.com/deadc0de6/gitell) - Quickly get the status of all your local git repositories
-- [dandavison/dotfiles](https://github.com/dandavison/dotfiles) - My dotfiles
 - [dandavison/shell-config](https://github.com/dandavison/shell-config) - Bash configuration
 - [agilecreativity/dotfiles](https://github.com/agilecreativity/dotfiles) - My personal dotfiles
 - [jez/dotfiles](https://github.com/jez/dotfiles) - My personal collection of configuration files.
@@ -12611,7 +12625,6 @@
 - [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) - 🙌 OpenHands: AI-Driven Development
 - [e2b-dev/e2b-cookbook](https://github.com/e2b-dev/e2b-cookbook) - Examples of using E2B
 - [vercel-labs/wterm](https://github.com/vercel-labs/wterm) - A terminal emulator for the web
-- [oodi-dev/oodi](https://github.com/oodi-dev/oodi) - A workspace for terminals and coding agents.
 - [withastro/starlight](https://github.com/withastro/starlight) - 🌟 Build beautiful, accessible, high-performance documentation websites with Astro
 - [kirodotdev/Kiro](https://github.com/kirodotdev/Kiro) - Kiro is an agentic IDE that works alongside you from prototype to production.
 - [microsoft/vscode-makefile-tools](https://github.com/microsoft/vscode-makefile-tools) - Makefile Tools offers a robust workflow for Makefile projects in VS Code, with pre and post-configure script automation, easy configuration switching, and IntelliSense support for Makefile. The custom
@@ -13017,7 +13030,6 @@
 - [kana/vim-fakeclip](https://github.com/kana/vim-fakeclip) - Vim plugin: Provide pseudo "clipboard" registers
 - [smzm/hydrovim](https://github.com/smzm/hydrovim) - ➡️ Run python code inside Neovim
 - [creativenull/vim-lspclient](https://github.com/creativenull/vim-lspclient) - A highly experimental lsp client for vim. Written in vim9script.
-- [fidian/hexmode](https://github.com/fidian/hexmode) - Vim plugin to edit binary files in a hex mode automatically.
 - [monkoose/nvlime](https://github.com/monkoose/nvlime) - A Common Lisp development environment for Neovim
 - [dag/vim-fish](https://github.com/dag/vim-fish) - Vim support for editing fish scripts
 - [khaveesh/vim-fish-syntax](https://github.com/khaveesh/vim-fish-syntax) - Syntax and ftplugin files for fish shell scripts
