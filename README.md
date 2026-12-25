@@ -1440,6 +1440,7 @@
 - [Stichting-MINIX-Research-Foundation/minix](https://github.com/Stichting-MINIX-Research-Foundation/minix) - Official MINIX sources - Automatically replicated from gerrit.minix3.org
 - [Limine-Bootloader/Limine](https://github.com/Limine-Bootloader/Limine) - Modern, secure, portable, multiprotocol bootloader and boot manager.
 - [svenstaro/rofi-calc](https://github.com/svenstaro/rofi-calc) - 🖩 Do live calculations in rofi!
+- [neovim/tree-sitter-vimdoc](https://github.com/neovim/tree-sitter-vimdoc) - Tree-sitter parser for Vim help files
 - [loboris/ESP32_TFT_library](https://github.com/loboris/ESP32_TFT_library) - Full featured TFT library for ESP32 with demo application
 - [hathach/tinyusb](https://github.com/hathach/tinyusb) - An open source  cross-platform USB stack for embedded system
 - [libgit2/rugged](https://github.com/libgit2/rugged) - ruby bindings to libgit2
@@ -1587,7 +1588,6 @@
 - [the-chenergy/grid88_qmk_firmware](https://github.com/the-chenergy/grid88_qmk_firmware) - A split mechanical keyboard designed and wired from scratch
 - [ibhagwan/picom](https://github.com/ibhagwan/picom) - A lightweight compositor for X11 (previously a compton fork)
 - [yshui/deai](https://github.com/yshui/deai) - One-stop automation system for Linux
-- [starwing/luautf8](https://github.com/starwing/luautf8) - Alternative UTF-8 support module for Lua and LuaJIT.
 - [rxi/uuid4](https://github.com/rxi/uuid4) - A tiny C library for generating uuid4 strings
 - [jun7/wyebadblock](https://github.com/jun7/wyebadblock) - An adblock extension for wyeb, also webkit2gtk browsers.
 - [torch/torch7](https://github.com/torch/torch7) - http://torch.ch
@@ -1895,7 +1895,7 @@
 - [Tangent128/lua-evdev](https://github.com/Tangent128/lua-evdev) - Lua module for reading Linux input events from /dev/input/eventXX nodes
 - [Tangent128/luasdl2](https://github.com/Tangent128/luasdl2) - A pure C binding of SDL 2.0 for Lua 5.1, Lua 5.2, and LuaJIT.
 - [lighttpd/lighttpd1.4](https://github.com/lighttpd/lighttpd1.4) - lighttpd1.4 on github for easier collaboration - main repo still on lighttpd.net
-- [lighttpd/lighttpd2](https://github.com/lighttpd/lighttpd2) - lighttpd2 on github for easier collaboration - main repo still on lighttpd.net
+- [lighttpd/lighttpd2](https://github.com/lighttpd/lighttpd2) - please use upstream or other (synced) forges to update and contribute.
 - [jqlang/jq](https://github.com/jqlang/jq) - Command-line JSON processor
 - [jan0sch/Ion3](https://github.com/jan0sch/Ion3) - A tiling tabbed window manager designed for keyboard users. This repository is intended to make the last official ion3 release available because Tuomo has abandoned it.
 - [moetunes/Nextwm](https://github.com/moetunes/Nextwm) - snapwm is an easy to configure, dynamic, tiling window manager. Built on dminiwm with a desktop switcher, info bar and reloadable rc file.
@@ -2857,7 +2857,7 @@
 - [Ximi1970/systray-x](https://github.com/Ximi1970/systray-x) - SysTray-X: A system tray extension for Thunderbird. Needs both the addon AND the companion app installed to work. Will not work with TB flatpaks or snaps.
 - [kk4das/VWS-Direct-Conversion-Receiver](https://github.com/kk4das/VWS-Direct-Conversion-Receiver) - HF Direct Conversion Receiver project from the Vienna Wireless Society Makers
 - [kk4das/SSB_Radio_Control](https://github.com/kk4das/SSB_Radio_Control) - Amateur Radio Single Sideband Transceiver Controller for Arduino and SI5351 Clock generator.  Includes Dual VFO, single or double band support for 20 and 40 meter bands,  CAT control, optional S-meter
-- [locple/LCDI2C_Multilingual](https://github.com/locple/LCDI2C_Multilingual) - Arduino library for displaying multilingual UTF-8 strings on text-based LCDs (LCD1602, LCD2004, etc.) via I2C
+- [locple/LCDI2C_Multilingual](https://github.com/locple/LCDI2C_Multilingual) - Arduino library for displaying multilingual UTF-8 strings on character LCDs (LCD1602, LCD2004, etc.) via I2C (PCF8574)
 - [locple/LiquidCrystal_I2C_UTF8](https://github.com/locple/LiquidCrystal_I2C_UTF8) - Arduino library extended from LiquidCrystal_I2C to print UTF-8 strings (Vietnamese, Russian) to LCDs
 - [prt459/Simple_CW_keyer](https://github.com/prt459/Simple_CW_keyer) - Basic CW keyer for Arduino
 - [prt459/Digichirp](https://github.com/prt459/Digichirp) - Simple CW keyer and beacon with simulated chirp and drift, for nostalgia!
@@ -5999,7 +5999,6 @@
 - [kautukkundan/Awesome-Profile-README-templates](https://github.com/kautukkundan/Awesome-Profile-README-templates) - A collection of awesome readme templates to display on your profile
 - [santinic/how2](https://github.com/santinic/how2) - AI for the Command Line
 - [andrew222651/cmdmenu](https://github.com/andrew222651/cmdmenu) - Looks up command line syntax from cheatsheets using fuzzy search
-- [neovim/tree-sitter-vimdoc](https://github.com/neovim/tree-sitter-vimdoc) - Tree-sitter parser for Vim help files
 - [FreddieDeWitt/google-translate-extended-api](https://github.com/FreddieDeWitt/google-translate-extended-api) - Free Google Translate API - get word definitions, examples, synonyms and a lot more
 - [msteveb/autosetup-docs](https://github.com/msteveb/autosetup-docs) - Documentation for the autosetup project
 - [atom-community/ide-python](https://github.com/atom-community/ide-python) - Python language support for Atom-IDE :atom: :snake:
@@ -6674,7 +6673,7 @@
 - [craftzdog/solarized-osaka.nvim](https://github.com/craftzdog/solarized-osaka.nvim) - 🏯 A clean, dark Neovim theme written in Lua, with support for lsp, treesitter and lots of plugins.
 - [SuperBo/fugit2.nvim](https://github.com/SuperBo/fugit2.nvim) - Neovim git GUI powered by libgit2
 - [Freed-Wu/git2.nvim](https://github.com/Freed-Wu/git2.nvim) - Use luagit2 to realize a :Git in neovim
-- [ustctug/texrocks](https://github.com/ustctug/texrocks) - A minimal (La)TeX distribution powered by lux/luarocks and luaTeX.
+- [ustctug/texrocks](https://github.com/ustctug/texrocks) - A minimal (La)TeX distribution powered by LuaTeX and Lux.
 - [FantomeBeignet/ghostly.nvim](https://github.com/FantomeBeignet/ghostly.nvim) - My personal color theme for Neovim
 - [FantomeBeignet/feline.nvim](https://github.com/FantomeBeignet/feline.nvim) - A minimal, stylish and customizable statusline / winbar for Neovim written in Lua
 - [vague-theme/vague.nvim](https://github.com/vague-theme/vague.nvim) - A cool, dark, low contrast colorscheme for Neovim. Pastel yet vivid, like a fleeting memory...
@@ -8447,7 +8446,6 @@
 - [dobrovolsky/kb-notes.nvim](https://github.com/dobrovolsky/kb-notes.nvim) - Note-taking plugin builtt on to of nvim
 - [ThePrimeagen/harpoon](https://github.com/ThePrimeagen/harpoon) - 
 - [ThePrimeagen/git-worktree.nvim](https://github.com/ThePrimeagen/git-worktree.nvim) - 
-- [caenrique/nvim-config](https://github.com/caenrique/nvim-config) - Current configuration of my nvim setup
 - [pineapplegiant/dotfiles](https://github.com/pineapplegiant/dotfiles) - 🖥  ⚫️  🗂  my dotfiles
 - [williamboman/nvim-config](https://github.com/williamboman/nvim-config) - My neovim config files
 - [williamboman/nvim-lsp-installer](https://github.com/williamboman/nvim-lsp-installer) - Further development has moved to https://github.com/williamboman/mason.nvim!
@@ -8782,6 +8780,7 @@
 - [pallene-lang/pallene](https://github.com/pallene-lang/pallene) - Pallene Compiler
 - [titan-lang/titan](https://github.com/titan-lang/titan) - The Titan programming language
 - [teal-language/teal-types](https://github.com/teal-language/teal-types) - Teal type definitions of Lua libraries!
+- [starwing/luautf8](https://github.com/starwing/luautf8) - Alternative UTF-8 support module for Lua and LuaJIT.
 - [MeetLima/json.lua](https://github.com/MeetLima/json.lua) - Lima's version of the JSON wheel.
 - [rxi/flux](https://github.com/rxi/flux) - A fast, lightweight tweening library for Lua
 - [rjshkhr/dotfiles](https://github.com/rjshkhr/dotfiles) - ~/
@@ -11303,7 +11302,7 @@
 - [lostisland/sawyer](https://github.com/lostisland/sawyer) - Secret User Agent of HTTP
 - [ko1/debugger2](https://github.com/ko1/debugger2) - port of debugger that works on MRI 2.0.0
 - [taf2/curb](https://github.com/taf2/curb) - Ruby bindings for libcurl
-- [ruby-git/ruby-git](https://github.com/ruby-git/ruby-git) - Ruby/Git is a Ruby library that can be used to create, read and manipulate Git repositories by wrapping system calls to the git binary.
+- [ruby-git/ruby-git](https://github.com/ruby-git/ruby-git) - Create, read, and change Git repositories from Ruby by calling the git command line
 - [ku1ik/coloration](https://github.com/ku1ik/coloration) - Textmate to Vim, JEdit and Kate/KWrite color scheme converter
 - [freeCodeCamp/devdocs](https://github.com/freeCodeCamp/devdocs) - API Documentation Browser
 - [sstephenson/execjs](https://github.com/sstephenson/execjs) - Run JavaScript code from Ruby
