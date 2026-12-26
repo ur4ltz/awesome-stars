@@ -2092,6 +2092,8 @@
 
 ## C++ 
 
+- [SmingHub/SmingRTOS](https://github.com/SmingHub/SmingRTOS) - 
+- [SmingHub/Sming](https://github.com/SmingHub/Sming) - Sming - powerful  open source framework simplifying the creation of embedded C++ applications.
 - [mail-ru-im/im-desktop](https://github.com/mail-ru-im/im-desktop) - 
 - [nickgammon/HTTPserver](https://github.com/nickgammon/HTTPserver) - 
 - [perilib/perilib-arduino-silabs-bgapi](https://github.com/perilib/perilib-arduino-silabs-bgapi) - Silicon Labs BGAPI protocol Arduino definitions for Bluegiga series BLE, dual-mode Bluetooth, and Wifi modules
@@ -5586,7 +5588,7 @@
 - [bradfitz/http2](https://github.com/bradfitz/http2) - old repo for HTTP/2 support for Go (see README for new home)
 - [tatsuhiro-t/go-nghttp2](https://github.com/tatsuhiro-t/go-nghttp2) - HTTP/2 implementation in golang using nghttp2 C library
 - [googleapis/google-api-go-client](https://github.com/googleapis/google-api-go-client) - Auto-generated Google APIs for Go.
-- [google/go-github](https://github.com/google/go-github) - Go library for accessing the GitHub v3 API
+- [google/go-github](https://github.com/google/go-github) - ARCHIVED: Go library for accessing the GitHub v3 API
 - [remogatto/gospeccy](https://github.com/remogatto/gospeccy) - A ZX Spectrum Emulator written in Go
 - [jnwhiteh/go-luapatterns](https://github.com/jnwhiteh/go-luapatterns) - A pure Go implementation of Lua pattern matching
 - [nsf/termbox-go](https://github.com/nsf/termbox-go) - Pure Go termbox implementation
@@ -5619,6 +5621,7 @@
 
 ## HTML 
 
+- [CNMAT/OSC](https://github.com/CNMAT/OSC) - OSC: Arduino and Teensy implementation of OSC encoding
 - [Alex-Zor/PentaDiv3Plus](https://github.com/Alex-Zor/PentaDiv3Plus) - ZX Spectrum clone with Pentagon 128 timings - 1.5MB RAM, OPL3, TurboSound, DivMMC, DivIDE, HDMI/VGA
 - [nightgryphon/LInTech-network](https://github.com/nightgryphon/LInTech-network) - Reconstructing USSR school retro PC network by LInTech
 - [abhra0897/LameUI_docs](https://github.com/abhra0897/LameUI_docs) - gh-page repo of LameUI documentations. Main repo: github.com/abhra0897/LameUI
@@ -9252,6 +9255,7 @@
 
 ## Max 
 
+- [thomasfredericks/MicroOsc](https://github.com/thomasfredericks/MicroOsc) - MicroOsc is a minimal Open Sound Control (OSC) library for Arduino
 - [ThomasDickey/diffstat-snapshots](https://github.com/ThomasDickey/diffstat-snapshots) - snapshots of releases and interim labels for "diffstat" https://invisible-island.net/personal/git-exports.html
 
 ## Meson 
@@ -9397,6 +9401,7 @@
 
 ## Others 
 
+- [amir-arad/awesome-osc](https://github.com/amir-arad/awesome-osc) - A curated list of useful open-sound-control applications, libraries, resources and shiny things
 - [rkarikari/9GTv](https://github.com/rkarikari/9GTv) - Android terrestrial digital TV (DVB-T / DVB-T2) player for RTL-SDR dongles (Blog **V3**, R820T2 tuner), connected via USB-OTG.
 - [offpic/ST7789-SPI-TEST-CLOCK-STM32-STM32F446-](https://github.com/offpic/ST7789-SPI-TEST-CLOCK-STM32-STM32F446-) - ST7789 SPI TEST CLOCK STM32 STM32F446
 - [strongswan/strongswan-docs](https://github.com/strongswan/strongswan-docs) - AsciiDoc source files for the docs.strongswan.org website
@@ -11972,7 +11977,7 @@
 - [bigH/git-fuzzy](https://github.com/bigH/git-fuzzy) - interactive `git` with the help of `fzf`
 - [RoryNesbitt/pvim](https://github.com/RoryNesbitt/pvim) - Portable Neovim. Contain it all to just one directory
 - [aruhier/gnome-terminal-colors-solarized](https://github.com/aruhier/gnome-terminal-colors-solarized) - Solarized Gnome Terminal colors, based on http://ethanschoonover.com/solarized
-- [Gogh-Co/Gogh](https://github.com/Gogh-Co/Gogh) - Gogh is a collection of color schemes for various terminal emulators, including Gnome Terminal, Pantheon Terminal, Tilix, and XFCE4 Terminal also compatible with iTerm on macOS. (https://gogh-co.githu
+- [Gogh-Co/Gogh](https://github.com/Gogh-Co/Gogh) - Color schemes for terminal emulators on Linux and macOS, including GNOME Terminal, Konsole, Alacritty, kitty, Ghostty, WezTerm and iTerm2. Browse them at https://gogh.website/
 - [Integralist/Bash-Headers](https://github.com/Integralist/Bash-Headers) - A CLI HTTP Headers Filtering Tool (written in Bash)
 - [go-nv/goenv](https://github.com/go-nv/goenv) - :blue_car: Like pyenv and rbenv, but for Go.
 - [Integralist/dotfiles](https://github.com/Integralist/dotfiles) - Terminal, Shell and Neovim configuration settings
