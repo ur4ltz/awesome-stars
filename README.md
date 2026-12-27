@@ -1270,7 +1270,7 @@
 - [AlexAlexFr/TM1637-Driver](https://github.com/AlexAlexFr/TM1637-Driver) - TM1637 driver for AVR MCU (gcc); avr-gcc version 5.4.0; Toolchain  version 3.6.2_1778; IDE - Atmel Studio 7
 - [Danya0x07/tm1637-simple-library](https://github.com/Danya0x07/tm1637-simple-library) - Simple and cross-platform library for interfacing TM1637 four-digit seven-segment indicators.
 - [mcore1976/thermometer-LM35-TM1637](https://github.com/mcore1976/thermometer-LM35-TM1637) - Digital LED thermometer on ATTINY13 / LM35 and 4-digit TM1637 module for Arduino. Uses LM35 analog themperature sensor (0-100C degrees).
-- [nimaltd/tm1637](https://github.com/nimaltd/tm1637) - TM1637 seven segment display driver for the STM32 HAL on any two GPIO pins: text and printf on 1 to 6 digits, no delays to tune, and a display that drops out comes back by itself
+- [nimaltd/tm1637](https://github.com/nimaltd/tm1637) - TM1637 seven segment display driver for STM32 HAL
 - [MahdaSystem/TM1638](https://github.com/MahdaSystem/TM1638) - TM1638 driver for AVR (ATmega32), STM32 (HAL) and ESP32 (esp-idf)
 - [20k-ultra/dotfiles](https://github.com/20k-ultra/dotfiles) - Function and form
 - [ashish-yadav11/st](https://github.com/ashish-yadav11/st) - My fork of the suckless terminal with proper scrolling support, text reflow and a few other additions.
@@ -2576,7 +2576,7 @@
 - [cbm80amiga/ST7789_AVR](https://github.com/cbm80amiga/ST7789_AVR) - Fast SPI library for the ST7789 IPS display optimized for AVR Arduinos
 - [cbm80amiga/Arduino_ST7789_Fast](https://github.com/cbm80amiga/Arduino_ST7789_Fast) - Fast SPI library for the ST7789 IPS display
 - [vshymanskyy/TinyGSM](https://github.com/vshymanskyy/TinyGSM) - A small Arduino library for GSM modules, that just works
-- [skathir38/Rotary](https://github.com/skathir38/Rotary) - ESP8266/Arduino Library for reading rotary encoder values.
+- [KatzKore/Rotary](https://github.com/KatzKore/Rotary) - ESP8266/Arduino Library for reading rotary encoder values.
 - [HomeDing/HomeDing](https://github.com/HomeDing/HomeDing) - Sourcecode of the Arduino library to build the firmware.
 - [espressif/arduino-esp32](https://github.com/espressif/arduino-esp32) - Arduino core for the ESP32 family of SoCs
 - [pschatzmann/logic-analyzer](https://github.com/pschatzmann/logic-analyzer) - Arduino Logic Analyzer API supporting the SUMP protocol (for sigrok, pulseview)
@@ -3882,7 +3882,6 @@
 
 ## CMake 
 
-- [avwarez/eMule-build](https://github.com/avwarez/eMule-build) - CMake build pipeline for eMule
 - [the-mikedavis/tree-sitter-git-rebase](https://github.com/the-mikedavis/tree-sitter-git-rebase) - A tree-sitter grammar for git's interactive rebase file
 - [cesanta/mongoose-esp-idf](https://github.com/cesanta/mongoose-esp-idf) - Mongoose Library component for ESP-IDF
 - [embeddedartistry/cmake-buildsystem](https://github.com/embeddedartistry/cmake-buildsystem) - Helper scripts, cross-compilation-files, makefile shims, and other helpful tools for working with CMake
@@ -6676,7 +6675,7 @@
 - [craftzdog/solarized-osaka.nvim](https://github.com/craftzdog/solarized-osaka.nvim) - 🏯 A clean, dark Neovim theme written in Lua, with support for lsp, treesitter and lots of plugins.
 - [SuperBo/fugit2.nvim](https://github.com/SuperBo/fugit2.nvim) - Neovim git GUI powered by libgit2
 - [Freed-Wu/git2.nvim](https://github.com/Freed-Wu/git2.nvim) - Use luagit2 to realize a :Git in neovim
-- [ustctug/texrocks](https://github.com/ustctug/texrocks) - A minimal (La)TeX distribution powered by LuaTeX and Lux.
+- [ustctug/texrocks](https://github.com/ustctug/texrocks) - A minimal (La)TeX distribution powered by LuaTeX and Lux. (Windows support is WIP!!!)
 - [FantomeBeignet/ghostly.nvim](https://github.com/FantomeBeignet/ghostly.nvim) - My personal color theme for Neovim
 - [FantomeBeignet/feline.nvim](https://github.com/FantomeBeignet/feline.nvim) - A minimal, stylish and customizable statusline / winbar for Neovim written in Lua
 - [vague-theme/vague.nvim](https://github.com/vague-theme/vague.nvim) - A cool, dark, low contrast colorscheme for Neovim. Pastel yet vivid, like a fleeting memory...
@@ -7656,6 +7655,7 @@
 - [abenz1267/nvim-databasehelper](https://github.com/abenz1267/nvim-databasehelper) - neovim plugin that lets you switch databases on demand or execute queries on different connections
 - [ellisonleao/nvim-plugin-template](https://github.com/ellisonleao/nvim-plugin-template) - A neovim plugin template for github repos
 - [NMAC427/guess-indent.nvim](https://github.com/NMAC427/guess-indent.nvim) - Automatic indentation style detection for Neovim
+- [lambdalisue/vim-gin](https://github.com/lambdalisue/vim-gin) - 🥃  Gin makes you drunk on Git
 - [Abstract-IDE/penvim](https://github.com/Abstract-IDE/penvim) - Project's root directory and documents Indentation detector with project based config loader
 - [daurnimator/luatz](https://github.com/daurnimator/luatz) - Time, Date and Timezone library for lua
 - [BunsenLabs/bunsen-conky](https://github.com/BunsenLabs/bunsen-conky) - Interesting scripts and setups for Conky
@@ -9004,7 +9004,6 @@
 - [evgkul/moonscript-opencomputers](https://github.com/evgkul/moonscript-opencomputers) - Just a port of moonscript for opencomputers
 - [mattikus/dotfiles](https://github.com/mattikus/dotfiles) - My dotfiles
 - [szorfein/dotfiles](https://github.com/szorfein/dotfiles) - Dotfiles of my last wm, managed by GNU stow.
-- [shkm/dotfiles](https://github.com/shkm/dotfiles) - :godmode: My dotfiles.
 - [moteus/lua-lluv-pegasus](https://github.com/moteus/lua-lluv-pegasus) - Simple server based on pegasus.lua library
 - [devplayer0/esp-remote](https://github.com/devplayer0/esp-remote) - Spotify remote on an ESP8266 with OLED display
 - [devplayer0/lua-xmlrpc](https://github.com/devplayer0/lua-xmlrpc) - Lua XML-RPC is a Lua package to access and provide XML-RPC services
@@ -11330,7 +11329,6 @@
 - [rp-rs/rp-hal-boards](https://github.com/rp-rs/rp-hal-boards) - Board Support Packages for RP2040 based PCBs
 - [halilkhrmn/dpimech](https://github.com/halilkhrmn/dpimech) - Cross platform DPI bypass manager with some extra things
 - [tauri-apps/tauri](https://github.com/tauri-apps/tauri) - Build smaller, faster, and more secure desktop and mobile applications with a web frontend.
-- [oodi-dev/oodi](https://github.com/oodi-dev/oodi) - A workspace for terminals and coding agents.
 - [altsem/gitu](https://github.com/altsem/gitu) - A TUI Git client inspired by Magit
 - [embassy-rs/trouble](https://github.com/embassy-rs/trouble) - A Rust BLE Host stack
 - [AriZuu/ds18b20](https://github.com/AriZuu/ds18b20) - 
@@ -12307,7 +12305,6 @@
 - [porras/dmenu-emoji](https://github.com/porras/dmenu-emoji) - Search an emoji by name and copy it to the clipboard [i3, dmenu, rofi]
 - [nkoehring/rofiemoji](https://github.com/nkoehring/rofiemoji) - emoji shell extension for rofi
 - [eth-p/bat-extras](https://github.com/eth-p/bat-extras) - Bash scripts that integrate bat with various command line tools.
-- [Thyrh07/rhovelz_dotfiles](https://github.com/Thyrh07/rhovelz_dotfiles) - Rhovelionz-Dotfiles
 - [ltsp/ltsp](https://github.com/ltsp/ltsp) - LTSP code, issues and discussions
 - [jbomanson/config](https://github.com/jbomanson/config) - Some configuration files that I use
 - [jbomanson/search-doc.kak](https://github.com/jbomanson/search-doc.kak) - Ease browsing of kakoune documentation
@@ -12463,6 +12460,7 @@
 - [porras/i3-keyboard-layout](https://github.com/porras/i3-keyboard-layout) - Change keyboard layout with a keystroke + show it in the status bar
 - [okraits/boosta](https://github.com/okraits/boosta) - Easy bookmark management with rofi
 - [christoomey/vim-tmux-navigator](https://github.com/christoomey/vim-tmux-navigator) - Seamless navigation between tmux panes and vim splits
+- [shkm/dotfiles](https://github.com/shkm/dotfiles) - :godmode: My dotfiles.
 - [cytopia/i3-utils-bin](https://github.com/cytopia/i3-utils-bin) - 
 - [cytopia/autorunner](https://github.com/cytopia/autorunner) - Configurable and notification aware autostart helper for minimalistic window managers like i3, openbox and others
 - [cytopia/i3blocks-modules](https://github.com/cytopia/i3blocks-modules) - Custom modules for i3blocks status bar
@@ -12528,7 +12526,7 @@
 - [ashinkarov/i3-extras](https://github.com/ashinkarov/i3-extras) - Repository to keep patches and extras for i3 window manager.
 - [Ponce/slackbuilds](https://github.com/Ponce/slackbuilds) - fork of master branch from git://git.slackbuilds.org/slackbuilds.git (read more on wiki). If you want to fork/pull request do it only over master (the other branches are temporary and are always rebas
 - [codeinclined/rice-scripts](https://github.com/codeinclined/rice-scripts) - A set of scripts I have made while ricing my Linux systems to make things more convenient or beautiful.
-- [mbadolato/iTerm2-Color-Schemes](https://github.com/mbadolato/iTerm2-Color-Schemes) - Our next-generation, interactive app is currently in beta!  Come try it out at terminalthemes.com! Over 1300 terminal color schemes/themes for iTerm, with ports to Terminal, Konsole, PuTTY, Xresources
+- [mbadolato/iTerm2-Color-Schemes](https://github.com/mbadolato/iTerm2-Color-Schemes) - Our next-generation, interactive app is currently in beta!  Come try it out at https://terminalthemes.com! Over 1300 terminal color schemes/themes for iTerm, with ports to Terminal, Konsole, PuTTY, Xr
 - [acrisci/i3ipc-lua](https://github.com/acrisci/i3ipc-lua) - An improved Lua library to control i3wm
 - [sbopkg/sbopkg](https://github.com/sbopkg/sbopkg) - Slackbuilds.org Package Browser
 - [rvm/rvm](https://github.com/rvm/rvm) - Ruby enVironment Manager (RVM)
@@ -12629,6 +12627,7 @@
 - [OpenHands/OpenHands](https://github.com/OpenHands/OpenHands) - 🙌 OpenHands: AI-Driven Development
 - [e2b-dev/e2b-cookbook](https://github.com/e2b-dev/e2b-cookbook) - Examples of using E2B
 - [vercel-labs/wterm](https://github.com/vercel-labs/wterm) - A terminal emulator for the web
+- [oodi-dev/oodi](https://github.com/oodi-dev/oodi) - A workspace for terminals and coding agents.
 - [withastro/starlight](https://github.com/withastro/starlight) - 🌟 Build beautiful, accessible, high-performance documentation websites with Astro
 - [kirodotdev/Kiro](https://github.com/kirodotdev/Kiro) - Kiro is an agentic IDE that works alongside you from prototype to production.
 - [microsoft/vscode-makefile-tools](https://github.com/microsoft/vscode-makefile-tools) - Makefile Tools offers a robust workflow for Makefile projects in VS Code, with pre and post-configure script automation, easy configuration switching, and IntelliSense support for Makefile. The custom
@@ -12710,7 +12709,6 @@
 - [octaltree/cmp-look](https://github.com/octaltree/cmp-look) - 
 - [toppair/peek.nvim](https://github.com/toppair/peek.nvim) - Markdown preview plugin for Neovim
 - [bscan/PerlNavigator](https://github.com/bscan/PerlNavigator) - Perl Language Server that includes syntax checking, perl critic, and code navigation
-- [lambdalisue/vim-gin](https://github.com/lambdalisue/vim-gin) - 🥃  Gin makes you drunk on Git
 - [Beaglefoot/awk-language-server](https://github.com/Beaglefoot/awk-language-server) - Language Server for AWK and associated VSCode client extension
 - [xiyaowong/coc-sumneko-lua](https://github.com/xiyaowong/coc-sumneko-lua) - Lua extension using sumneko lua-language-server for coc.nvim
 - [org-roam/org-roam-ui](https://github.com/org-roam/org-roam-ui) - A graphical frontend for exploring your org-roam Zettelkasten
@@ -13503,6 +13501,7 @@
 - [ZSaberLv0/nerdtree_fs_menu](https://github.com/ZSaberLv0/nerdtree_fs_menu) - replacement for original nerdtree fs menu
 - [ZSaberLv0/ZFVimBackup](https://github.com/ZSaberLv0/ZFVimBackup) - more convenient file backup util for vim
 - [embark-theme/vim](https://github.com/embark-theme/vim) - An ambitious theme for vim
+- [Thyrh07/thyrh07_dotfiles](https://github.com/Thyrh07/thyrh07_dotfiles) - Rhovelionz-Dotfiles
 - [el-iot/vim-wikipedia-browser](https://github.com/el-iot/vim-wikipedia-browser) - A vim plugin for navigating between wikiedia articles
 - [ellysaurus/DOTFILES](https://github.com/ellysaurus/DOTFILES) - my linux dotfiles / configs
 - [pradyungn/vim.orion](https://github.com/pradyungn/vim.orion) - An endgame neovim configuration.
