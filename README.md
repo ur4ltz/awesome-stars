@@ -652,6 +652,7 @@
 - [nginx/njs](https://github.com/nginx/njs) - A subset of JavaScript language to use in nginx
 - [Keysight/RHme-2015](https://github.com/Keysight/RHme-2015) - RHme+ 2015 challenge
 - [Keysight/Rhme-2016](https://github.com/Keysight/Rhme-2016) - Rhme2 challenge (2016)
+- [radareorg/r2ai-model](https://github.com/radareorg/r2ai-model) - Dataset to train or finetune language models with knowledge about radare2
 - [radareorg/radare2-mcp](https://github.com/radareorg/radare2-mcp) - MCP stdio server for radare2
 - [radareorg/r2ai](https://github.com/radareorg/r2ai) - LLM-based reversing for radare2
 - [bellard/quickjs](https://github.com/bellard/quickjs) - Public repository of the QuickJS Javascript Engine.
@@ -2091,6 +2092,7 @@
 
 ## C++ 
 
+- [etherkit/SSD1306-Arduino](https://github.com/etherkit/SSD1306-Arduino) - 
 - [SmingHub/SmingRTOS](https://github.com/SmingHub/SmingRTOS) - 
 - [SmingHub/Sming](https://github.com/SmingHub/Sming) - Sming - powerful  open source framework simplifying the creation of embedded C++ applications.
 - [mail-ru-im/im-desktop](https://github.com/mail-ru-im/im-desktop) - 
@@ -6206,7 +6208,6 @@
 
 ## Jupyter Notebook 
 
-- [radareorg/r2ai-model](https://github.com/radareorg/r2ai-model) - Dataset to train or finetune language models with knowledge about radare2
 - [jupyterlab/jupyterlab-demo](https://github.com/jupyterlab/jupyterlab-demo) - Demonstrations of JupyterLab
 - [jupyter/notebook](https://github.com/jupyter/notebook) - Jupyter Interactive Notebook
 - [newhouseb/onebitbt](https://github.com/newhouseb/onebitbt) - Bluetooth PHY based on one-bit input and output
@@ -8904,7 +8905,6 @@
 - [hydeik/dotfiles](https://github.com/hydeik/dotfiles) - My dotfiles
 - [TravonteD/luajob](https://github.com/TravonteD/luajob) - A vim-loop wrapper for neovim
 - [zoxves/LightningFileExplorer](https://github.com/zoxves/LightningFileExplorer) - 
-- [theHamsta/dotfiles](https://github.com/theHamsta/dotfiles) - 
 - [theHamsta/nvim_rocks](https://github.com/theHamsta/nvim_rocks) - :metal: Install luarocks packages for Neovim's built-in Lua interpreter.
 - [teal-language/tl](https://github.com/teal-language/tl) - The compiler for Teal, a typed dialect of Lua
 - [rxi/classic](https://github.com/rxi/classic) - Tiny class module for Lua
@@ -10251,6 +10251,8 @@
 
 ## Python 
 
+- [paul356/KiCad-AI-Assistant](https://github.com/paul356/KiCad-AI-Assistant) - A LLM powered plugin for KiCad 10.0
+- [Hugh-TheCodingYeen/PIC_16F84_emulator](https://github.com/Hugh-TheCodingYeen/PIC_16F84_emulator) - An experimental, educational pet-project aiming to build a PIC16F84 microcontroller emulator. Currently includes a table-driven assembler and disassembler for 14-bit PIC16 instructions. Please do not 
 - [armel/fusion-community](https://github.com/armel/fusion-community) - Community overlay apps for the F4HWN firmware, listed in the UV Studio catalog
 - [parsimo2010/CWformer](https://github.com/parsimo2010/CWformer) - Real-time neural CW decoder for ham radio operators. High-accuracy, field-tested conversion of Morse code audio to text with &lt;1s latency using streaming Conformer architecture.
 - [yaqwsx/PcbDraw-Lib](https://github.com/yaqwsx/PcbDraw-Lib) - Model library for PcbDraw - https://github.com/yaqwsx/PcbDraw
@@ -13497,7 +13499,7 @@
 - [ZSaberLv0/nerdtree_fs_menu](https://github.com/ZSaberLv0/nerdtree_fs_menu) - replacement for original nerdtree fs menu
 - [ZSaberLv0/ZFVimBackup](https://github.com/ZSaberLv0/ZFVimBackup) - more convenient file backup util for vim
 - [embark-theme/vim](https://github.com/embark-theme/vim) - An ambitious theme for vim
-- [Thyrh07/thyrh07_dotfiles](https://github.com/Thyrh07/thyrh07_dotfiles) - Rhovelionz-Dotfiles
+- [Thyrh07/thyrh07_dotfiles](https://github.com/Thyrh07/thyrh07_dotfiles) - Thyrh07_Dotfiles
 - [el-iot/vim-wikipedia-browser](https://github.com/el-iot/vim-wikipedia-browser) - A vim plugin for navigating between wikiedia articles
 - [ellysaurus/DOTFILES](https://github.com/ellysaurus/DOTFILES) - my linux dotfiles / configs
 - [pradyungn/vim.orion](https://github.com/pradyungn/vim.orion) - An endgame neovim configuration.
