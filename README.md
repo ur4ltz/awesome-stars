@@ -333,10 +333,11 @@
 
 ## C 
 
+- [ra0sms/K9AY_with_wifi](https://github.com/ra0sms/K9AY_with_wifi) - Receive antenna K9AY with WI-FI control interface
 - [pcpackrat/NanoAnalyzer](https://github.com/pcpackrat/NanoAnalyzer) - 
 - [HamRadioDude/NanoVNA-DipStick](https://github.com/HamRadioDude/NanoVNA-DipStick) - Dude Tested DipStick: easy handheld antenna analyzer firmware for the NanoVNA-H4. Ports on top, pick a band, read the SWR. Guided OPEN/SHORT/LOAD calibration with an arrow to the port. Based on NanoVN
 - [armel/NanoVNA-DipStick](https://github.com/armel/NanoVNA-DipStick) - Dude Tested DipStick: easy handheld antenna analyzer firmware for the NanoVNA-H4. Ports on top, pick a band, read the SWR. Guided OPEN/SHORT/LOAD calibration with an arrow to the port. Based on NanoVN
-- [armel/uv-k10pro-firmware-custom](https://github.com/armel/uv-k10pro-firmware-custom) - Private port of the F4HWN UV-K1/K5v3 custom firmware to the Quansheng UV-K10 Pro (same PY32F071 MCU).
+- [armel/uv-k10pro-firmware-custom](https://github.com/armel/uv-k10pro-firmware-custom) - Port of the F4HWN UV-K1/K5v3 custom firmware to the Quansheng UV-K10 Pro (same PY32F071 MCU).
 - [philburk/pforth](https://github.com/philburk/pforth) - Portable Forth in C
 - [miniwinwm/BluePillDemo](https://github.com/miniwinwm/BluePillDemo) - A collection of small example projects tailored for the Blue Pill board created in STM32CubeIDE.  No further updates.
 - [Bismuth208/STMGPU](https://github.com/Bismuth208/STMGPU) - 2D GPU for Arduino
@@ -991,7 +992,6 @@
 - [espressif/openocd-esp32](https://github.com/espressif/openocd-esp32) - OpenOCD branch with ESP32 JTAG support
 - [usedbytes/rp2040-serial-bootloader](https://github.com/usedbytes/rp2040-serial-bootloader) - A serial bootloader for the Raspberry Pi RP2040 (Pico)
 - [acerion/cwdaemon](https://github.com/acerion/cwdaemon) - Morse code daemon for unix systems
-- [PianetaRadio/CatRadio](https://github.com/PianetaRadio/CatRadio) - Radio control software
 - [8cH9azbsFifZ/arduino_ft817](https://github.com/8cH9azbsFifZ/arduino_ft817) - Arduino Library for the YAESU FT 817
 - [Guenael/rtlsdr-wsprd](https://github.com/Guenael/rtlsdr-wsprd) - WSPR daemon for RTL receivers
 - [lu7did/uSDR-pico](https://github.com/lu7did/uSDR-pico) - uSDR implementation based on a RP2040 Pi Pico
@@ -1349,7 +1349,6 @@
 - [rickyrockrat/parcellite](https://github.com/rickyrockrat/parcellite) - 
 - [anet-be/lua-yottadb](https://github.com/anet-be/lua-yottadb) - Lua bindings for YottaDB - moved to YDBLua
 - [Robert-van-Engelen/tinylisp](https://github.com/Robert-van-Engelen/tinylisp) - Lisp in 99 lines of C and how to write one yourself. Includes 21 Lisp primitives, garbage collection and REPL. Includes tail-call optimized versions for speed and reduced memory use.
-- [ahrm/sioyek](https://github.com/ahrm/sioyek) - Sioyek is a PDF viewer with a focus on textbooks and research papers
 - [skvadrik/re2c](https://github.com/skvadrik/re2c) - Lexer generator for C, C++, D, Go, Haskell, Java, JS, OCaml, Python, Rust, Swift, V and Zig.
 - [RealTimeLogic/BAS](https://github.com/RealTimeLogic/BAS) - Embedded Web Server Library with Integrated Scripting Engine
 - [zdharma-continuum/zinit-module](https://github.com/zdharma-continuum/zinit-module) - zsh module for automatically compiling sourced files
@@ -2578,6 +2577,7 @@
 - [cbm80amiga/Arduino_ST7789_Fast](https://github.com/cbm80amiga/Arduino_ST7789_Fast) - Fast SPI library for the ST7789 IPS display
 - [vshymanskyy/TinyGSM](https://github.com/vshymanskyy/TinyGSM) - A small Arduino library for GSM modules, that just works
 - [KatzKore/Rotary](https://github.com/KatzKore/Rotary) - ESP8266/Arduino Library for reading rotary encoder values.
+- [PianetaRadio/CatRadio](https://github.com/PianetaRadio/CatRadio) - Radio control software
 - [HomeDing/HomeDing](https://github.com/HomeDing/HomeDing) - Sourcecode of the Arduino library to build the firmware.
 - [espressif/arduino-esp32](https://github.com/espressif/arduino-esp32) - Arduino core for the ESP32 family of SoCs
 - [pschatzmann/logic-analyzer](https://github.com/pschatzmann/logic-analyzer) - Arduino Logic Analyzer API supporting the SUMP protocol (for sigrok, pulseview)
@@ -3459,6 +3459,7 @@
 - [MoonFox2006/WiFiClock](https://github.com/MoonFox2006/WiFiClock) - Simple WiFi (NTP) clock based on ESP8266 and LED matrix 32*8 on MAX7219
 - [hluk/CopyQ](https://github.com/hluk/CopyQ) - Clipboard manager with advanced features
 - [udacity/CppND-System-Monitor](https://github.com/udacity/CppND-System-Monitor) - Student repository for the CppND OOP course project
+- [ahrm/sioyek](https://github.com/ahrm/sioyek) - Sioyek is a PDF viewer with a focus on textbooks and research papers
 - [stefanhaustein/TerminalImageViewer](https://github.com/stefanhaustein/TerminalImageViewer) - Small C++ program to display images in a (modern) terminal using RGB ANSI codes and unicode block graphics characters
 - [argosopentech/LibreTranslate-cpp](https://github.com/argosopentech/LibreTranslate-cpp) - LibreTranslate C++ bindings
 - [dev-cafe/cmake-cookbook](https://github.com/dev-cafe/cmake-cookbook) - CMake Cookbook recipes.
@@ -4542,7 +4543,7 @@
 - [karthink/popup-buffers](https://github.com/karthink/popup-buffers) - 
 - [Ergus/EmacsConfig](https://github.com/Ergus/EmacsConfig) - This is my emacs personal configuration.
 - [Ergus/mini_dotemacs](https://github.com/Ergus/mini_dotemacs) - Improved emacs 27 config without any external dependency
-- [zzamboni/dot-doom](https://github.com/zzamboni/dot-doom) - My Doom Emacs config files. Mirrored from https://gitlab.com/zzamboni/dot-doom
+- [zzamboni/dot-doom](https://github.com/zzamboni/dot-doom) - My Doom Emacs config files.
 - [zzamboni/dot-emacs](https://github.com/zzamboni/dot-emacs) - My Emacs configuration files - mirrored from GitLab
 - [arjanadriaanse/lsp-pascal](https://github.com/arjanadriaanse/lsp-pascal) - Emacs LSP client for Pascal
 - [rougier/org-outer-indent](https://github.com/rougier/org-outer-indent) - An outer indentation org mode
@@ -5621,6 +5622,7 @@
 
 ## HTML 
 
+- [ra0sms/rp2040-cw-beacon](https://github.com/ra0sms/rp2040-cw-beacon) - rp2040 cw beacon with audio and key outputs
 - [CNMAT/OSC](https://github.com/CNMAT/OSC) - OSC: Arduino and Teensy implementation of OSC encoding
 - [Alex-Zor/PentaDiv3Plus](https://github.com/Alex-Zor/PentaDiv3Plus) - ZX Spectrum clone with Pentagon 128 timings - 1.5MB RAM, OPL3, TurboSound, DivMMC, DivIDE, HDMI/VGA
 - [nightgryphon/LInTech-network](https://github.com/nightgryphon/LInTech-network) - Reconstructing USSR school retro PC network by LInTech
@@ -6427,7 +6429,7 @@
 - [t-troebst/config.nvim](https://github.com/t-troebst/config.nvim) - My neovim configuration
 - [fredrikaverpil/godoc.nvim](https://github.com/fredrikaverpil/godoc.nvim) - Fuzzy search Go packages/symbols and view docs from within Neovim
 - [fredrikaverpil/neotest-golang](https://github.com/fredrikaverpil/neotest-golang) - Reliable Neotest adapter for running Go tests in Neovim.
-- [nickjvandyke/opencode.nvim](https://github.com/nickjvandyke/opencode.nvim) - Neovim 🤝 OpenCode — standard editor primitives, in the flow that you already know.
+- [nickjvandyke/opencode.nvim](https://github.com/nickjvandyke/opencode.nvim) - Neovim 🤝 OpenCode, in the flow that you already know.
 - [adibhanna/gruvdark.nvim](https://github.com/adibhanna/gruvdark.nvim) - Gruvdark: Neovim colorscheme
 - [chrisatmachine/onedark.nvim](https://github.com/chrisatmachine/onedark.nvim) - My take on the iconic Onedark colorscheme
 - [adibhanna/nvim-notes](https://github.com/adibhanna/nvim-notes) - Minimal Notes App for Neovim
@@ -9942,7 +9944,6 @@
 - [mcpcpc/install](https://github.com/mcpcpc/install) - KISS Linux Installation Steps
 - [dylanaraps/wiki](https://github.com/dylanaraps/wiki) - KISS Linux - Wiki (The wiki is now a part of the website)
 - [geerlingguy/ansible-role-dotfiles](https://github.com/geerlingguy/ansible-role-dotfiles) - Ansible Role - Easy and flexible dotfile installation.
-- [wstam88/rofi-emoji-lists](https://github.com/wstam88/rofi-emoji-lists) - Emoji list for rofi  🌈🍄🦄🐟🐺
 - [SirJson/embark-wt](https://github.com/SirJson/embark-wt) - Embark color theme for the new Windows Terminal
 - [ellysaurus/KWin-TilingGuide](https://github.com/ellysaurus/KWin-TilingGuide) - A guide on how to set up kwin as a tiling window manager.
 - [jbomanson/buffer-by-name.kak](https://github.com/jbomanson/buffer-by-name.kak) - Open kakoune buffers simply by name as opposed to path
@@ -10249,6 +10250,7 @@
 
 ## Python 
 
+- [ra0sms/TS590_CAT_Control](https://github.com/ra0sms/TS590_CAT_Control) - Python GUI programm for Kenwood TS-590 rig
 - [paul356/KiCad-AI-Assistant](https://github.com/paul356/KiCad-AI-Assistant) - A LLM powered plugin for KiCad 10.0
 - [Hugh-TheCodingYeen/PIC_16F84_emulator](https://github.com/Hugh-TheCodingYeen/PIC_16F84_emulator) - An experimental, educational pet-project aiming to build a PIC16F84 microcontroller emulator. Currently includes a table-driven assembler and disassembler for 14-bit PIC16 instructions. Please do not 
 - [armel/fusion-community](https://github.com/armel/fusion-community) - Community overlay apps for the F4HWN firmware, listed in the UV Studio catalog
