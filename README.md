@@ -6811,7 +6811,7 @@
 - [vigoux/ltex-ls.nvim](https://github.com/vigoux/ltex-ls.nvim) - Enhanced integration of ltex-ls for neovim
 - [rmagatti/logger.nvim](https://github.com/rmagatti/logger.nvim) - A Neovim logger for plugin authors
 - [mrded/nvim-lsp-notify](https://github.com/mrded/nvim-lsp-notify) - NVIM plugin to notify about LSP processes
-- [freddiehaddad/nvim](https://github.com/freddiehaddad/nvim) - Neovim configuration from scratch
+- [freddiehaddad/neovim-config](https://github.com/freddiehaddad/neovim-config) - Neovim/Nero configuration from scratch
 - [nvimtools/none-ls-extras.nvim](https://github.com/nvimtools/none-ls-extras.nvim) - Extra sources for none-ls.nvim. Not extensively tested, may be prone to break.
 - [nvimtools/hydra.nvim](https://github.com/nvimtools/hydra.nvim) - Create custom submodes and menus
 - [RutaTang/spectacle.nvim](https://github.com/RutaTang/spectacle.nvim) - Easily manage multiple sessions with telescope integration.
@@ -9917,7 +9917,7 @@
 - [MairwunNx/AnotherStorm](https://github.com/MairwunNx/AnotherStorm) - 😍 A cool dark theme for Telegram Desktop
 - [github/backup-utils](https://github.com/github/backup-utils) - GitHub Enterprise Backup Utilities
 - [cjbassi/awesome-rofi](https://github.com/cjbassi/awesome-rofi) - A curated list of awesome rofi (and dmenu) applications
-- [alhassy/ElispCheatSheet](https://github.com/alhassy/ElispCheatSheet) - Quick reference to the core language of Emacs ---Editor MACroS.
+- [alhassy/elisp-cheat-sheet](https://github.com/alhassy/elisp-cheat-sheet) - Quick reference to the core language of Emacs ---Editor MACroS.
 - [innng/dotfiles](https://github.com/innng/dotfiles) - My dotfiles
 - [Bodhizafa/kak-rainbow](https://github.com/Bodhizafa/kak-rainbow) - Cursor-centered rainbow highlighter for kakoune
 - [the-via/releases](https://github.com/the-via/releases) - 
