@@ -1237,6 +1237,7 @@
 - [desdic/dwm](https://github.com/desdic/dwm) - my patched dwm
 - [avrdudes/avrdude](https://github.com/avrdudes/avrdude) - AVRDUDE is a utility to program AVR microcontrollers
 - [tenbaht/sduino](https://github.com/tenbaht/sduino) - An Arduino-like programming API for the STM8
+- [himikat123/Weather-Monitor-BIM](https://github.com/himikat123/Weather-Monitor-BIM) - Weather monitor based on ESP8266
 - [himikat123/Weather-monitor-BIM32](https://github.com/himikat123/Weather-monitor-BIM32) - Weather monitor based on ESP32 (Arduino Project)
 - [billygr/avr-lcmeter](https://github.com/billygr/avr-lcmeter) - AVR LC Meter
 - [billygr/avr-ethernet-w5100](https://github.com/billygr/avr-ethernet-w5100) - AVR Ethernet library based on w5100
@@ -2090,6 +2091,7 @@
 
 ## C++ 
 
+- [VectorZeroAI/blink-cmp-spell-german.nvim](https://github.com/VectorZeroAI/blink-cmp-spell-german.nvim) - Nuspell based spell source for blink cmp made to be usable, which native nvim implementation (at least at the time of creating this) isnt.
 - [etherkit/SSD1306-Arduino](https://github.com/etherkit/SSD1306-Arduino) - 
 - [SmingHub/SmingRTOS](https://github.com/SmingHub/SmingRTOS) - 
 - [SmingHub/Sming](https://github.com/SmingHub/Sming) - Sming - powerful  open source framework simplifying the creation of embedded C++ applications.
@@ -3318,7 +3320,6 @@
 - [hecko/optiboot](https://github.com/hecko/optiboot) - Small and Fast Bootloader for Arduino and other Atmel AVR chips
 - [Andy4495/emulator-8-bit](https://github.com/Andy4495/emulator-8-bit) - CPU emulator and disassembler for 8-bit processors. Currently supports Z80 and my Homemade CPU.
 - [livegrep/livegrep](https://github.com/livegrep/livegrep) - Interactively grep source code. Source for http://livegrep.com/
-- [himikat123/Weather-Monitor-BIM](https://github.com/himikat123/Weather-Monitor-BIM) - Weather monitor based on ESP8266
 - [himikat123/Wireless-sensor-on-ESP8266](https://github.com/himikat123/Wireless-sensor-on-ESP8266) - (OUTDATED, UNSUPPORTED) Wireless temperature/humidity/pressure/ambient light sensor based on ESP8266
 - [himikat123/Clock](https://github.com/himikat123/Clock) - (OUTDATED, UNSUPPORTED) Clock "BIM" based on ESP8266 and (TM1637 and/or MAX7219)
 - [pavelmc/BMux](https://github.com/pavelmc/BMux) - Analog Button Muxer, click & hold: the intuitive way.
@@ -6310,7 +6311,6 @@
 - [equeim/tremotesf-android](https://github.com/equeim/tremotesf-android) - Android remote GUI for transmission-daemon
 - [termux/termux-gui](https://github.com/termux/termux-gui) - A plugin for Termux to use native Android GUI components from CLI applications.
 - [orgzly/orgzly-android](https://github.com/orgzly/orgzly-android) - Outliner for taking notes and managing to-do lists
-- [valentjn/ltex-ls](https://github.com/valentjn/ltex-ls) - LTeX Language Server: LSP language server for LanguageTool :mag::heavy_check_mark: with support for LaTeX :mortar_board:, Markdown :pencil:, and others
 - [szymonprz/idea-cheatsh-plugin](https://github.com/szymonprz/idea-cheatsh-plugin) - Plugin for loading code snippets from cheat.sh directly to editor without need to switch your mental context
 - [Benjamin-Dobell/IntelliJ-Luanalysis](https://github.com/Benjamin-Dobell/IntelliJ-Luanalysis) - Type-safe Lua IDE — IntelliJ IDEA plugin
 - [connectbot/connectbot](https://github.com/connectbot/connectbot) - ConnectBot is the first SSH client for Android.
@@ -6353,6 +6353,8 @@
 
 ## Lua 
 
+- [VectorZeroAI/ai_diagnos.nvim](https://github.com/VectorZeroAI/ai_diagnos.nvim) - Neovim plugin that adds AI diagnostics to neovim.
+- [CoreyKaylor/diffbandit.nvim](https://github.com/CoreyKaylor/diffbandit.nvim) - A Neovim diff viewer that preserves each document’s natural shape and line numbers, using connector gutters to map changes without inline diff noise.
 - [navid-m/hexal-plugins](https://github.com/navid-m/hexal-plugins) - Plugins for the Hexal Text Editor
 - [ajitjadhav28/conky-config](https://github.com/ajitjadhav28/conky-config) - Conky config with Font Awesome for laptop
 - [hrandib/conky-config](https://github.com/hrandib/conky-config) - Conky config with Font Awesome for laptop
@@ -9020,7 +9022,7 @@
 - [alfunx/.dotfiles](https://github.com/alfunx/.dotfiles) - There's no place like ~ !
 - [Elv13/tyrannical](https://github.com/Elv13/tyrannical) - Dynamic tagging configuration system for awesomeWM
 - [psychon/lgi](https://github.com/psychon/lgi) - Dynamic Lua binding to GObject libraries using GObject-Introspection
-- [liubang/nvimrc](https://github.com/liubang/nvimrc) - neovim configuration. :cherry_blossom:
+- [liubang/nvimrc](https://github.com/liubang/nvimrc) - Personal Neovim configuration for C++/Go development. :cherry_blossom:
 - [mnemnion/orb](https://github.com/mnemnion/orb) - A metalanguage for magic spells
 - [lucc/nvimpager](https://github.com/lucc/nvimpager) - Use nvim as a pager to view manpages, diffs, etc with nvim's syntax highlighting
 - [lpereira/sailor-hello-lwan](https://github.com/lpereira/sailor-hello-lwan) - Sample application for Sailor set up to work with Lwan
@@ -10250,6 +10252,7 @@
 
 ## Python 
 
+- [VectorZeroAI/ai-diagnos-lsp](https://github.com/VectorZeroAI/ai-diagnos-lsp) - An AI-based Language server that plans to catch logic erros and edge cases at write time, not at code review and debugging time.
 - [ra0sms/TS590_CAT_Control](https://github.com/ra0sms/TS590_CAT_Control) - Python GUI programm for Kenwood TS-590 rig
 - [paul356/KiCad-AI-Assistant](https://github.com/paul356/KiCad-AI-Assistant) - A LLM powered plugin for KiCad 10.0
 - [Hugh-TheCodingYeen/PIC_16F84_emulator](https://github.com/Hugh-TheCodingYeen/PIC_16F84_emulator) - An experimental, educational pet-project aiming to build a PIC16F84 microcontroller emulator. Currently includes a table-driven assembler and disassembler for 14-bit PIC16 instructions. Please do not 
@@ -10686,7 +10689,6 @@
 - [tiagovla/antennas_ufmg](https://github.com/tiagovla/antennas_ufmg) - 
 - [nwg-piotr/nwg-panel](https://github.com/nwg-piotr/nwg-panel) - GTK3-based panel for sway and Hyprland Wayland compositors
 - [nwg-piotr/autotiling](https://github.com/nwg-piotr/autotiling) - Script for sway and i3 to automatically switch the horizontal / vertical window split orientation
-- [the-moonwitch/Cozette](https://github.com/the-moonwitch/Cozette) - A bitmap programming font optimized for coziness 💜
 - [bfredl/nvim-ipy](https://github.com/bfredl/nvim-ipy) - IPython/Jupyter plugin for Neovim
 - [haideralipunjabi/polybar-browsermediacontrol](https://github.com/haideralipunjabi/polybar-browsermediacontrol) - Browser Media Control module for Polybar
 - [psf/black](https://github.com/psf/black) - The uncompromising Python code formatter
@@ -11319,6 +11321,8 @@
 
 ## Rust 
 
+- [jdx/usage](https://github.com/jdx/usage) - A specification for CLIs
+- [CoreyKaylor/diffbandit](https://github.com/CoreyKaylor/diffbandit) - 
 - [OpenMouse-Project/Desktop](https://github.com/OpenMouse-Project/Desktop) - OpenMouse desktop app (GPUI).
 - [processing/libprocessing](https://github.com/processing/libprocessing) - An experimental implementation of the Processing API in Rust
 - [parallelno/v6asm](https://github.com/parallelno/v6asm) - CLI Intel 8080/Z80 assembler
@@ -11515,6 +11519,7 @@
 - [leftwm/leftwm](https://github.com/leftwm/leftwm) - A tiling window manager for Adventurers
 - [Canop/broot](https://github.com/Canop/broot) - A new way to see and navigate directory trees
 - [kneasle/sapling](https://github.com/kneasle/sapling) - A highly experimental vi-inspired editor where you edit code, not text.
+- [the-moonwitch/Cozette](https://github.com/the-moonwitch/Cozette) - A bitmap programming font optimized for coziness 💜
 - [JohnnyMorganz/StyLua](https://github.com/JohnnyMorganz/StyLua) - A Lua code formatter
 - [tummychow/git-absorb](https://github.com/tummychow/git-absorb) - git commit --fixup, but automatic
 - [austinjones/tab-rs](https://github.com/austinjones/tab-rs) - The intuitive, config-driven terminal multiplexer designed for software & systems engineers
